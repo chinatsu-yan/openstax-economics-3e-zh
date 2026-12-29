@@ -1,0 +1,485 @@
+{
+  "book": {
+    "title_en": "Principles of Economics 3e",
+    "title_zh": "经济学原理（第 3 版）",
+    "publisher_en": "OpenStax, Rice University",
+    "publisher_zh": "OpenStax（莱斯大学）",
+    "license": "CC BY-NC-SA 4.0"
+  },
+  "parts": {
+    "front": {
+      "title_en": "Front Matter",
+      "title_zh": "前言"
+    },
+    "micro": {
+      "title_en": "Microeconomics",
+      "title_zh": "微观经济学"
+    },
+    "macro": {
+      "title_en": "Macroeconomics",
+      "title_zh": "宏观经济学"
+    },
+    "appendix": {
+      "title_en": "Appendices",
+      "title_zh": "附录"
+    }
+  },
+  "callouts": {
+    "learning-objectives": {
+      "en": "Learning Objectives",
+      "zh": "学习目标"
+    },
+    "bring-it-home": {
+      "en": "Bring It Home",
+      "zh": "回归现实"
+    },
+    "clear-it-up": {
+      "en": "Clear It Up",
+      "zh": "概念辨析"
+    },
+    "work-it-out": {
+      "en": "Work It Out",
+      "zh": "实战演练"
+    },
+    "link-it-up": {
+      "en": "Link It Up",
+      "zh": "延伸阅读"
+    },
+    "note": {
+      "en": "Note",
+      "zh": "补充说明"
+    }
+  },
+  "end_of_chapter_sections": {
+    "summary": {
+      "en": "Key Concepts and Summary",
+      "zh": "核心概念与小结"
+    },
+    "self-check-questions": {
+      "en": "Self-Check Questions",
+      "zh": "自测题"
+    },
+    "review-questions": {
+      "en": "Review Questions",
+      "zh": "复习题"
+    },
+    "critical-thinking": {
+      "en": "Critical Thinking Questions",
+      "zh": "批判性思考题"
+    },
+    "problems": {
+      "en": "Problems",
+      "zh": "计算与应用题"
+    },
+    "glossary": {
+      "en": "Key Terms",
+      "zh": "核心术语表"
+    },
+    "solution": {
+      "en": "Solution",
+      "zh": "参考答案"
+    }
+  },
+  "chapters": [
+    {
+      "chapter_num": 0,
+      "code": "preface",
+      "slug": "00_preface",
+      "part": "front",
+      "label_en": "Preface",
+      "label_zh": "前言",
+      "title_en": "Preface",
+      "title_zh": "前言"
+    },
+    {
+      "chapter_num": 1,
+      "code": "ch01",
+      "slug": "ch01",
+      "part": "micro",
+      "label_en": "Chapter 1",
+      "label_zh": "第 1 章",
+      "title_en": "Welcome to Economics!",
+      "title_zh": "欢迎走进经济学！"
+    },
+    {
+      "chapter_num": 2,
+      "code": "ch02",
+      "slug": "ch02",
+      "part": "micro",
+      "label_en": "Chapter 2",
+      "label_zh": "第 2 章",
+      "title_en": "Choice in a World of Scarcity",
+      "title_zh": "稀缺世界中的选择"
+    },
+    {
+      "chapter_num": 3,
+      "code": "ch03",
+      "slug": "ch03",
+      "part": "micro",
+      "label_en": "Chapter 3",
+      "label_zh": "第 3 章",
+      "title_en": "Demand and Supply",
+      "title_zh": "需求与供给"
+    },
+    {
+      "chapter_num": 4,
+      "code": "ch04",
+      "slug": "ch04",
+      "part": "micro",
+      "label_en": "Chapter 4",
+      "label_zh": "第 4 章",
+      "title_en": "Labor and Financial Markets",
+      "title_zh": "劳动力市场与金融市场"
+    },
+    {
+      "chapter_num": 5,
+      "code": "ch05",
+      "slug": "ch05",
+      "part": "micro",
+      "label_en": "Chapter 5",
+      "label_zh": "第 5 章",
+      "title_en": "Elasticity",
+      "title_zh": "弹性"
+    },
+    {
+      "chapter_num": 6,
+      "code": "ch06",
+      "slug": "ch06",
+      "part": "micro",
+      "label_en": "Chapter 6",
+      "label_zh": "第 6 章",
+      "title_en": "Consumer Choices",
+      "title_zh": "消费者选择"
+    },
+    {
+      "chapter_num": 7,
+      "code": "ch07",
+      "slug": "ch07",
+      "part": "micro",
+      "label_en": "Chapter 7",
+      "label_zh": "第 7 章",
+      "title_en": "Production, Costs, and Industry Structure",
+      "title_zh": "生产、成本与行业结构"
+    },
+    {
+      "chapter_num": 8,
+      "code": "ch08",
+      "slug": "ch08",
+      "part": "micro",
+      "label_en": "Chapter 8",
+      "label_zh": "第 8 章",
+      "title_en": "Perfect Competition",
+      "title_zh": "完全竞争"
+    },
+    {
+      "chapter_num": 9,
+      "code": "ch09",
+      "slug": "ch09",
+      "part": "micro",
+      "label_en": "Chapter 9",
+      "label_zh": "第 9 章",
+      "title_en": "Monopoly",
+      "title_zh": "垄断"
+    },
+    {
+      "chapter_num": 10,
+      "code": "ch10",
+      "slug": "ch10",
+      "part": "micro",
+      "label_en": "Chapter 10",
+      "label_zh": "第 10 章",
+      "title_en": "Monopolistic Competition and Oligopoly",
+      "title_zh": "垄断竞争与寡头垄断"
+    },
+    {
+      "chapter_num": 11,
+      "code": "ch11",
+      "slug": "ch11",
+      "part": "micro",
+      "label_en": "Chapter 11",
+      "label_zh": "第 11 章",
+      "title_en": "Monopoly and Antitrust Policy",
+      "title_zh": "垄断与反垄断政策"
+    },
+    {
+      "chapter_num": 12,
+      "code": "ch12",
+      "slug": "ch12",
+      "part": "micro",
+      "label_en": "Chapter 12",
+      "label_zh": "第 12 章",
+      "title_en": "Environmental Protection and Negative Externalities",
+      "title_zh": "环境保护与负外部性"
+    },
+    {
+      "chapter_num": 13,
+      "code": "ch13",
+      "slug": "ch13",
+      "part": "micro",
+      "label_en": "Chapter 13",
+      "label_zh": "第 13 章",
+      "title_en": "Positive Externalities and Public Goods",
+      "title_zh": "正外部性与公共物品"
+    },
+    {
+      "chapter_num": 14,
+      "code": "ch14",
+      "slug": "ch14",
+      "part": "micro",
+      "label_en": "Chapter 14",
+      "label_zh": "第 14 章",
+      "title_en": "Labor Markets and Income",
+      "title_zh": "劳动力市场与收入"
+    },
+    {
+      "chapter_num": 15,
+      "code": "ch15",
+      "slug": "ch15",
+      "part": "micro",
+      "label_en": "Chapter 15",
+      "label_zh": "第 15 章",
+      "title_en": "Poverty and Economic Inequality",
+      "title_zh": "贫困与经济不平等"
+    },
+    {
+      "chapter_num": 16,
+      "code": "ch16",
+      "slug": "ch16",
+      "part": "micro",
+      "label_en": "Chapter 16",
+      "label_zh": "第 16 章",
+      "title_en": "Information, Risk, and Insurance",
+      "title_zh": "信息、风险与保险"
+    },
+    {
+      "chapter_num": 17,
+      "code": "ch17",
+      "slug": "ch17",
+      "part": "micro",
+      "label_en": "Chapter 17",
+      "label_zh": "第 17 章",
+      "title_en": "Financial Markets",
+      "title_zh": "金融市场"
+    },
+    {
+      "chapter_num": 18,
+      "code": "ch18",
+      "slug": "ch18",
+      "part": "micro",
+      "label_en": "Chapter 18",
+      "label_zh": "第 18 章",
+      "title_en": "Public Economy",
+      "title_zh": "公共经济"
+    },
+    {
+      "chapter_num": 19,
+      "code": "ch19",
+      "slug": "ch19",
+      "part": "macro",
+      "label_en": "Chapter 19",
+      "label_zh": "第 19 章",
+      "title_en": "The Macroeconomic Perspective",
+      "title_zh": "宏观经济学视角"
+    },
+    {
+      "chapter_num": 20,
+      "code": "ch20",
+      "slug": "ch20",
+      "part": "macro",
+      "label_en": "Chapter 20",
+      "label_zh": "第 20 章",
+      "title_en": "Economic Growth",
+      "title_zh": "经济增长"
+    },
+    {
+      "chapter_num": 21,
+      "code": "ch21",
+      "slug": "ch21",
+      "part": "macro",
+      "label_en": "Chapter 21",
+      "label_zh": "第 21 章",
+      "title_en": "Unemployment",
+      "title_zh": "失业"
+    },
+    {
+      "chapter_num": 22,
+      "code": "ch22",
+      "slug": "ch22",
+      "part": "macro",
+      "label_en": "Chapter 22",
+      "label_zh": "第 22 章",
+      "title_en": "Inflation",
+      "title_zh": "通货膨胀"
+    },
+    {
+      "chapter_num": 23,
+      "code": "ch23",
+      "slug": "ch23",
+      "part": "macro",
+      "label_en": "Chapter 23",
+      "label_zh": "第 23 章",
+      "title_en": "The International Trade and Capital Flows",
+      "title_zh": "国际贸易与资本流动"
+    },
+    {
+      "chapter_num": 24,
+      "code": "ch24",
+      "slug": "ch24",
+      "part": "macro",
+      "label_en": "Chapter 24",
+      "label_zh": "第 24 章",
+      "title_en": "The Aggregate Demand/Aggregate Supply Model",
+      "title_zh": "总需求—总供给模型"
+    },
+    {
+      "chapter_num": 25,
+      "code": "ch25",
+      "slug": "ch25",
+      "part": "macro",
+      "label_en": "Chapter 25",
+      "label_zh": "第 25 章",
+      "title_en": "The Keynesian Perspective",
+      "title_zh": "凯恩斯主义视角"
+    },
+    {
+      "chapter_num": 26,
+      "code": "ch26",
+      "slug": "ch26",
+      "part": "macro",
+      "label_en": "Chapter 26",
+      "label_zh": "第 26 章",
+      "title_en": "The Neoclassical Perspective",
+      "title_zh": "新古典主义视角"
+    },
+    {
+      "chapter_num": 27,
+      "code": "ch27",
+      "slug": "ch27",
+      "part": "macro",
+      "label_en": "Chapter 27",
+      "label_zh": "第 27 章",
+      "title_en": "Money and Banking",
+      "title_zh": "货币与银行"
+    },
+    {
+      "chapter_num": 28,
+      "code": "ch28",
+      "slug": "ch28",
+      "part": "macro",
+      "label_en": "Chapter 28",
+      "label_zh": "第 28 章",
+      "title_en": "Monetary Policy and Bank Regulation",
+      "title_zh": "货币政策与银行监管"
+    },
+    {
+      "chapter_num": 29,
+      "code": "ch29",
+      "slug": "ch29",
+      "part": "macro",
+      "label_en": "Chapter 29",
+      "label_zh": "第 29 章",
+      "title_en": "Exchange Rates and International Capital Flows",
+      "title_zh": "汇率与国际资本流动"
+    },
+    {
+      "chapter_num": 30,
+      "code": "ch30",
+      "slug": "ch30",
+      "part": "macro",
+      "label_en": "Chapter 30",
+      "label_zh": "第 30 章",
+      "title_en": "Government Budgets and Fiscal Policy",
+      "title_zh": "政府预算与财政政策"
+    },
+    {
+      "chapter_num": 31,
+      "code": "ch31",
+      "slug": "ch31",
+      "part": "macro",
+      "label_en": "Chapter 31",
+      "label_zh": "第 31 章",
+      "title_en": "The Impacts of Government Borrowing",
+      "title_zh": "政府借贷的影响"
+    },
+    {
+      "chapter_num": 32,
+      "code": "ch32",
+      "slug": "ch32",
+      "part": "macro",
+      "label_en": "Chapter 32",
+      "label_zh": "第 32 章",
+      "title_en": "Macroeconomic Policy Around the World",
+      "title_zh": "世界各国的宏观经济政策"
+    },
+    {
+      "chapter_num": 33,
+      "code": "ch33",
+      "slug": "ch33",
+      "part": "macro",
+      "label_en": "Chapter 33",
+      "label_zh": "第 33 章",
+      "title_en": "International Trade",
+      "title_zh": "国际贸易"
+    },
+    {
+      "chapter_num": 34,
+      "code": "ch34",
+      "slug": "ch34",
+      "part": "macro",
+      "label_en": "Chapter 34",
+      "label_zh": "第 34 章",
+      "title_en": "Globalization and Protectionism",
+      "title_zh": "全球化与保护主义"
+    },
+    {
+      "chapter_num": 101,
+      "code": "appA",
+      "slug": "appA",
+      "part": "appendix",
+      "label_en": "Appendix A",
+      "label_zh": "附录 A",
+      "title_en": "The Use of Mathematics in Principles of Economics",
+      "title_zh": "经济学原理中的数学应用"
+    },
+    {
+      "chapter_num": 102,
+      "code": "appB",
+      "slug": "appB",
+      "part": "appendix",
+      "label_en": "Appendix B",
+      "label_zh": "附录 B",
+      "title_en": "Indifference Curves",
+      "title_zh": "无差异曲线"
+    },
+    {
+      "chapter_num": 103,
+      "code": "appC",
+      "slug": "appC",
+      "part": "appendix",
+      "label_en": "Appendix C",
+      "label_zh": "附录 C",
+      "title_en": "Present Discounted Value",
+      "title_zh": "贴现现值"
+    },
+    {
+      "chapter_num": 104,
+      "code": "appD",
+      "slug": "appD",
+      "part": "appendix",
+      "label_en": "Appendix D",
+      "label_zh": "附录 D",
+      "title_en": "The Expenditure-Output Model",
+      "title_zh": "支出—产出模型"
+    },
+    {
+      "chapter_num": 105,
+      "code": "appE",
+      "slug": "appE",
+      "part": "appendix",
+      "label_en": "Appendix E",
+      "label_zh": "附录 E",
+      "title_en": "How Open Market Operations Affect Balance Sheets in a Limited Reserves Environment",
+      "title_zh": "有限准备金环境下公开市场操作如何影响资产负债表"
+    }
+  ]
+}

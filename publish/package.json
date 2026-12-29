@@ -1,0 +1,9 @@
+﻿{
+  "name": "openstax-economics-3e-zh-publish",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Publishing assets and math renderer for OpenStax Principles of Economics 3e (Simplified Chinese)",
+  "dependencies": {
+    "katex": "^0.16.11"
+  }
+}

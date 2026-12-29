@@ -1,0 +1,727 @@
+/* OpenStax Principles of Economics 3e (Simplified Chinese Edition) — Print-Grade PDF Stylesheet */
+
+@page {
+  size: A4 portrait;
+  margin: 22mm 18mm 22mm 18mm;
+  @top-left {
+    content: "经济学原理（第三版）· OpenStax 中文版";
+    font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+    font-size: 8.5pt;
+    color: #5b6675;
+    border-bottom: 0.4pt solid #cbd5e1;
+    padding-bottom: 4pt;
+    margin-bottom: 6pt;
+    width: 100%;
+  }
+  @top-right {
+    content: "OpenStax · CC BY-NC-SA 4.0";
+    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+    font-size: 8.5pt;
+    color: #5b6675;
+    border-bottom: 0.4pt solid #cbd5e1;
+    padding-bottom: 4pt;
+    margin-bottom: 6pt;
+    width: 100%;
+    text-align: right;
+  }
+  @bottom-left {
+    content: "OpenStax《经济学原理（第三版）》简体中文版 · CC BY-NC-SA 4.0";
+    font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+    font-size: 7.8pt;
+    color: #64748b;
+  }
+  @bottom-right {
+    content: "第 " counter(page) " 页 / 共 " counter(pages) " 页";
+    font-family: "Microsoft YaHei", "Noto Sans SC", Georgia, serif;
+    font-size: 8.5pt;
+    color: #4a5568;
+  }
+}
+
+@page chapter_first {
+  margin: 16mm 18mm 20mm 18mm;
+  @top-left { content: none; }
+  @top-right { content: none; }
+  @bottom-left {
+    content: "OpenStax《经济学原理（第三版）》简体中文版 · CC BY-NC-SA 4.0";
+    font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+    font-size: 7.8pt;
+    color: #64748b;
+  }
+  @bottom-right {
+    content: "第 " counter(page) " 页 / 共 " counter(pages) " 页";
+    font-family: "Microsoft YaHei", "Noto Sans SC", Georgia, serif;
+    font-size: 8.5pt;
+    color: #4a5568;
+  }
+}
+
+@page cover {
+  margin: 0;
+  @top-left { content: none; }
+  @top-right { content: none; }
+  @bottom-left { content: none; }
+  @bottom-center { content: none; }
+  @bottom-right { content: none; }
+}
+
+@page front {
+  margin: 22mm 20mm 22mm 20mm;
+  @top-left { content: none; }
+  @top-right { content: none; }
+  @bottom-left { content: none; }
+  @bottom-right { content: none; }
+  @bottom-center {
+    content: counter(page, lower-roman);
+    font-family: Georgia, serif;
+    font-size: 9pt;
+    color: #64748b;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #1c2430;
+  font-family: Georgia, "Times New Roman", "Noto Serif SC", "Source Han Serif SC", "Songti SC", "SimSun", "Microsoft YaHei", serif;
+  font-size: 10.5pt;
+  line-height: 1.75;
+}
+
+/* ==================== Cover Page ==================== */
+.cover-page {
+  page: cover;
+  width: 100%;
+  min-height: 100vh;
+  height: 297.2mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(160deg, #13294b 0%, #1b365d 52%, #0f5f5c 100%);
+  color: #ffffff;
+  padding: 26mm 22mm 22mm;
+  break-after: page;
+}
+
+.cover-top-badge {
+  display: inline-block;
+  padding: 4pt 12pt;
+  border: 1pt solid rgba(255, 255, 255, 0.45);
+  border-radius: 999px;
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 9.5pt;
+  letter-spacing: 0.08em;
+}
+
+.cover-center {
+  margin: auto 0;
+}
+
+.cover-title-zh {
+  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+  font-size: 36pt;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 0 10pt;
+  letter-spacing: 0.02em;
+}
+
+.cover-edition {
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 15pt;
+  font-weight: 600;
+  color: #93c5fd;
+  margin: 0 0 18pt;
+}
+
+.cover-title-en {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18pt;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0 0 24pt;
+}
+
+.cover-rule {
+  width: 72mm;
+  height: 3pt;
+  background: #f59e0b;
+  margin-bottom: 20pt;
+}
+
+.cover-authors {
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 11pt;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.cover-footer {
+  border-top: 0.6pt solid rgba(255, 255, 255, 0.3);
+  padding-top: 12pt;
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 9pt;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* ==================== Copyright / Colophon Page ==================== */
+.front-page {
+  page: front;
+  break-after: page;
+}
+
+.copyright-box {
+  margin-top: 16mm;
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 9.5pt;
+  line-height: 1.8;
+  color: #334155;
+}
+
+.copyright-box h1 {
+  font-size: 16pt;
+  color: #1b365d;
+  border-bottom: 1.2pt solid #1b365d;
+  padding-bottom: 6pt;
+  margin-bottom: 14pt;
+}
+
+.copyright-box h2 {
+  font-size: 11pt;
+  color: #1b365d;
+  margin-top: 14pt;
+  margin-bottom: 4pt;
+}
+
+/* ==================== Table of Contents ==================== */
+.toc-page {
+  page: front;
+  break-after: page;
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}
+
+.toc-page h1 {
+  font-size: 20pt;
+  color: #1b365d;
+  border-bottom: 1.5pt solid #1b365d;
+  padding-bottom: 6pt;
+  margin: 0 0 14pt;
+}
+
+.toc-part-heading {
+  font-size: 11pt;
+  font-weight: 700;
+  color: #0f766e;
+  margin: 12pt 0 6pt;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.toc-chapter-block {
+  margin-bottom: 8pt;
+  break-inside: avoid;
+}
+
+.toc-chapter-title {
+  font-size: 10.5pt;
+  font-weight: 700;
+  color: #1b365d;
+  text-decoration: none;
+}
+
+.toc-section-list {
+  list-style: none;
+  margin: 3pt 0 0 14pt;
+  padding: 0;
+}
+
+.toc-section-list li {
+  font-size: 9.2pt;
+  line-height: 1.55;
+  color: #334155;
+}
+
+.toc-section-list a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.toc-en-tag {
+  font-size: 7.5pt;
+  color: #b45309;
+  margin-left: 4pt;
+}
+
+/* ==================== Standalone Chapter PDF Header & Footer ==================== */
+.chapter-pdf-first-block {
+  page: chapter_first;
+}
+
+.chapter-pdf-cover {
+  background: linear-gradient(135deg, #13294b 0%, #1b365d 60%, #0f5f5c 100%);
+  color: #ffffff;
+  padding: 16pt 20pt 14pt;
+  border-radius: 6pt;
+  margin-bottom: 14pt;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.chapter-pdf-cover-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10pt;
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 8.5pt;
+  color: #cbd5e1;
+  margin-bottom: 8pt;
+}
+
+.chapter-pdf-badge {
+  display: inline-block;
+  padding: 2pt 8pt;
+  border: 0.7pt solid rgba(255, 255, 255, 0.45);
+  border-radius: 999px;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.chapter-pdf-title {
+  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+  font-size: 22pt;
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 0 0 4pt;
+  color: #ffffff;
+}
+
+.chapter-pdf-title-en {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 11.5pt;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.88);
+  margin: 0 0 10pt;
+}
+
+.chapter-pdf-meta {
+  border-top: 0.5pt solid rgba(255, 255, 255, 0.28);
+  padding-top: 7pt;
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 8.2pt;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.chapter-pdf-outline {
+  margin: 0 0 14pt;
+  padding: 9pt 13pt;
+  background: #f8fafc;
+  border: 0.6pt solid #cbd5e1;
+  border-left: 3.5pt solid #0f766e;
+  border-radius: 4pt;
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.chapter-pdf-outline-title {
+  font-size: 9pt;
+  font-weight: 700;
+  color: #0f766e;
+  margin: 0 0 4pt;
+}
+
+.chapter-pdf-outline ol {
+  list-style: none;
+  margin: 0;
+  padding-left: 0;
+  columns: 2;
+  column-gap: 16pt;
+}
+
+.chapter-pdf-outline li {
+  font-size: 8.6pt;
+  line-height: 1.55;
+  color: #334155;
+  break-inside: avoid;
+}
+
+.chapter-pdf-outline a {
+  color: #1b365d;
+  text-decoration: none;
+}
+
+.chapter-pdf-footer {
+  margin-top: 22pt;
+  padding: 10pt 13pt;
+  background: #f8fafc;
+  border-top: 1.5pt solid #1b365d;
+  border-radius: 0 0 4pt 4pt;
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 8.2pt;
+  line-height: 1.65;
+  color: #475569;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.chapter-pdf-footer strong {
+  color: #1b365d;
+}
+
+/* ==================== Chapter Openers & Modules ==================== */
+.chapter-opener {
+  break-before: page;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  break-after: avoid;
+  page-break-after: avoid;
+  padding: 16pt 18pt;
+  margin-bottom: 16pt;
+  background: #f1f5f9;
+  border-left: 5pt solid #1b365d;
+  border-radius: 0 6pt 6pt 0;
+  string-set: chapter-title attr(data-running-title);
+}
+
+.chapter-opener-kicker {
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: #0f766e;
+  margin-bottom: 4pt;
+}
+
+.chapter-opener-title {
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 19pt;
+  font-weight: 800;
+  color: #1b365d;
+  margin: 0 0 4pt;
+  line-height: 1.25;
+}
+
+.chapter-opener-en {
+  font-family: Georgia, serif;
+  font-size: 10.5pt;
+  font-style: italic;
+  color: #475569;
+  margin: 0;
+}
+
+.module-section {
+  margin-bottom: 20pt;
+}
+
+.module-section-header {
+  margin: 18pt 0 10pt;
+  padding-bottom: 4pt;
+  border-bottom: 1pt solid #cbd5e1;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.module-section-title {
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 14pt;
+  font-weight: 700;
+  color: #1b365d;
+  margin: 0;
+}
+
+.module-section-en {
+  font-family: Georgia, serif;
+  font-size: 9pt;
+  color: #64748b;
+  margin: 2pt 0 0;
+}
+
+.print-en-badge {
+  display: inline-block;
+  margin-top: 4pt;
+  padding: 2pt 7pt;
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 8pt;
+  background: #fef3c7;
+  color: #92400e;
+  border: 0.5pt solid #f59e0b;
+  border-radius: 3pt;
+}
+
+/* ==================== Body Typography ==================== */
+.module-body h2 {
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 12.2pt;
+  font-weight: 700;
+  color: #1b365d;
+  margin: 14pt 0 6pt;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.module-body h3 {
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 11pt;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 11pt 0 4pt;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.module-body h4 {
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 10.2pt;
+  font-weight: 700;
+  margin: 9pt 0 3pt;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.module-body p {
+  margin: 0 0 7pt;
+  text-align: justify;
+  orphans: 3;
+  widows: 3;
+}
+
+.module-body ul, .module-body ol {
+  margin: 4pt 0 8pt;
+  padding-left: 18pt;
+}
+
+.module-body li {
+  margin: 2.5pt 0;
+}
+
+.module-body a {
+  color: #1b365d;
+  text-decoration: none;
+}
+
+.term {
+  font-weight: 700;
+  color: #1b365d;
+}
+
+/* ==================== Callouts ==================== */
+.callout {
+  margin: 12pt 0;
+  border: 0.7pt solid #cbd5e1;
+  border-left-width: 3.5pt;
+  border-radius: 4pt;
+  background: #ffffff;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.callout-header {
+  padding: 5pt 10pt;
+  border-bottom: 0.5pt solid #e2e8f0;
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 9.5pt;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8pt;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.callout-badge {
+  display: inline-block;
+  padding: 1pt 6pt;
+  border-radius: 3pt;
+  color: #ffffff;
+  font-size: 8pt;
+}
+
+.callout-icon {
+  margin-right: 3pt;
+}
+
+.callout-body {
+  padding: 8pt 11pt;
+  font-size: 9.8pt;
+}
+
+.callout-body > :first-child { margin-top: 0; }
+.callout-body > :last-child { margin-bottom: 0; }
+
+.callout-learning-objectives { border-left-color: #1b365d; }
+.callout-learning-objectives .callout-header { background: #eef3fa; }
+.callout-learning-objectives .callout-badge { background: #1b365d; }
+
+.callout-bring-it-home { border-left-color: #0f766e; }
+.callout-bring-it-home .callout-header { background: #ecfdf5; }
+.callout-bring-it-home .callout-badge { background: #0f766e; }
+
+.callout-clear-it-up { border-left-color: #b45309; }
+.callout-clear-it-up .callout-header { background: #fffbeb; }
+.callout-clear-it-up .callout-badge { background: #b45309; }
+
+.callout-work-it-out { border-left-color: #3730a3; }
+.callout-work-it-out .callout-header { background: #eef2ff; }
+.callout-work-it-out .callout-badge { background: #3730a3; }
+
+.callout-link-it-up { border-left-color: #0369a1; }
+.callout-link-it-up .callout-header { background: #f0f9ff; }
+.callout-link-it-up .callout-badge { background: #0369a1; }
+
+.callout-note { border-left-color: #475569; }
+.callout-note .callout-header { background: #f8fafc; }
+.callout-note .callout-badge { background: #475569; }
+
+/* ==================== Figures & Tables ==================== */
+figure {
+  margin: 12pt 0;
+  padding: 8pt;
+  border: 0.6pt solid #e2e8f0;
+  border-radius: 4pt;
+  text-align: center;
+  break-inside: avoid;
+}
+
+figure img {
+  max-width: 96%;
+  max-height: 155mm;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+figcaption {
+  margin-top: 7pt;
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 8.8pt;
+  line-height: 1.5;
+  color: #334155;
+  text-align: left;
+}
+
+.figure-legend {
+  margin-top: 6pt;
+  padding: 5pt 8pt;
+  background: #f8fafc;
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 8pt;
+  color: #475569;
+  text-align: left;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10pt 0;
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 8.6pt;
+  line-height: 1.45;
+  break-inside: avoid;
+}
+
+table caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: 700;
+  color: #1b365d;
+  padding: 4pt 0 5pt;
+}
+
+th, td {
+  border: 0.5pt solid #cbd5e1;
+  padding: 5pt 7pt;
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  background: #eef3fa;
+  font-weight: 700;
+}
+
+/* ==================== Math & Solutions ==================== */
+.math-display {
+  margin: 8pt 0;
+  text-align: center;
+  break-inside: avoid;
+}
+
+details.solution {
+  margin: 6pt 0 10pt;
+  padding: 6pt 10pt;
+  background: #f8fafc;
+  border-left: 2.5pt solid #64748b;
+  font-size: 9.2pt;
+  break-inside: auto;
+  page-break-inside: auto;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+details.solution > summary {
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-weight: 700;
+  color: #1b365d;
+  margin-bottom: 4pt;
+  list-style: none;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+section.summary {
+  margin: 14pt 0;
+  padding: 10pt 12pt;
+  background: #f1f5f9;
+  border-left: 3.5pt solid #1b365d;
+  border-radius: 0 4pt 4pt 0;
+}
+
+section.summary > h2:first-child {
+  margin-top: 0;
+}
+
+.exercise {
+  margin: 7pt 0 9pt;
+  padding: 6pt 9pt;
+  border: 0.5pt solid #e2e8f0;
+  border-radius: 3pt;
+}
+
+.exercise > :first-child { margin-top: 0; }
+.exercise > :last-child { margin-bottom: 0; }
+
+dl dt {
+  font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-weight: 700;
+  color: #1b365d;
+  margin-top: 6pt;
+  break-after: avoid;
+}
+
+dl dd {
+  margin: 1pt 0 4pt 14pt;
+  font-size: 9.5pt;
+}

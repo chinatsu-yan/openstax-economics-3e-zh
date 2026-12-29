@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-12-29T11:53:48Z",
+  "stats": {
+    "svgs_checked": 159,
+    "expected_l2_models": 159,
+    "svgs_on_disk": 159,
+    "total_foreground_text_boxes": 3683,
+    "errors": 0,
+    "warnings": 0,
+    "info": 0
+  },
+  "findings": []
+}
