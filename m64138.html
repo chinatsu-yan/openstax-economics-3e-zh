@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>22.5 指数化及其局限性 — 经济学原理（第三版）</title>
+  <link rel="stylesheet" href="assets/katex/katex.min.css" />
+  <link rel="stylesheet" href="assets/web.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button type="button" id="btn-sidebar" class="tool-btn tool-btn-icon" title="展开/收起目录" aria-label="切换目录">☰</button>
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark">经</span>
+        <span>经济学原理（第三版）</span>
+      </a>
+      <span class="breadcrumb-sep">/</span>
+      <span class="topbar-crumb">第 22 章 通货膨胀 / 指数化及其局限性</span>
+    </div>
+    <div class="topbar-right">
+      <button type="button" id="btn-bilingual" class="tool-btn" title="切换纯中文与中英双语对照视图">纯中文 / 对照</button>
+      <button type="button" id="btn-search" class="tool-btn" title="全文检索 (Ctrl+K 或 /)">🔍 搜索 <span class="kbd-hint">/</span></button>
+      <button type="button" id="btn-font-dec" class="tool-btn tool-btn-icon" title="缩小字号" aria-label="缩小字号">A-</button>
+      <button type="button" id="btn-font-inc" class="tool-btn tool-btn-icon" title="增大字号" aria-label="增大字号">A+</button>
+      <button type="button" id="btn-theme" class="tool-btn" title="切换深浅主题">☾ 深色</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="全书目录"><div class="sidebar-nav-links"><a class="sidebar-pill" href="index.html">首页</a><a class="sidebar-pill" href="glossary.html">术语表</a><a class="sidebar-pill" href="about.html">版权</a></div><div class="toc-part-label">前言与导读</div><details class="toc-chapter"><summary class="toc-chapter-summary">前言</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64268.html"><span>前言</span></a></li></ul></details><div class="toc-part-label">微观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 1 章 欢迎走进经济学！</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63579.html"><span class="toc-sec-num">1.0</span><span>导言</span></a></li><li><a class="toc-module-link" href="m63580.html"><span class="toc-sec-num">1.1</span><span>什么是经济学，它为何如此重要？</span></a></li><li><a class="toc-module-link" href="m63581.html"><span class="toc-sec-num">1.2</span><span>微观经济学与宏观经济学</span></a></li><li><a class="toc-module-link" href="m63582.html"><span class="toc-sec-num">1.3</span><span>经济学家如何运用理论与模型理解经济问题</span></a></li><li><a class="toc-module-link" href="m63584.html"><span class="toc-sec-num">1.4</span><span>如何组织经济体：经济体制概览</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 2 章 稀缺世界中的选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63593.html"><span class="toc-sec-num">2.0</span><span>稀缺世界中的选择简介</span></a></li><li><a class="toc-module-link" href="m63594.html"><span class="toc-sec-num">2.1</span><span>个人如何基于预算约束作出选择</span></a></li><li><a class="toc-module-link" href="m63610.html"><span class="toc-sec-num">2.2</span><span>生产可能性边界与社会选择</span></a></li><li><a class="toc-module-link" href="m63611.html"><span class="toc-sec-num">2.3</span><span>回应针对经济学思维方式的质疑</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 3 章 需求与供给</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63600.html"><span class="toc-sec-num">3.0</span><span>需求与供给简介</span></a></li><li><a class="toc-module-link" href="m63601.html"><span class="toc-sec-num">3.1</span><span>商品与服务市场中的需求、供给与均衡</span></a></li><li><a class="toc-module-link" href="m63602.html"><span class="toc-sec-num">3.2</span><span>商品与服务的需求移动与供给移动</span></a></li><li><a class="toc-module-link" href="m63603.html"><span class="toc-sec-num">3.3</span><span>均衡价格与均衡数量的变动：四步分析法</span></a></li><li><a class="toc-module-link" href="m63604.html"><span class="toc-sec-num">3.4</span><span>价格上限与价格下限</span></a></li><li><a class="toc-module-link" href="m63605.html"><span class="toc-sec-num">3.5</span><span>需求、供给与效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 4 章 劳动力市场与金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63595.html"><span class="toc-sec-num">4.0</span><span>劳动力市场与金融市场简介</span></a></li><li><a class="toc-module-link" href="m63596.html"><span class="toc-sec-num">4.1</span><span>劳动力市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63597.html"><span class="toc-sec-num">4.2</span><span>金融市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63599.html"><span class="toc-sec-num">4.3</span><span>作为高效信息传递机制的市场体系</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 5 章 弹性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63915.html"><span class="toc-sec-num">5.0</span><span>弹性简介</span></a></li><li><a class="toc-module-link" href="m63916.html"><span class="toc-sec-num">5.1</span><span>需求价格弹性与供给价格弹性</span></a></li><li><a class="toc-module-link" href="m63917.html"><span class="toc-sec-num">5.2</span><span>弹性的极端情形与恒定弹性</span></a></li><li><a class="toc-module-link" href="m63925.html"><span class="toc-sec-num">5.3</span><span>弹性与定价</span></a></li><li><a class="toc-module-link" href="m63929.html"><span class="toc-sec-num">5.4</span><span>价格以外领域的弹性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 6 章 消费者选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63895.html"><span class="toc-sec-num">6.0</span><span>消费者选择简介</span></a></li><li><a class="toc-module-link" href="m63893.html"><span class="toc-sec-num">6.1</span><span>消费选择</span></a></li><li><a class="toc-module-link" href="m63894.html"><span class="toc-sec-num">6.2</span><span>收入与价格变动如何影响消费选择</span></a></li><li><a class="toc-module-link" href="m63892.html"><span class="toc-sec-num">6.3</span><span>行为经济学：消费者选择的另一种分析框架</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 7 章 生产、成本与行业结构</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63680.html"><span class="toc-sec-num">7.0</span><span>生产、成本与行业结构简介</span></a></li><li><a class="toc-module-link" href="m63677.html"><span class="toc-sec-num">7.1</span><span>显性成本与隐性成本、会计利润与经济利润</span></a></li><li><a class="toc-module-link" href="m63678.html"><span class="toc-sec-num">7.2</span><span>短期生产</span></a></li><li><a class="toc-module-link" href="m63679.html"><span class="toc-sec-num">7.3</span><span>短期成本</span></a></li><li><a class="toc-module-link" href="m63681.html"><span class="toc-sec-num">7.4</span><span>长期生产</span></a></li><li><a class="toc-module-link" href="m63682.html"><span class="toc-sec-num">7.5</span><span>长期成本</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 8 章 完全竞争</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63797.html"><span class="toc-sec-num">8.0</span><span>完全竞争简介</span></a></li><li><a class="toc-module-link" href="m63837.html"><span class="toc-sec-num">8.1</span><span>完全竞争及其重要意义</span></a></li><li><a class="toc-module-link" href="m63906.html"><span class="toc-sec-num">8.2</span><span>完全竞争企业如何做出产出决策</span></a></li><li><a class="toc-module-link" href="m63836.html"><span class="toc-sec-num">8.3</span><span>长期内的进入与退出决策</span></a></li><li><a class="toc-module-link" href="m63896.html"><span class="toc-sec-num">8.4</span><span>完全竞争市场的效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 9 章 垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63911.html"><span class="toc-sec-num">9.0</span><span>垄断简介</span></a></li><li><a class="toc-module-link" href="m63913.html"><span class="toc-sec-num">9.1</span><span>垄断是如何形成的：进入壁垒</span></a></li><li><a class="toc-module-link" href="m63942.html"><span class="toc-sec-num">9.2</span><span>利润最大化的垄断企业如何选择产量和价格</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 10 章 垄断竞争与寡头垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63855.html"><span class="toc-sec-num">10.0</span><span>垄断竞争与寡头垄断简介</span></a></li><li><a class="toc-module-link" href="m63857.html"><span class="toc-sec-num">10.1</span><span>垄断竞争</span></a></li><li><a class="toc-module-link" href="m63856.html"><span class="toc-sec-num">10.2</span><span>寡头垄断</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 11 章 垄断与反垄断政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63886.html"><span class="toc-sec-num">11.0</span><span>垄断与反垄断政策简介</span></a></li><li><a class="toc-module-link" href="m63887.html"><span class="toc-sec-num">11.1</span><span>企业合并</span></a></li><li><a class="toc-module-link" href="m63888.html"><span class="toc-sec-num">11.2</span><span>管制反竞争行为</span></a></li><li><a class="toc-module-link" href="m63889.html"><span class="toc-sec-num">11.3</span><span>管制自然垄断</span></a></li><li><a class="toc-module-link" href="m63891.html"><span class="toc-sec-num">11.4</span><span>放松管制大实验</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 12 章 环境保护与负外部性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63688.html"><span class="toc-sec-num">12.0</span><span>环境保护与负外部性简介</span></a></li><li><a class="toc-module-link" href="m63689.html"><span class="toc-sec-num">12.1</span><span>污染的经济学分析</span></a></li><li><a class="toc-module-link" href="m63690.html"><span class="toc-sec-num">12.2</span><span>命令控制型管制</span></a></li><li><a class="toc-module-link" href="m63691.html"><span class="toc-sec-num">12.3</span><span>市场导向型环境政策工具</span></a></li><li><a class="toc-module-link" href="m63693.html"><span class="toc-sec-num">12.4</span><span>美国环境法的收益与成本</span></a></li><li><a class="toc-module-link" href="m63695.html"><span class="toc-sec-num">12.5</span><span>国际环境问题</span></a></li><li><a class="toc-module-link" href="m63696.html"><span class="toc-sec-num">12.6</span><span>经济产出与环境保护之间的权衡</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 13 章 正外部性与公共物品</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63697.html"><span class="toc-sec-num">13.0</span><span>正外部性与公共物品简介</span></a></li><li><a class="toc-module-link" href="m63698.html"><span class="toc-sec-num">13.1</span><span>创新投资</span></a></li><li><a class="toc-module-link" href="m63699.html"><span class="toc-sec-num">13.2</span><span>政府如何鼓励创新</span></a></li><li><a class="toc-module-link" href="m63700.html"><span class="toc-sec-num">13.3</span><span>公共物品</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 14 章 劳动力市场与收入</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63935.html"><span class="toc-sec-num">14.0</span><span>劳动力市场与收入简介</span></a></li><li><a class="toc-module-link" href="m63937.html"><span class="toc-sec-num">14.1</span><span>劳动力市场理论</span></a></li><li><a class="toc-module-link" href="m63938.html"><span class="toc-sec-num">14.2</span><span>不完全竞争劳动力市场中的工资与就业</span></a></li><li><a class="toc-module-link" href="m63939.html"><span class="toc-sec-num">14.3</span><span>劳动力市场供给方的市场势力：工会</span></a></li><li><a class="toc-module-link" href="m63940.html"><span class="toc-sec-num">14.4</span><span>双边垄断</span></a></li><li><a class="toc-module-link" href="m64067.html"><span class="toc-sec-num">14.5</span><span>就业歧视</span></a></li><li><a class="toc-module-link" href="m64068.html"><span class="toc-sec-num">14.6</span><span>移民</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 15 章 贫困与经济不平等</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63897.html"><span class="toc-sec-num">15.0</span><span>贫困与经济不平等简介</span></a></li><li><a class="toc-module-link" href="m63907.html"><span class="toc-sec-num">15.1</span><span>划定贫困线</span></a></li><li><a class="toc-module-link" href="m63909.html"><span class="toc-sec-num">15.2</span><span>贫困陷阱</span></a></li><li><a class="toc-module-link" href="m63910.html"><span class="toc-sec-num">15.3</span><span>社会安全网</span></a></li><li><a class="toc-module-link" href="m63904.html"><span class="toc-sec-num">15.4</span><span>收入不平等：衡量方法与成因</span></a></li><li><a class="toc-module-link" href="m63908.html"><span class="toc-sec-num">15.5</span><span>政府减少收入不平等的政策</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 16 章 信息、风险与保险</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63683.html"><span class="toc-sec-num">16.0</span><span>信息、风险与保险导论</span></a></li><li><a class="toc-module-link" href="m63684.html"><span class="toc-sec-num">16.1</span><span>不完全信息与信息不对称问题</span></a></li><li><a class="toc-module-link" href="m63685.html"><span class="toc-sec-num">16.2</span><span>保险与不完全信息</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 17 章 金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63860.html"><span class="toc-sec-num">17.0</span><span>金融市场导论</span></a></li><li><a class="toc-module-link" href="m63861.html"><span class="toc-sec-num">17.1</span><span>企业如何筹集金融资本</span></a></li><li><a class="toc-module-link" href="m63862.html"><span class="toc-sec-num">17.2</span><span>家庭如何供给金融资本</span></a></li><li><a class="toc-module-link" href="m63863.html"><span class="toc-sec-num">17.3</span><span>如何积累个人财富</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 18 章 公共经济</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63901.html"><span class="toc-sec-num">18.0</span><span>公共经济导论</span></a></li><li><a class="toc-module-link" href="m63903.html"><span class="toc-sec-num">18.1</span><span>选民参与与选举成本</span></a></li><li><a class="toc-module-link" href="m63902.html"><span class="toc-sec-num">18.2</span><span>特殊利益政治</span></a></li><li><a class="toc-module-link" href="m63898.html"><span class="toc-sec-num">18.3</span><span>民主政体的缺陷</span></a></li></ul></details><div class="toc-part-label">宏观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 19 章 宏观经济学视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63717.html"><span class="toc-sec-num">19.0</span><span>宏观经济学视角导言</span></a></li><li><a class="toc-module-link" href="m63719.html"><span class="toc-sec-num">19.1</span><span>衡量经济规模：国内生产总值</span></a></li><li><a class="toc-module-link" href="m63724.html"><span class="toc-sec-num">19.2</span><span>将名义价值调整为实际价值</span></a></li><li><a class="toc-module-link" href="m63727.html"><span class="toc-sec-num">19.3</span><span>跨时期追踪实际 GDP</span></a></li><li><a class="toc-module-link" href="m63733.html"><span class="toc-sec-num">19.4</span><span>国别间的 GDP 比较</span></a></li><li><a class="toc-module-link" href="m63734.html"><span class="toc-sec-num">19.5</span><span>GDP 能在多大程度上衡量社会福祉</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 20 章 经济增长</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64104.html"><span class="toc-sec-num">20.0</span><span>经济增长导言</span></a></li><li><a class="toc-module-link" href="m64111.html"><span class="toc-sec-num">20.1</span><span>经济增长是相对晚近的历史现象</span></a></li><li><a class="toc-module-link" href="m64108.html"><span class="toc-sec-num">20.2</span><span>劳动生产率与经济增长</span></a></li><li><a class="toc-module-link" href="m64112.html"><span class="toc-sec-num">20.3</span><span>经济增长的构成要素</span></a></li><li><a class="toc-module-link" href="m64102.html"><span class="toc-sec-num">20.4</span><span>经济趋同</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 21 章 失业</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64096.html"><span class="toc-sec-num">21.0</span><span>失业导言</span></a></li><li><a class="toc-module-link" href="m64100.html"><span class="toc-sec-num">21.1</span><span>经济学家如何定义和计算失业率</span></a></li><li><a class="toc-module-link" href="m64092.html"><span class="toc-sec-num">21.2</span><span>失业的演变规律与分布特征</span></a></li><li><a class="toc-module-link" href="m64090.html"><span class="toc-sec-num">21.3</span><span>短期内引发失业变动的原因</span></a></li><li><a class="toc-module-link" href="m64098.html"><span class="toc-sec-num">21.4</span><span>长期内引发失业变动的原因</span></a></li></ul></details><details class="toc-chapter" open="open"><summary class="toc-chapter-summary">第 22 章 通货膨胀</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64150.html"><span class="toc-sec-num">22.0</span><span>通货膨胀简介</span></a></li><li><a class="toc-module-link" href="m64146.html"><span class="toc-sec-num">22.1</span><span>追踪通货膨胀</span></a></li><li><a class="toc-module-link" href="m64154.html"><span class="toc-sec-num">22.2</span><span>如何衡量生活成本的变化</span></a></li><li><a class="toc-module-link" href="m64156.html"><span class="toc-sec-num">22.3</span><span>美国及其他国家的通货膨胀经历</span></a></li><li><a class="toc-module-link" href="m64139.html"><span class="toc-sec-num">22.4</span><span>关于通货膨胀的困惑</span></a></li><li><a class="toc-module-link active" href="m64138.html"><span class="toc-sec-num">22.5</span><span>指数化及其局限性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 23 章 国际贸易与资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64021.html"><span class="toc-sec-num">23.0</span><span>国际贸易与资本流动简介</span></a></li><li><a class="toc-module-link" href="m64147.html"><span class="toc-sec-num">23.1</span><span>衡量贸易余额</span></a></li><li><a class="toc-module-link" href="m64152.html"><span class="toc-sec-num">23.2</span><span>历史与国际视角下的贸易余额</span></a></li><li><a class="toc-module-link" href="m64155.html"><span class="toc-sec-num">23.3</span><span>贸易余额与金融资本流动</span></a></li><li><a class="toc-module-link" href="m64157.html"><span class="toc-sec-num">23.4</span><span>国民储蓄与投资恒等式</span></a></li><li><a class="toc-module-link" href="m64158.html"><span class="toc-sec-num">23.5</span><span>贸易逆差与顺差的利与弊</span></a></li><li><a class="toc-module-link" href="m64159.html"><span class="toc-sec-num">23.6</span><span>贸易水平与贸易余额的区别</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 24 章 总需求—总供给模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63805.html"><span class="toc-sec-num">24.0</span><span>总供给—总需求模型导言</span></a></li><li><a class="toc-module-link" href="m63812.html"><span class="toc-sec-num">24.1</span><span>需求与供给的宏观经济学视角</span></a></li><li><a class="toc-module-link" href="m63807.html"><span class="toc-sec-num">24.2</span><span>构建总需求与总供给模型</span></a></li><li><a class="toc-module-link" href="m63808.html"><span class="toc-sec-num">24.3</span><span>总供给的移动</span></a></li><li><a class="toc-module-link" href="m63809.html"><span class="toc-sec-num">24.4</span><span>总需求的移动</span></a></li><li><a class="toc-module-link" href="m63810.html"><span class="toc-sec-num">24.5</span><span>AD/AS 模型如何纳入经济增长、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63811.html"><span class="toc-sec-num">24.6</span><span>AD/AS 模型中的凯恩斯定律与萨伊定律</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 25 章 凯恩斯主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63849.html"><span class="toc-sec-num">25.0</span><span>凯恩斯主义视角导言</span></a></li><li><a class="toc-module-link" href="m63850.html"><span class="toc-sec-num">25.1</span><span>凯恩斯主义分析中的总需求</span></a></li><li><a class="toc-module-link" href="m63851.html"><span class="toc-sec-num">25.2</span><span>凯恩斯主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63852.html"><span class="toc-sec-num">25.3</span><span>菲利普斯曲线</span></a></li><li><a class="toc-module-link" href="m63853.html"><span class="toc-sec-num">25.4</span><span>凯恩斯主义关于市场力量的观点</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 26 章 新古典主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63798.html"><span class="toc-sec-num">26.0</span><span>新古典主义视角导言</span></a></li><li><a class="toc-module-link" href="m63802.html"><span class="toc-sec-num">26.1</span><span>新古典主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63803.html"><span class="toc-sec-num">26.2</span><span>新古典主义视角的政策含义</span></a></li><li><a class="toc-module-link" href="m63804.html"><span class="toc-sec-num">26.3</span><span>平衡凯恩斯主义模型与新古典主义模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 27 章 货币与银行</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63710.html"><span class="toc-sec-num">27.0</span><span>货币与银行导言</span></a></li><li><a class="toc-module-link" href="m63711.html"><span class="toc-sec-num">27.1</span><span>根据职能定义货币</span></a></li><li><a class="toc-module-link" href="m63712.html"><span class="toc-sec-num">27.2</span><span>货币的度量：通货、M1 与 M2</span></a></li><li><a class="toc-module-link" href="m63713.html"><span class="toc-sec-num">27.3</span><span>银行的作用</span></a></li><li><a class="toc-module-link" href="m63714.html"><span class="toc-sec-num">27.4</span><span>银行如何创造货币</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 28 章 货币政策与银行监管</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63716.html"><span class="toc-sec-num">28.0</span><span>货币政策与银行监管导言</span></a></li><li><a class="toc-module-link" href="m63726.html"><span class="toc-sec-num">28.1</span><span>联邦储备银行体系与中央银行</span></a></li><li><a class="toc-module-link" href="m63945.html"><span class="toc-sec-num">28.2</span><span>银行监管</span></a></li><li><a class="toc-module-link" href="m63944.html"><span class="toc-sec-num">28.3</span><span>中央银行如何执行货币政策</span></a></li><li><a class="toc-module-link" href="m63941.html"><span class="toc-sec-num">28.4</span><span>货币政策与经济结果</span></a></li><li><a class="toc-module-link" href="m63943.html"><span class="toc-sec-num">28.5</span><span>货币政策的陷阱</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 29 章 汇率与国际资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64190.html"><span class="toc-sec-num">29.0</span><span>汇率与国际资本流动导言</span></a></li><li><a class="toc-module-link" href="m64200.html"><span class="toc-sec-num">29.1</span><span>外汇市场的运作机制</span></a></li><li><a class="toc-module-link" href="m64192.html"><span class="toc-sec-num">29.2</span><span>外汇市场中的需求与供给变动</span></a></li><li><a class="toc-module-link" href="m64196.html"><span class="toc-sec-num">29.3</span><span>汇率的宏观经济效应</span></a></li><li><a class="toc-module-link" href="m64198.html"><span class="toc-sec-num">29.4</span><span>汇率政策</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 30 章 政府预算与财政政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63969.html"><span class="toc-sec-num">30.0</span><span>政府预算与财政政策导言</span></a></li><li><a class="toc-module-link" href="m63970.html"><span class="toc-sec-num">30.1</span><span>政府支出</span></a></li><li><a class="toc-module-link" href="m63971.html"><span class="toc-sec-num">30.2</span><span>税收</span></a></li><li><a class="toc-module-link" href="m63972.html"><span class="toc-sec-num">30.3</span><span>联邦赤字与国家债务</span></a></li><li><a class="toc-module-link" href="m63973.html"><span class="toc-sec-num">30.4</span><span>运用财政政策应对衰退、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63974.html"><span class="toc-sec-num">30.5</span><span>自动稳定器</span></a></li><li><a class="toc-module-link" href="m63975.html"><span class="toc-sec-num">30.6</span><span>相机抉择财政政策的现实难题</span></a></li><li><a class="toc-module-link" href="m63976.html"><span class="toc-sec-num">30.7</span><span>平衡预算之争</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 31 章 政府借贷的影响</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64113.html"><span class="toc-sec-num">31.0</span><span>政府借贷的影响导言</span></a></li><li><a class="toc-module-link" href="m64118.html"><span class="toc-sec-num">31.1</span><span>政府借贷如何影响投资与贸易余额</span></a></li><li><a class="toc-module-link" href="m64121.html"><span class="toc-sec-num">31.2</span><span>财政政策与贸易余额</span></a></li><li><a class="toc-module-link" href="m64114.html"><span class="toc-sec-num">31.3</span><span>政府借贷如何影响私人储蓄</span></a></li><li><a class="toc-module-link" href="m64137.html"><span class="toc-sec-num">31.4</span><span>财政政策、投资与经济增长</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 32 章 世界各国的宏观经济政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64022.html"><span class="toc-sec-num">32.0</span><span>世界各国的宏观经济政策导言</span></a></li><li><a class="toc-module-link" href="m64130.html"><span class="toc-sec-num">32.1</span><span>世界各国与经济体的多样性</span></a></li><li><a class="toc-module-link" href="m64133.html"><span class="toc-sec-num">32.2</span><span>提高各国的生活水平</span></a></li><li><a class="toc-module-link" href="m64135.html"><span class="toc-sec-num">32.3</span><span>世界各国失业的成因</span></a></li><li><a class="toc-module-link" href="m64124.html"><span class="toc-sec-num">32.4</span><span>不同国家和地区通货膨胀的成因</span></a></li><li><a class="toc-module-link" href="m64126.html"><span class="toc-sec-num">32.5</span><span>贸易余额问题</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 33 章 国际贸易</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63822.html"><span class="toc-sec-num">33.0</span><span>国际贸易简介</span></a></li><li><a class="toc-module-link" href="m63823.html"><span class="toc-sec-num">33.1</span><span>绝对优势与比较优势</span></a></li><li><a class="toc-module-link" href="m63824.html"><span class="toc-sec-num">33.2</span><span>当一国在所有商品上都拥有绝对优势时会发生什么</span></a></li><li><a class="toc-module-link" href="m63825.html"><span class="toc-sec-num">33.3</span><span>相似经济体之间的产业内贸易</span></a></li><li><a class="toc-module-link" href="m63826.html"><span class="toc-sec-num">33.4</span><span>削减国际贸易壁垒的益处</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 34 章 全球化与保护主义</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63827.html"><span class="toc-sec-num">34.0</span><span>全球化与保护主义简介</span></a></li><li><a class="toc-module-link" href="m63829.html"><span class="toc-sec-num">34.1</span><span>贸易保护主义：消费者对生产者的间接补贴</span></a></li><li><a class="toc-module-link" href="m63831.html"><span class="toc-sec-num">34.2</span><span>国际贸易对就业、工资和工作条件的影响</span></a></li><li><a class="toc-module-link" href="m63833.html"><span class="toc-sec-num">34.3</span><span>支持限制进口的论点</span></a></li><li><a class="toc-module-link" href="m63834.html"><span class="toc-sec-num">34.4</span><span>政府如何在全球、区域和国家层面制定贸易政策</span></a></li><li><a class="toc-module-link" href="m63835.html"><span class="toc-sec-num">34.5</span><span>贸易政策的权衡取舍</span></a></li></ul></details><div class="toc-part-label">附录</div><details class="toc-chapter"><summary class="toc-chapter-summary">附录 A：经济学原理中的数学应用</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63990.html"><span class="toc-sec-num">App A</span><span>经济学原理中的数学应用</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 B：无差异曲线</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63992.html"><span class="toc-sec-num">App B</span><span>无差异曲线</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 C：贴现现值</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63993.html"><span class="toc-sec-num">App C</span><span>贴现现值</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 D：支出—产出模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64270.html"><span class="toc-sec-num">App D</span><span>支出—产出模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 E：有限准备金环境下公开市场操作如何影响资产负债表</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m00001.html"><span class="toc-sec-num">App E</span><span>有限准备金环境下公开市场操作如何影响资产负债表</span></a></li></ul></details></aside>
+    <main class="main-content">
+      <div class="article-container">
+        <article><header class="module-header"><div class="module-kicker"><span>宏观经济学 · 第 22 章 通货膨胀 · § 22.5</span> <span class="status-pill status-pill-zh">简体中文译本</span></div><h1 class="module-title">指数化及其局限性</h1><p class="module-subtitle-en">Indexing and Its Limitations</p></header><div class="bilingual-header-bar"><div>简体中文译文</div><div>OpenStax English Original</div></div><div class="article-body"><div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>学习目标</span></div><div class="callout-body">
+<p>学完本节后，你将能够：</p>
+<ul>
+<li>解释指数化与通货膨胀之间的关系</li>
+<li>指出政府通过宏观经济政策控制通货膨胀的三种途径</li>
+</ul>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>Learning Objectives</span></div><div class="callout-body">
+<p>By the end of this section, you will be able to:</p>
+<ul>
+<li>Explain the relationship between indexing and inflation</li>
+<li>Identify three ways the government can control inflation through macroeconomic policy</li>
+</ul>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>当某项价格、工资或利率随通货膨胀自动调整时，经济学家便称之为<span class="term" data-en="indexed">指数化（indexed）</span>。指数化的支付金额会依据衡量通货膨胀的指数同步上调。在<span class="term" data-en="private markets">私人市场（private markets）</span>和政府项目中，可以看到形形色色的指数化安排。由于通货膨胀的负面效应在很大程度上源于它出人意料地影响了经济中的某些部分而未波及另一些部分——例如推高了人们支付的商品价格，却未提高劳动者领取的工资——因此，指数化能够在一定程度上减轻通货膨胀的痛感。</p>
+</div><div class="col-en"><p>When a price, wage, or interest rate is adjusted automatically with inflation, economists use the term <span class="term" data-en="indexed">indexed</span>. An indexed payment increases according to the index number that measures inflation. Those in <span class="term" data-en="private markets">private markets</span> and government programs observe a wide range of indexing arrangements. Since the negative effects of inflation depend in large part on having inflation unexpectedly affect one part of the economy but not another—say, increasing the prices that people pay but not the wages that workers receive—indexing will take some of the sting out of inflation.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idp17265568">私人市场中的指数化</h2>
+</div><div class="col-en"><h2 id="fs-idp17265568">Indexing in Private Markets</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>在 20 世纪 70 年代和 80 年代，工会普遍会在工资合同中谈妥<span class="term" data-en="cost-of-living adjustments (colas)">生活成本调整（cost-of-living adjustments，COLA）</span>条款，以保证工人工资能够跟上通货膨胀的步伐。这类合同有时会写成例如“COLA 加 3%”。于是，如果通货膨胀率为 5%，工资涨幅便自动定为 8%；而如果通货膨胀率升至 9%，工资涨幅便自动升至 12%。COLA 正是应用于工资领域的指数化形式。</p>
+</div><div class="col-en"><p>In the 1970s and 1980s, labor unions commonly negotiated wage contracts that had <span class="term" data-en="cost-of-living adjustments (colas)">cost-of-living adjustments (COLAs)</span> which guaranteed that their wages would keep up with inflation. These contracts were sometimes written as, for example, COLA plus 3%. Thus, if inflation was 5%, the wage increase would automatically be 8%, but if inflation rose to 9%, the wage increase would automatically be 12%. COLAs are a form of indexing applied to wages.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>贷款合同往往也内嵌了通货膨胀调整机制：一旦通货膨胀率上升 2 个百分点，金融机构收取的贷款利率也随之上升 2 个百分点。<span class="term" data-en="adjustable-rate mortgage (arm)">可调利率抵押贷款（adjustable-rate mortgage，ARM）</span>是一种用于购房的贷款，其利率随通货膨胀率（及市场利率）的变化而浮动。与固定利率贷款相比，选择 ARM 的借款人通常能够获得更低的初始利率。原因在于，采用 ARM 时，贷款人免受更高通货膨胀侵蚀实际贷款偿付额的风险，因此利率中的风险溢价部分可以相应降低。</p>
+</div><div class="col-en"><p>Loans often have built-in inflation adjustments, too, so that if the inflation rate rises by two percentage points, then the interest rate that a financial institution charges on the loan rises by two percentage points as well. An <span class="term" data-en="adjustable-rate mortgage (arm)">adjustable-rate mortgage (ARM)</span> is a type of loan that one can use to purchase a home in which the interest rate varies with the rate of inflation. Often, a borrower will be able to receive a lower interest rate if borrowing with an ARM, compared to a fixed-rate loan. The reason is that with an ARM, the lender is protected against the risk that higher inflation will reduce the real loan payments, and so the risk premium part of the interest rate can be correspondingly lower.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>许多持续性或长期商业合同中也包含价格随通货膨胀自动调整的条款。卖方青睐此类合同，因为即便实际通胀高于预期，自己也不会被锁死在偏低的名义售价上；买方同样欢迎此类合同，因为即便实际通胀低于预期，自己也不会被套牢在偏高的买价上。附带通货膨胀自动调整条款的合同，实质上是为借款方（买方）约定了实际价格，而非名义价格。</p>
+</div><div class="col-en"><p>A number of ongoing or long-term business contracts also have provisions that prices will adjust automatically according to inflation. Sellers like such contracts because they are not locked into a low nominal selling price if inflation turns out higher than expected. Buyers like such contracts because they are not locked into a high buying price if inflation turns out to be lower than expected. A contract with automatic adjustments for inflation in effect agrees on a real price for the borrower to pay, rather than a nominal price.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idm40555904">政府项目中的指数化</h2>
+</div><div class="col-en"><h2 id="fs-idm40555904">Indexing in Government Programs</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>许多政府项目也与通货膨胀挂钩实现了指数化。美国所得税税法规定，当个人收入超过特定门槛时，超出部分边际收入所适用的税率也会随之提高，这就是所谓“跨入更高税级”的含义。例如，根据美国国税局（IRS）的基础税率表，2020 年已婚合并申报纳税人的应税所得适用如下税率：0 美元至 19,750 美元部分适用 10%；19,751 美元至 80,250 美元部分适用 12%；80,251 美元至 171,050 美元部分适用 22%；171,051 美元至 326,600 美元部分适用 24%；326,601 美元至 414,700 美元部分适用 32%；414,701 美元至 622,050 美元部分适用 35%；622,051 美元及以上部分适用 37%。</p>
+</div><div class="col-en"><p>Many government programs are indexed to inflation. The U.S. income tax code is designed so that as a person’s income rises above certain levels, the tax rate on the marginal income earned rises as well. That is what the expression “move into a higher tax bracket” means. For example, according to the basic tax tables from the Internal Revenue Service, in 2020, a married person filing jointly owed 10% of all taxable income from $0 to $19,750; 12% of all income from $19,751 to $80,250; 22% of all taxable income from $80,251 to $171,050; 24% of all taxable income from $171,051 to $326,600; 32% of all taxable income from $326,601 to $414,700; 35% of all taxable income from $414,701 to $622,050; and 37% of all income from $622,051 and above.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>由于税法其余部分条款繁复，仅凭这些数字很难算出某位个人确切应向政府缴纳多少税款，但这些数字清楚展现了基本规律：随着边际收入的增加，适用税率逐步递增。直到 20 世纪 70 年代末，每当名义工资随通货膨胀上涨时，即便人们的实际收入分毫未增，也会被推入更高的税级，导致纳税占收入的比例上升。1981 年，美国政府消除了这种“税级攀升”（bracket creep）现象。如今，触发更高税率的收入门槛均已实行指数化，随通货膨胀自动上调。</p>
+</div><div class="col-en"><p>Because of the many complex provisions in the rest of the tax code, it is difficult to determine exactly the taxes an individual owes the government based on these numbers, but the numbers illustrate the basic theme that tax rates rise as the marginal dollar of income rises. Until the late 1970s, if nominal wages increased along with inflation, people were moved into higher tax brackets and owed a higher proportion of their income in taxes, even though their real income had not risen. In 1981, the government eliminated this “bracket creep”. Now, the income levels where higher tax rates kick in are indexed to rise automatically with inflation.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>社会保障计划（美国社保）则提供了政府项目指数化的另外两个例证。自<span class="term" data-en="social security indexing act of 1972">《1972 年社会保障指数化法案》（Social Security Indexing Act of 1972）</span>通过以来，社保福利待遇每年都会随消费者价格指数同步上调。同时，社会保障计划由薪资税提供资金来源，政府对劳动收入在一定上限以内的部分征收薪资税——2020 年该上限为 137,700 美元。政府每年也会依据通货膨胀率上调这一收入上限，从而使社保税基的指数化增长与福利水平的指数化提升保持同步。</p>
+</div><div class="col-en"><p>The Social Security program offers two examples of indexing. Since the passage of the <span class="term" data-en="social security indexing act of 1972">Social Security Indexing Act of 1972</span>, the level of Social Security benefits increases each year along with the Consumer Price Index. Also, Social Security is funded by payroll taxes, which the government imposes on the income earned up to a certain amount—$137,700 in 2020. The government adjusts this level of income upward each year according to the rate of inflation, so that an indexed increase in the Social Security tax base accompanies the indexed rise in the benefit level.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>政府项目受指数化影响的又一实例发生在 1996 年：美国政府开始发行指数化<span class="term" data-en="bonds">债券（bonds）</span>。债券是美国政府（以及许多私营企业）借入资金的工具，即投资者购买债券，政府到期还本付息。传统上，政府债券支付固定利率。这种安排曾令负债的政府存在纵容通货膨胀的动机，因为政府得以用因通胀而贬值的美元、以更低的实际利率偿还过往债务。然而，指数化债券承诺在无论出现多高通货膨胀率的基础上，额外支付一个固定的实际利率。对于正在做长期规划且担忧通胀风险的退休人员而言，无论通胀处于何种水平都能保证回报率跑赢通胀的指数化债券，无疑是一项令人安心的投资选择。</p>
+</div><div class="col-en"><p>As yet another example of a government program affected by indexing, in 1996 the U.S., government began offering indexed <span class="term" data-en="bonds">bonds</span>. Bonds are means by which the U.S. government (and many private-sector companies as well) borrows money; that is, investors buy the bonds, and then the government repays the money with interest. Traditionally, government bonds have paid a fixed rate of interest. This policy gave a government that had borrowed an incentive to encourage inflation, because it could then repay its past borrowing in inflated dollars at a lower real interest rate. However, indexed bonds promise to pay a certain real rate of interest above whatever inflation rate occurs. In the case of a retiree trying to plan for the long term and worried about the risk of inflation, for example, indexed bonds that guarantee a rate of return higher than inflation—no matter the level of inflation—can be a very comforting investment.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idm6030352">指数化会削弱人们对通货膨胀的警惕吗？</h2>
+</div><div class="col-en"><h2 id="fs-idm6030352">Might Indexing Reduce Concern over Inflation?</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>指数化乍看之下似乎是一项显而易见的有益举措。毕竟，当个人、企业和政府项目都针对通货膨胀实现了指数化保护之后，人们便不必过度担忧任意的财富再分配及通货膨胀的其他副作用。</p>
+</div><div class="col-en"><p>Indexing may seem like an obviously useful step. After all, when individuals, firms, and government programs are indexed against inflation, then people can worry less about arbitrary redistributions and other effects of inflation.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>然而，一些最坚决反对通货膨胀的人士却对指数化深表忧虑。他们指出，指数化永远只能是局部的。并非每位雇主都会给员工提供 COLA 条款；并非所有企业都能假定自身的成本与营收会与总体通货膨胀率步调一致地齐升；并非所有借款人和储户面临的利率都会精确匹配通货膨胀。但是，随着局部通胀指数化日益普及，社会上反对通货膨胀的政治阻力却可能随之减弱。试想，当社保待遇免受通胀侵蚀的老年人，或者通过可调利率贷款放出资金的银行，不再像从前那样在意通胀是否升温时，反通胀的呼声便会减弱。在一个部分群体享有通胀指数化保护而另一部分群体缺乏保护的世界里，精通金融的企业和投资者总能设法寻找避险途径，而缺乏金融专业知识的普通民众和小型企业却往往承受最沉重的打击。</p>
+</div><div class="col-en"><p>However, some of the fiercest opponents of inflation express grave concern about indexing. They point out that indexing is always partial. Not every employer will provide COLAs for workers. Not all companies can assume that costs and revenues will rise in lockstep with the general rates of inflation. Not all interest rates for borrowers and savers will change to match inflation exactly. However, as partial inflation indexing spreads, the political opposition to inflation may diminish. After all, older people whose Social Security benefits are protected against inflation, or banks that have loaned their money with adjustable-rate loans, no longer have as much reason to care whether inflation heats up. In a world where some people are indexed against inflation and some are not, financially savvy businesses and investors may seek out ways to be protected against inflation, while the financially unsophisticated and small businesses may feel it the most.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idp10062352">应对通货膨胀的政策讨论预览</h2>
+</div><div class="col-en"><h2 id="fs-idp10062352">A Preview of Policy Discussions of Inflation</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>本章重点探讨了经济学家如何衡量通货膨胀、历史上的通胀经历、如何将名义变量换算为实际变量、通货膨胀如何影响经济，以及指数化机制如何运作。对于通货膨胀的成因，我们仅略作点拨，也尚未深入讨论政府应对通货膨胀的政策。我们将在后续章节对这些问题展开全面剖析，不过在此先行做一番简要预览颇有助益。</p>
+</div><div class="col-en"><p>This chapter has focused on how economists measure inflation, historical experience with inflation, how to adjust nominal variables into real ones, how inflation affects the economy, and how indexing works. We have barely hinted at the causes of inflation, and we have not addressed government policies to deal with inflation. We will examine these issues in depth in other chapters. However, it is useful to offer a preview here.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>通货膨胀的成因可以用一句话概括：过多的美元追逐过少的商品。20 世纪初的几轮通胀狂潮均爆发在战争之后——战争期间政府开支异常庞大，但全社会生产都投入了战备，可供消费者购买的商品寥寥无几。各国政府在战时还普遍实施价格管制；战后管制一经取消，积压已久的购买力喷薄而出，便迅速推高了通货膨胀。反之，如果是过少的美元追逐过多的商品，通货膨胀率就会下降，甚至演变为通货紧缩。因此，经济活动放缓——如重大衰退和大萧条时期——通常伴随着通货膨胀回落乃至彻底的通货紧缩。</p>
+</div><div class="col-en"><p>We can sum up the cause of inflation in one phrase: Too many dollars chasing too few goods. The great surges of inflation early in the twentieth century came after wars, which are a time when government spending is very high, but consumers have little to buy, because production is going to the war effort. Governments also commonly impose price controls during wartime. After the war, the price controls end and pent-up buying power surges forth, driving up inflation. Otherwise, if too few dollars are chasing too many goods, then inflation will decline or even turn into deflation. Therefore, we typically associate slowdowns in economic activity, as in major recessions and the Great Depression, with a reduction in inflation or even outright deflation.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>其中的政策含义显而易见：要想避免通货膨胀，整个经济体中购买力的增长速度必须与商品产出的增长速度大致保持一致。因此，政府可以运用宏观经济政策——通过税收、财政支出以及对利率和信贷的调控——来影响购买力总量，进而推升通货膨胀或将其压低至较低水平。</p>
+
+</div><div class="col-en"><p>The policy implications are clear. If we are to avoid inflation, the amount of purchasing power in the economy must grow at roughly the same rate as the production of goods. Macroeconomic policies that the government can use to affect the amount of purchasing power—through taxes, spending, and regulation of interest rates and credit—can thus cause inflation to rise or reduce inflation to lower levels.</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-bring-it-home" data-callout="bring-it-home"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◆</span>回归现实</span><span class="callout-title">疫情期间的通货膨胀——重返 20 世纪 70 年代，还是暂时性调整？</span></div><div class="callout-body">
+<p>新冠疫情引发的经济衰退给我们的经济带来了形形色色的冲击，通货膨胀便是其中之一。疫情期间，随着人们转向远程办公并取消出行计划，汽油和汽车等商品的价格一度下跌。然而，当经济在 2021 年初开始从疫情中复苏时，这些商品的价格开始大幅攀升。政府通过经济刺激支票和失业救济金向经济注入大量现金，进一步助推了物价上涨。此外，疫情还在全球供应链的各个环节引发了普遍短缺，进一步推高了价格（几章之后讨论总供给与总需求时，你将更深入地学习这一机制）。</p>
+<p>随着 2021 年总体年化通货膨胀率突破 6%，未来几年的核心问题在于：我们究竟会像 20 世纪 70 年代和 80 年代初那样面临 9%、10% 甚至更高的长期高通胀，还是只是短暂波动？一些经济学家认为，疫情诱发的通货膨胀只是一次暂时性调整——事实上，2010 年和 2011 年美国经济从大衰退中复苏时，二手车和汽油价格也曾大幅飙升。另一些经济学家则更担心这种高通胀会持久存在。截至 2022 年初，经济各领域的短缺现象依然延续；而且一旦消费者预期未来会出现更高的通货膨胀，为了规避日后物价进一步上涨，他们就会提前抢购商品，从而使高通胀成为一种自我实现的预言。</p>
+<p>正如你此前所学，虽然经济学家对通货膨胀的担忧相对温和，但它始终是消费者高度关切的核心问题。无论如何，通货膨胀必须伴随着生活水平的提升，否则便可能对整个经济造成重大冲击。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-bring-it-home" data-callout="bring-it-home"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◆</span>Bring It Home</span><span class="callout-title">Inflation in a Pandemic—A Return to the 1970s, or a Temporary Adjustment?</span></div><div class="callout-body">
+<p>The pandemic-induced recession caused all sorts of disruptions to our economy, including inflation. During the pandemic, the prices for goods like gas and cars fell as people shifted to remote work and canceled travel plans. But as the economy started to recover from the pandemic in early 2021, we started to see large increases in these prices. Higher prices were also fueled by the injections of cash into the economy through stimulus checks and unemployment benefits. The pandemic also caused shortages throughout the global supply chain, further pushing prices up (you'll learn more about this idea in a few chapters when we talk about aggregate supply and demand).</p>
+<p>With headline annualized inflation rates in 2021 exceeding 6%, the question in the next few years is whether we'll see permanently high inflation rates of 9%, 10%, or more, like we did in the 1970s and early-1980s. Some economists believe the pandemic-induced inflation is just a transitory adjustment—indeed, used car and gasoline prices rose dramatically in 2010 and 2011 as well, as we were recovering from the Great Recession. Others are more concerned that the inflation is permanent. Shortages continue to exist throughout the economy as of early 2022, and if consumers expect higher inflation, it can be a self-fulfilling prophecy, as they start buying things now in order to avoid future bouts of inflation.</p>
+<p>As you learned about earlier, inflation is a major concern of consumers, if less of an issue among economists. But inflation should be matched by increases in living standards, otherwise there could be major implications for the economy.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="summary">
+<h2 id="fs-idp11765440">核心概念与小结</h2>
+<p>如果某项支付金额能够随通货膨胀自动调整，则称其为指数化的。私营部门中指数化的例子包括附带生活成本调整（COLA）条款的工资合同以及可调利率抵押贷款（ARM）等贷款协议；公共部门中指数化的例子包括个人所得税税级以及社会保障计划支付。</p>
+</section>
+</div><div class="col-en"><section class="summary">
+<h2 id="fs-idp11765440">Key Concepts and Summary</h2>
+<p>A payment is indexed if it is automatically adjusted for inflation. Examples of indexing in the private sector include wage contracts with cost-of-living adjustments (COLAs) and loan agreements like adjustable-rate mortgages (ARMs). Examples of indexing in the public sector include tax brackets and Social Security payments.</p>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="self-check-questions">
+<h2 id="fs-idm39988016">自测题</h2>
+<div class="exercise" id="fs-idm54829936" data-num="30">
+<p><strong>30.</strong> 通货膨胀上升应当如何影响可调利率抵押贷款的利率？</p>
+<details class="solution" id="fs-idp41728672">
+<summary>参考答案</summary>
+<div class="solution-body">
+<p>较高的通货膨胀会拉低固定利率抵押贷款的实际利率。由于可调利率抵押贷款（ARM）的利率可以随市场变化调整，因此较高的通货膨胀会导致 ARM 的利率相应上升。</p>
+</div>
+</details>
+</div>
+<div class="exercise" id="fs-idm2013408" data-num="31">
+<p><strong>31.</strong> 固定利率抵押贷款在整个贷款期限内（无论是 15 年还是 30 年）保持利率不变。相比之下，可调利率抵押贷款的利率在整个存续期内会随市场利率变动。如果通货膨胀率意外下降 3%，持有可调利率抵押贷款的房主可能会遇到什么情况？</p>
+<details class="solution" id="fs-idp1433344">
+<summary>参考答案</summary>
+<div class="solution-body">
+<p>由于该抵押贷款采用可调利率，为了维持实际利率不变，贷款利率应与通货膨胀率同步下降 3%。</p>
+</div>
+</details>
+</div>
+</section>
+</div><div class="col-en"><section class="self-check-questions">
+<h2 id="fs-idm39988016">Self-Check Questions</h2>
+<div class="exercise" id="fs-idm54829936" data-num="30">
+<p><strong>30.</strong> How should an increase in inflation affect the interest rate on an adjustable-rate mortgage?</p>
+<details class="solution" id="fs-idp41728672">
+<summary>Solution</summary>
+<div class="solution-body">
+<p>Higher inflation reduces real interest rates on fixed rate mortgages. Because ARMs can be adjusted, higher inflation leads to higher interest rates on ARMs.</p>
+</div>
+</details>
+</div>
+<div class="exercise" id="fs-idm2013408" data-num="31">
+<p><strong>31.</strong> A fixed-rate mortgage has the same interest rate over the life of the loan, whether the mortgage is for 15 or 30 years. By contrast, an adjustable-rate mortgage changes with market interest rates over the life of the mortgage. If inflation falls unexpectedly by 3%, what would likely happen to a homeowner with an adjustable-rate mortgage?</p>
+<details class="solution" id="fs-idp1433344">
+<summary>Solution</summary>
+<div class="solution-body">
+<p>Because the mortgage has an adjustable rate, the rate should fall by 3%, the same as inflation, to keep the real interest rate the same.</p>
+</div>
+</details>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="review-questions">
+<h2 id="fs-idm50363664">复习题</h2>
+<div class="exercise" id="fs-idm44531696" data-num="32">
+<p><strong>32.</strong> 什么是指数化？</p>
+</div>
+<div class="exercise" id="fs-idp2373408" data-num="33">
+<p><strong>33.</strong> 请列举私营部门和公共部门中的若干指数化形式。</p>
+</div>
+</section>
+</div><div class="col-en"><section class="review-questions">
+<h2 id="fs-idm50363664">Review Questions</h2>
+<div class="exercise" id="fs-idm44531696" data-num="32">
+<p><strong>32.</strong> What is indexing?</p>
+</div>
+<div class="exercise" id="fs-idp2373408" data-num="33">
+<p><strong>33.</strong> Name several forms of indexing in the private and public sector.</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="critical-thinking">
+<h2 id="fs-idp13610896">批判性思考题</h2>
+<div class="exercise" id="fs-idm48008912" data-num="34">
+<p><strong>34.</strong> 既然政府举债后能够从非预期通货膨胀中获益，为什么政府还会选择发行指数化债券？</p>
+</div>
+<div class="exercise" id="fs-idm40282064" data-num="35">
+<p><strong>35.</strong> 你认为“完全指数化”有可能实现吗？为什么？</p>
+</div>
+</section>
+</div><div class="col-en"><section class="critical-thinking">
+<h2 id="fs-idp13610896">Critical Thinking Questions</h2>
+<div class="exercise" id="fs-idm48008912" data-num="34">
+<p><strong>34.</strong> If a government gains from unexpected inflation when it borrows, why would it choose to offer indexed bonds?</p>
+</div>
+<div class="exercise" id="fs-idm40282064" data-num="35">
+<p><strong>35.</strong> Do you think perfect indexing is possible? Why or why not?</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="problems">
+<h2 id="fs-idm60206400">计算与应用题</h2>
+<div class="exercise" id="fs-idm72418096" data-num="36">
+<p><strong>36.</strong> 如果通货膨胀率意外上升 5%，请指出下列各方分别会受益、受损还是不受影响：</p>
+<ol>
+<li><strong>(a)</strong> 签有 COLA 工资合同的工会成员</li>
+<li><strong>(b)</strong> 在银行保险箱中存有大量现金的人</li>
+<li><strong>(c)</strong> 按固定利率发放贷款的银行</li>
+<li><strong>(d)</strong> 还要再过 11 个月才轮到加薪的雇员</li>
+</ol>
+</div>
+<div class="exercise" id="fs-idm18593952" data-num="37">
+<p><strong>37.</strong> 即将退休的罗莎莉（Rosalie）知道，16 年后退休时公司会向她发放一笔 20,000 美元的一次性给付。然而，如果每年的通货膨胀率为 6%，那么这笔 20,000 美元折合今天的美元具有多少购买力？<em>提示</em>：先计算这 16 年间价格水平的总涨幅。</p>
+</div>
+</section>
+</div><div class="col-en"><section class="problems">
+<h2 id="fs-idm60206400">Problems</h2>
+<div class="exercise" id="fs-idm72418096" data-num="36">
+<p><strong>36.</strong> If inflation rises unexpectedly by 5%, indicate for each of the following whether the economic actor is helped, hurt, or unaffected:</p>
+<ol>
+<li><strong>(a)</strong> A union member with a COLA wage contract</li>
+<li><strong>(b)</strong> Someone with a large stash of cash in a safe deposit box</li>
+<li><strong>(c)</strong> A bank lending money at a fixed rate of interest</li>
+<li><strong>(d)</strong> A person who is not due to receive a pay raise for another 11 months</li>
+</ol>
+</div>
+<div class="exercise" id="fs-idm18593952" data-num="37">
+<p><strong>37.</strong> Rosalie the Retiree knows that when she retires in 16 years, her company will give her a one-time payment of $20,000. However, if the inflation rate is 6% per year, how much buying power will that $20,000 have when measured in today’s dollars? <em>Hint</em>: Start by calculating the rise in the price level over the 16 years.</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="references">
+<h2 id="fs-idp9903552">参考文献</h2>
+<p>Wines, Michael. “How Bad is Inflation in Zimbabwe?” <em>The New York Times</em>, May 2, 2006. http://www.nytimes.com/2006/05/02/world/africa/02zimbabwe.html?pagewanted=all&amp;_r=0.</p>
+<p>Hanke, Steve H. “R.I.P. Zimbabwe Dollar.” <em>CATO Institute</em>. Accessed December 31, 2013. http://www.cato.org/zimbabwe.</p>
+<p>Massachusetts Institute of Technology. 2015. "Billion Prices Project." Accessed March 4, 2015. http://bpp.mit.edu/usa/.</p>
+</section>
+</div><div class="col-en"><section class="references">
+<h2 id="fs-idp9903552">References</h2>
+<p>Wines, Michael. “How Bad is Inflation in Zimbabwe?” <em>The New York Times</em>, May 2, 2006. http://www.nytimes.com/2006/05/02/world/africa/02zimbabwe.html?pagewanted=all&amp;_r=0.</p>
+<p>Hanke, Steve H. “R.I.P. Zimbabwe Dollar.” <em>CATO Institute</em>. Accessed December 31, 2013. http://www.cato.org/zimbabwe.</p>
+<p>Massachusetts Institute of Technology. 2015. "Billion Prices Project." Accessed March 4, 2015. http://bpp.mit.edu/usa/.</p>
+</section>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="glossary">核心术语表</h2>
+</div><div class="col-en"><h2 id="glossary">Glossary</h2>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><dl>
+<dt data-en="adjustable-rate mortgage (arm)">可调利率抵押贷款（adjustable-rate mortgage，ARM）</dt>
+<dd>借款人用于购房的一种抵押贷款，其利率随市场利率的变化而浮动。</dd>
+<dt data-en="cost-of-living adjustments (colas)">生活成本调整（cost-of-living adjustments，COLA）</dt>
+<dd>合同中规定工资增长幅度与通货膨胀保持同步的条款。</dd>
+<dt data-en="indexed">指数化（indexed）</dt>
+<dd>价格、工资或利率根据通货膨胀的变化自动作出调整的机制或状态。</dd>
+</dl></div><div class="col-en"><dl>
+<dt data-en="adjustable-rate mortgage (arm)">adjustable-rate mortgage (ARM)</dt>
+<dd>a loan a borrower uses to purchase a home in which the interest rate varies with market interest rates</dd>
+<dt data-en="cost-of-living adjustments (colas)">cost-of-living adjustments (COLAs)</dt>
+<dd>a contractual provision that wage increases will keep up with inflation</dd>
+<dt data-en="indexed">indexed</dt>
+<dd>a price, wage, or interest rate is adjusted automatically for inflation</dd>
+</dl></div></div></div><nav class="pager" aria-label="章节导航"><a class="pager-card pager-prev" href="m64139.html"><span class="pager-dir">← 上一节</span><span class="pager-title">22.4 关于通货膨胀的困惑</span></a><a class="pager-card pager-next" href="m64021.html"><span class="pager-dir">下一节 →</span><span class="pager-title">23.0 国际贸易与资本流动简介</span></a></nav></article>
+        <footer class="site-footer">
+          <div>
+            <strong>经济学原理（第三版）</strong>（原著：<em>Principles of Economics 3e</em>，OpenStax / Rice University）。
+            原著由 <a href="https://openstax.org/details/books/principles-economics-3e" target="_blank" rel="noopener">OpenStax</a> 依据 CC BY 4.0 协议公开发布；本简体中文译本及重绘矢量图表采用
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 协议发布。
+            <a href="about.html">查看完整版权与致谢声明</a>。
+          </div>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <div id="search-backdrop" class="search-backdrop" role="dialog" aria-modal="true" aria-label="全书搜索">
+    <div class="search-dialog">
+      <div class="search-input-wrap">
+        <span>🔍</span>
+        <input id="search-modal-input" class="search-modal-input" type="search" placeholder="搜索中英文正文、章节标题或核心术语…" autocomplete="off" />
+        <span class="kbd-hint">ESC</span>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="assets/glossary_data.js"></script>
+  <script src="assets/search_index.js"></script>
+  <script src="assets/web.js"></script>
+</body>
+</html>

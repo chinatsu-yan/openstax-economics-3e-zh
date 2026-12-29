@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>23.1 衡量贸易余额 — 经济学原理（第三版）</title>
+  <link rel="stylesheet" href="assets/katex/katex.min.css" />
+  <link rel="stylesheet" href="assets/web.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button type="button" id="btn-sidebar" class="tool-btn tool-btn-icon" title="展开/收起目录" aria-label="切换目录">☰</button>
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark">经</span>
+        <span>经济学原理（第三版）</span>
+      </a>
+      <span class="breadcrumb-sep">/</span>
+      <span class="topbar-crumb">第 23 章 国际贸易与资本流动 / 衡量贸易余额</span>
+    </div>
+    <div class="topbar-right">
+      <button type="button" id="btn-bilingual" class="tool-btn" title="切换纯中文与中英双语对照视图">纯中文 / 对照</button>
+      <button type="button" id="btn-search" class="tool-btn" title="全文检索 (Ctrl+K 或 /)">🔍 搜索 <span class="kbd-hint">/</span></button>
+      <button type="button" id="btn-font-dec" class="tool-btn tool-btn-icon" title="缩小字号" aria-label="缩小字号">A-</button>
+      <button type="button" id="btn-font-inc" class="tool-btn tool-btn-icon" title="增大字号" aria-label="增大字号">A+</button>
+      <button type="button" id="btn-theme" class="tool-btn" title="切换深浅主题">☾ 深色</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="全书目录"><div class="sidebar-nav-links"><a class="sidebar-pill" href="index.html">首页</a><a class="sidebar-pill" href="glossary.html">术语表</a><a class="sidebar-pill" href="about.html">版权</a></div><div class="toc-part-label">前言与导读</div><details class="toc-chapter"><summary class="toc-chapter-summary">前言</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64268.html"><span>前言</span></a></li></ul></details><div class="toc-part-label">微观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 1 章 欢迎走进经济学！</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63579.html"><span class="toc-sec-num">1.0</span><span>导言</span></a></li><li><a class="toc-module-link" href="m63580.html"><span class="toc-sec-num">1.1</span><span>什么是经济学，它为何如此重要？</span></a></li><li><a class="toc-module-link" href="m63581.html"><span class="toc-sec-num">1.2</span><span>微观经济学与宏观经济学</span></a></li><li><a class="toc-module-link" href="m63582.html"><span class="toc-sec-num">1.3</span><span>经济学家如何运用理论与模型理解经济问题</span></a></li><li><a class="toc-module-link" href="m63584.html"><span class="toc-sec-num">1.4</span><span>如何组织经济体：经济体制概览</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 2 章 稀缺世界中的选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63593.html"><span class="toc-sec-num">2.0</span><span>稀缺世界中的选择简介</span></a></li><li><a class="toc-module-link" href="m63594.html"><span class="toc-sec-num">2.1</span><span>个人如何基于预算约束作出选择</span></a></li><li><a class="toc-module-link" href="m63610.html"><span class="toc-sec-num">2.2</span><span>生产可能性边界与社会选择</span></a></li><li><a class="toc-module-link" href="m63611.html"><span class="toc-sec-num">2.3</span><span>回应针对经济学思维方式的质疑</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 3 章 需求与供给</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63600.html"><span class="toc-sec-num">3.0</span><span>需求与供给简介</span></a></li><li><a class="toc-module-link" href="m63601.html"><span class="toc-sec-num">3.1</span><span>商品与服务市场中的需求、供给与均衡</span></a></li><li><a class="toc-module-link" href="m63602.html"><span class="toc-sec-num">3.2</span><span>商品与服务的需求移动与供给移动</span></a></li><li><a class="toc-module-link" href="m63603.html"><span class="toc-sec-num">3.3</span><span>均衡价格与均衡数量的变动：四步分析法</span></a></li><li><a class="toc-module-link" href="m63604.html"><span class="toc-sec-num">3.4</span><span>价格上限与价格下限</span></a></li><li><a class="toc-module-link" href="m63605.html"><span class="toc-sec-num">3.5</span><span>需求、供给与效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 4 章 劳动力市场与金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63595.html"><span class="toc-sec-num">4.0</span><span>劳动力市场与金融市场简介</span></a></li><li><a class="toc-module-link" href="m63596.html"><span class="toc-sec-num">4.1</span><span>劳动力市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63597.html"><span class="toc-sec-num">4.2</span><span>金融市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63599.html"><span class="toc-sec-num">4.3</span><span>作为高效信息传递机制的市场体系</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 5 章 弹性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63915.html"><span class="toc-sec-num">5.0</span><span>弹性简介</span></a></li><li><a class="toc-module-link" href="m63916.html"><span class="toc-sec-num">5.1</span><span>需求价格弹性与供给价格弹性</span></a></li><li><a class="toc-module-link" href="m63917.html"><span class="toc-sec-num">5.2</span><span>弹性的极端情形与恒定弹性</span></a></li><li><a class="toc-module-link" href="m63925.html"><span class="toc-sec-num">5.3</span><span>弹性与定价</span></a></li><li><a class="toc-module-link" href="m63929.html"><span class="toc-sec-num">5.4</span><span>价格以外领域的弹性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 6 章 消费者选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63895.html"><span class="toc-sec-num">6.0</span><span>消费者选择简介</span></a></li><li><a class="toc-module-link" href="m63893.html"><span class="toc-sec-num">6.1</span><span>消费选择</span></a></li><li><a class="toc-module-link" href="m63894.html"><span class="toc-sec-num">6.2</span><span>收入与价格变动如何影响消费选择</span></a></li><li><a class="toc-module-link" href="m63892.html"><span class="toc-sec-num">6.3</span><span>行为经济学：消费者选择的另一种分析框架</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 7 章 生产、成本与行业结构</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63680.html"><span class="toc-sec-num">7.0</span><span>生产、成本与行业结构简介</span></a></li><li><a class="toc-module-link" href="m63677.html"><span class="toc-sec-num">7.1</span><span>显性成本与隐性成本、会计利润与经济利润</span></a></li><li><a class="toc-module-link" href="m63678.html"><span class="toc-sec-num">7.2</span><span>短期生产</span></a></li><li><a class="toc-module-link" href="m63679.html"><span class="toc-sec-num">7.3</span><span>短期成本</span></a></li><li><a class="toc-module-link" href="m63681.html"><span class="toc-sec-num">7.4</span><span>长期生产</span></a></li><li><a class="toc-module-link" href="m63682.html"><span class="toc-sec-num">7.5</span><span>长期成本</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 8 章 完全竞争</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63797.html"><span class="toc-sec-num">8.0</span><span>完全竞争简介</span></a></li><li><a class="toc-module-link" href="m63837.html"><span class="toc-sec-num">8.1</span><span>完全竞争及其重要意义</span></a></li><li><a class="toc-module-link" href="m63906.html"><span class="toc-sec-num">8.2</span><span>完全竞争企业如何做出产出决策</span></a></li><li><a class="toc-module-link" href="m63836.html"><span class="toc-sec-num">8.3</span><span>长期内的进入与退出决策</span></a></li><li><a class="toc-module-link" href="m63896.html"><span class="toc-sec-num">8.4</span><span>完全竞争市场的效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 9 章 垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63911.html"><span class="toc-sec-num">9.0</span><span>垄断简介</span></a></li><li><a class="toc-module-link" href="m63913.html"><span class="toc-sec-num">9.1</span><span>垄断是如何形成的：进入壁垒</span></a></li><li><a class="toc-module-link" href="m63942.html"><span class="toc-sec-num">9.2</span><span>利润最大化的垄断企业如何选择产量和价格</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 10 章 垄断竞争与寡头垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63855.html"><span class="toc-sec-num">10.0</span><span>垄断竞争与寡头垄断简介</span></a></li><li><a class="toc-module-link" href="m63857.html"><span class="toc-sec-num">10.1</span><span>垄断竞争</span></a></li><li><a class="toc-module-link" href="m63856.html"><span class="toc-sec-num">10.2</span><span>寡头垄断</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 11 章 垄断与反垄断政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63886.html"><span class="toc-sec-num">11.0</span><span>垄断与反垄断政策简介</span></a></li><li><a class="toc-module-link" href="m63887.html"><span class="toc-sec-num">11.1</span><span>企业合并</span></a></li><li><a class="toc-module-link" href="m63888.html"><span class="toc-sec-num">11.2</span><span>管制反竞争行为</span></a></li><li><a class="toc-module-link" href="m63889.html"><span class="toc-sec-num">11.3</span><span>管制自然垄断</span></a></li><li><a class="toc-module-link" href="m63891.html"><span class="toc-sec-num">11.4</span><span>放松管制大实验</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 12 章 环境保护与负外部性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63688.html"><span class="toc-sec-num">12.0</span><span>环境保护与负外部性简介</span></a></li><li><a class="toc-module-link" href="m63689.html"><span class="toc-sec-num">12.1</span><span>污染的经济学分析</span></a></li><li><a class="toc-module-link" href="m63690.html"><span class="toc-sec-num">12.2</span><span>命令控制型管制</span></a></li><li><a class="toc-module-link" href="m63691.html"><span class="toc-sec-num">12.3</span><span>市场导向型环境政策工具</span></a></li><li><a class="toc-module-link" href="m63693.html"><span class="toc-sec-num">12.4</span><span>美国环境法的收益与成本</span></a></li><li><a class="toc-module-link" href="m63695.html"><span class="toc-sec-num">12.5</span><span>国际环境问题</span></a></li><li><a class="toc-module-link" href="m63696.html"><span class="toc-sec-num">12.6</span><span>经济产出与环境保护之间的权衡</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 13 章 正外部性与公共物品</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63697.html"><span class="toc-sec-num">13.0</span><span>正外部性与公共物品简介</span></a></li><li><a class="toc-module-link" href="m63698.html"><span class="toc-sec-num">13.1</span><span>创新投资</span></a></li><li><a class="toc-module-link" href="m63699.html"><span class="toc-sec-num">13.2</span><span>政府如何鼓励创新</span></a></li><li><a class="toc-module-link" href="m63700.html"><span class="toc-sec-num">13.3</span><span>公共物品</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 14 章 劳动力市场与收入</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63935.html"><span class="toc-sec-num">14.0</span><span>劳动力市场与收入简介</span></a></li><li><a class="toc-module-link" href="m63937.html"><span class="toc-sec-num">14.1</span><span>劳动力市场理论</span></a></li><li><a class="toc-module-link" href="m63938.html"><span class="toc-sec-num">14.2</span><span>不完全竞争劳动力市场中的工资与就业</span></a></li><li><a class="toc-module-link" href="m63939.html"><span class="toc-sec-num">14.3</span><span>劳动力市场供给方的市场势力：工会</span></a></li><li><a class="toc-module-link" href="m63940.html"><span class="toc-sec-num">14.4</span><span>双边垄断</span></a></li><li><a class="toc-module-link" href="m64067.html"><span class="toc-sec-num">14.5</span><span>就业歧视</span></a></li><li><a class="toc-module-link" href="m64068.html"><span class="toc-sec-num">14.6</span><span>移民</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 15 章 贫困与经济不平等</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63897.html"><span class="toc-sec-num">15.0</span><span>贫困与经济不平等简介</span></a></li><li><a class="toc-module-link" href="m63907.html"><span class="toc-sec-num">15.1</span><span>划定贫困线</span></a></li><li><a class="toc-module-link" href="m63909.html"><span class="toc-sec-num">15.2</span><span>贫困陷阱</span></a></li><li><a class="toc-module-link" href="m63910.html"><span class="toc-sec-num">15.3</span><span>社会安全网</span></a></li><li><a class="toc-module-link" href="m63904.html"><span class="toc-sec-num">15.4</span><span>收入不平等：衡量方法与成因</span></a></li><li><a class="toc-module-link" href="m63908.html"><span class="toc-sec-num">15.5</span><span>政府减少收入不平等的政策</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 16 章 信息、风险与保险</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63683.html"><span class="toc-sec-num">16.0</span><span>信息、风险与保险导论</span></a></li><li><a class="toc-module-link" href="m63684.html"><span class="toc-sec-num">16.1</span><span>不完全信息与信息不对称问题</span></a></li><li><a class="toc-module-link" href="m63685.html"><span class="toc-sec-num">16.2</span><span>保险与不完全信息</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 17 章 金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63860.html"><span class="toc-sec-num">17.0</span><span>金融市场导论</span></a></li><li><a class="toc-module-link" href="m63861.html"><span class="toc-sec-num">17.1</span><span>企业如何筹集金融资本</span></a></li><li><a class="toc-module-link" href="m63862.html"><span class="toc-sec-num">17.2</span><span>家庭如何供给金融资本</span></a></li><li><a class="toc-module-link" href="m63863.html"><span class="toc-sec-num">17.3</span><span>如何积累个人财富</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 18 章 公共经济</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63901.html"><span class="toc-sec-num">18.0</span><span>公共经济导论</span></a></li><li><a class="toc-module-link" href="m63903.html"><span class="toc-sec-num">18.1</span><span>选民参与与选举成本</span></a></li><li><a class="toc-module-link" href="m63902.html"><span class="toc-sec-num">18.2</span><span>特殊利益政治</span></a></li><li><a class="toc-module-link" href="m63898.html"><span class="toc-sec-num">18.3</span><span>民主政体的缺陷</span></a></li></ul></details><div class="toc-part-label">宏观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 19 章 宏观经济学视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63717.html"><span class="toc-sec-num">19.0</span><span>宏观经济学视角导言</span></a></li><li><a class="toc-module-link" href="m63719.html"><span class="toc-sec-num">19.1</span><span>衡量经济规模：国内生产总值</span></a></li><li><a class="toc-module-link" href="m63724.html"><span class="toc-sec-num">19.2</span><span>将名义价值调整为实际价值</span></a></li><li><a class="toc-module-link" href="m63727.html"><span class="toc-sec-num">19.3</span><span>跨时期追踪实际 GDP</span></a></li><li><a class="toc-module-link" href="m63733.html"><span class="toc-sec-num">19.4</span><span>国别间的 GDP 比较</span></a></li><li><a class="toc-module-link" href="m63734.html"><span class="toc-sec-num">19.5</span><span>GDP 能在多大程度上衡量社会福祉</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 20 章 经济增长</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64104.html"><span class="toc-sec-num">20.0</span><span>经济增长导言</span></a></li><li><a class="toc-module-link" href="m64111.html"><span class="toc-sec-num">20.1</span><span>经济增长是相对晚近的历史现象</span></a></li><li><a class="toc-module-link" href="m64108.html"><span class="toc-sec-num">20.2</span><span>劳动生产率与经济增长</span></a></li><li><a class="toc-module-link" href="m64112.html"><span class="toc-sec-num">20.3</span><span>经济增长的构成要素</span></a></li><li><a class="toc-module-link" href="m64102.html"><span class="toc-sec-num">20.4</span><span>经济趋同</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 21 章 失业</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64096.html"><span class="toc-sec-num">21.0</span><span>失业导言</span></a></li><li><a class="toc-module-link" href="m64100.html"><span class="toc-sec-num">21.1</span><span>经济学家如何定义和计算失业率</span></a></li><li><a class="toc-module-link" href="m64092.html"><span class="toc-sec-num">21.2</span><span>失业的演变规律与分布特征</span></a></li><li><a class="toc-module-link" href="m64090.html"><span class="toc-sec-num">21.3</span><span>短期内引发失业变动的原因</span></a></li><li><a class="toc-module-link" href="m64098.html"><span class="toc-sec-num">21.4</span><span>长期内引发失业变动的原因</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 22 章 通货膨胀</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64150.html"><span class="toc-sec-num">22.0</span><span>通货膨胀简介</span></a></li><li><a class="toc-module-link" href="m64146.html"><span class="toc-sec-num">22.1</span><span>追踪通货膨胀</span></a></li><li><a class="toc-module-link" href="m64154.html"><span class="toc-sec-num">22.2</span><span>如何衡量生活成本的变化</span></a></li><li><a class="toc-module-link" href="m64156.html"><span class="toc-sec-num">22.3</span><span>美国及其他国家的通货膨胀经历</span></a></li><li><a class="toc-module-link" href="m64139.html"><span class="toc-sec-num">22.4</span><span>关于通货膨胀的困惑</span></a></li><li><a class="toc-module-link" href="m64138.html"><span class="toc-sec-num">22.5</span><span>指数化及其局限性</span></a></li></ul></details><details class="toc-chapter" open="open"><summary class="toc-chapter-summary">第 23 章 国际贸易与资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64021.html"><span class="toc-sec-num">23.0</span><span>国际贸易与资本流动简介</span></a></li><li><a class="toc-module-link active" href="m64147.html"><span class="toc-sec-num">23.1</span><span>衡量贸易余额</span></a></li><li><a class="toc-module-link" href="m64152.html"><span class="toc-sec-num">23.2</span><span>历史与国际视角下的贸易余额</span></a></li><li><a class="toc-module-link" href="m64155.html"><span class="toc-sec-num">23.3</span><span>贸易余额与金融资本流动</span></a></li><li><a class="toc-module-link" href="m64157.html"><span class="toc-sec-num">23.4</span><span>国民储蓄与投资恒等式</span></a></li><li><a class="toc-module-link" href="m64158.html"><span class="toc-sec-num">23.5</span><span>贸易逆差与顺差的利与弊</span></a></li><li><a class="toc-module-link" href="m64159.html"><span class="toc-sec-num">23.6</span><span>贸易水平与贸易余额的区别</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 24 章 总需求—总供给模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63805.html"><span class="toc-sec-num">24.0</span><span>总供给—总需求模型导言</span></a></li><li><a class="toc-module-link" href="m63812.html"><span class="toc-sec-num">24.1</span><span>需求与供给的宏观经济学视角</span></a></li><li><a class="toc-module-link" href="m63807.html"><span class="toc-sec-num">24.2</span><span>构建总需求与总供给模型</span></a></li><li><a class="toc-module-link" href="m63808.html"><span class="toc-sec-num">24.3</span><span>总供给的移动</span></a></li><li><a class="toc-module-link" href="m63809.html"><span class="toc-sec-num">24.4</span><span>总需求的移动</span></a></li><li><a class="toc-module-link" href="m63810.html"><span class="toc-sec-num">24.5</span><span>AD/AS 模型如何纳入经济增长、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63811.html"><span class="toc-sec-num">24.6</span><span>AD/AS 模型中的凯恩斯定律与萨伊定律</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 25 章 凯恩斯主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63849.html"><span class="toc-sec-num">25.0</span><span>凯恩斯主义视角导言</span></a></li><li><a class="toc-module-link" href="m63850.html"><span class="toc-sec-num">25.1</span><span>凯恩斯主义分析中的总需求</span></a></li><li><a class="toc-module-link" href="m63851.html"><span class="toc-sec-num">25.2</span><span>凯恩斯主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63852.html"><span class="toc-sec-num">25.3</span><span>菲利普斯曲线</span></a></li><li><a class="toc-module-link" href="m63853.html"><span class="toc-sec-num">25.4</span><span>凯恩斯主义关于市场力量的观点</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 26 章 新古典主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63798.html"><span class="toc-sec-num">26.0</span><span>新古典主义视角导言</span></a></li><li><a class="toc-module-link" href="m63802.html"><span class="toc-sec-num">26.1</span><span>新古典主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63803.html"><span class="toc-sec-num">26.2</span><span>新古典主义视角的政策含义</span></a></li><li><a class="toc-module-link" href="m63804.html"><span class="toc-sec-num">26.3</span><span>平衡凯恩斯主义模型与新古典主义模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 27 章 货币与银行</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63710.html"><span class="toc-sec-num">27.0</span><span>货币与银行导言</span></a></li><li><a class="toc-module-link" href="m63711.html"><span class="toc-sec-num">27.1</span><span>根据职能定义货币</span></a></li><li><a class="toc-module-link" href="m63712.html"><span class="toc-sec-num">27.2</span><span>货币的度量：通货、M1 与 M2</span></a></li><li><a class="toc-module-link" href="m63713.html"><span class="toc-sec-num">27.3</span><span>银行的作用</span></a></li><li><a class="toc-module-link" href="m63714.html"><span class="toc-sec-num">27.4</span><span>银行如何创造货币</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 28 章 货币政策与银行监管</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63716.html"><span class="toc-sec-num">28.0</span><span>货币政策与银行监管导言</span></a></li><li><a class="toc-module-link" href="m63726.html"><span class="toc-sec-num">28.1</span><span>联邦储备银行体系与中央银行</span></a></li><li><a class="toc-module-link" href="m63945.html"><span class="toc-sec-num">28.2</span><span>银行监管</span></a></li><li><a class="toc-module-link" href="m63944.html"><span class="toc-sec-num">28.3</span><span>中央银行如何执行货币政策</span></a></li><li><a class="toc-module-link" href="m63941.html"><span class="toc-sec-num">28.4</span><span>货币政策与经济结果</span></a></li><li><a class="toc-module-link" href="m63943.html"><span class="toc-sec-num">28.5</span><span>货币政策的陷阱</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 29 章 汇率与国际资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64190.html"><span class="toc-sec-num">29.0</span><span>汇率与国际资本流动导言</span></a></li><li><a class="toc-module-link" href="m64200.html"><span class="toc-sec-num">29.1</span><span>外汇市场的运作机制</span></a></li><li><a class="toc-module-link" href="m64192.html"><span class="toc-sec-num">29.2</span><span>外汇市场中的需求与供给变动</span></a></li><li><a class="toc-module-link" href="m64196.html"><span class="toc-sec-num">29.3</span><span>汇率的宏观经济效应</span></a></li><li><a class="toc-module-link" href="m64198.html"><span class="toc-sec-num">29.4</span><span>汇率政策</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 30 章 政府预算与财政政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63969.html"><span class="toc-sec-num">30.0</span><span>政府预算与财政政策导言</span></a></li><li><a class="toc-module-link" href="m63970.html"><span class="toc-sec-num">30.1</span><span>政府支出</span></a></li><li><a class="toc-module-link" href="m63971.html"><span class="toc-sec-num">30.2</span><span>税收</span></a></li><li><a class="toc-module-link" href="m63972.html"><span class="toc-sec-num">30.3</span><span>联邦赤字与国家债务</span></a></li><li><a class="toc-module-link" href="m63973.html"><span class="toc-sec-num">30.4</span><span>运用财政政策应对衰退、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63974.html"><span class="toc-sec-num">30.5</span><span>自动稳定器</span></a></li><li><a class="toc-module-link" href="m63975.html"><span class="toc-sec-num">30.6</span><span>相机抉择财政政策的现实难题</span></a></li><li><a class="toc-module-link" href="m63976.html"><span class="toc-sec-num">30.7</span><span>平衡预算之争</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 31 章 政府借贷的影响</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64113.html"><span class="toc-sec-num">31.0</span><span>政府借贷的影响导言</span></a></li><li><a class="toc-module-link" href="m64118.html"><span class="toc-sec-num">31.1</span><span>政府借贷如何影响投资与贸易余额</span></a></li><li><a class="toc-module-link" href="m64121.html"><span class="toc-sec-num">31.2</span><span>财政政策与贸易余额</span></a></li><li><a class="toc-module-link" href="m64114.html"><span class="toc-sec-num">31.3</span><span>政府借贷如何影响私人储蓄</span></a></li><li><a class="toc-module-link" href="m64137.html"><span class="toc-sec-num">31.4</span><span>财政政策、投资与经济增长</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 32 章 世界各国的宏观经济政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64022.html"><span class="toc-sec-num">32.0</span><span>世界各国的宏观经济政策导言</span></a></li><li><a class="toc-module-link" href="m64130.html"><span class="toc-sec-num">32.1</span><span>世界各国与经济体的多样性</span></a></li><li><a class="toc-module-link" href="m64133.html"><span class="toc-sec-num">32.2</span><span>提高各国的生活水平</span></a></li><li><a class="toc-module-link" href="m64135.html"><span class="toc-sec-num">32.3</span><span>世界各国失业的成因</span></a></li><li><a class="toc-module-link" href="m64124.html"><span class="toc-sec-num">32.4</span><span>不同国家和地区通货膨胀的成因</span></a></li><li><a class="toc-module-link" href="m64126.html"><span class="toc-sec-num">32.5</span><span>贸易余额问题</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 33 章 国际贸易</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63822.html"><span class="toc-sec-num">33.0</span><span>国际贸易简介</span></a></li><li><a class="toc-module-link" href="m63823.html"><span class="toc-sec-num">33.1</span><span>绝对优势与比较优势</span></a></li><li><a class="toc-module-link" href="m63824.html"><span class="toc-sec-num">33.2</span><span>当一国在所有商品上都拥有绝对优势时会发生什么</span></a></li><li><a class="toc-module-link" href="m63825.html"><span class="toc-sec-num">33.3</span><span>相似经济体之间的产业内贸易</span></a></li><li><a class="toc-module-link" href="m63826.html"><span class="toc-sec-num">33.4</span><span>削减国际贸易壁垒的益处</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 34 章 全球化与保护主义</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63827.html"><span class="toc-sec-num">34.0</span><span>全球化与保护主义简介</span></a></li><li><a class="toc-module-link" href="m63829.html"><span class="toc-sec-num">34.1</span><span>贸易保护主义：消费者对生产者的间接补贴</span></a></li><li><a class="toc-module-link" href="m63831.html"><span class="toc-sec-num">34.2</span><span>国际贸易对就业、工资和工作条件的影响</span></a></li><li><a class="toc-module-link" href="m63833.html"><span class="toc-sec-num">34.3</span><span>支持限制进口的论点</span></a></li><li><a class="toc-module-link" href="m63834.html"><span class="toc-sec-num">34.4</span><span>政府如何在全球、区域和国家层面制定贸易政策</span></a></li><li><a class="toc-module-link" href="m63835.html"><span class="toc-sec-num">34.5</span><span>贸易政策的权衡取舍</span></a></li></ul></details><div class="toc-part-label">附录</div><details class="toc-chapter"><summary class="toc-chapter-summary">附录 A：经济学原理中的数学应用</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63990.html"><span class="toc-sec-num">App A</span><span>经济学原理中的数学应用</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 B：无差异曲线</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63992.html"><span class="toc-sec-num">App B</span><span>无差异曲线</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 C：贴现现值</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63993.html"><span class="toc-sec-num">App C</span><span>贴现现值</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 D：支出—产出模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64270.html"><span class="toc-sec-num">App D</span><span>支出—产出模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 E：有限准备金环境下公开市场操作如何影响资产负债表</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m00001.html"><span class="toc-sec-num">App E</span><span>有限准备金环境下公开市场操作如何影响资产负债表</span></a></li></ul></details></aside>
+    <main class="main-content">
+      <div class="article-container">
+        <article><header class="module-header"><div class="module-kicker"><span>宏观经济学 · 第 23 章 国际贸易与资本流动 · § 23.1</span> <span class="status-pill status-pill-zh">简体中文译本</span></div><h1 class="module-title">衡量贸易余额</h1><p class="module-subtitle-en">Measuring Trade Balances</p></header><div class="bilingual-header-bar"><div>简体中文译文</div><div>OpenStax English Original</div></div><div class="article-body"><div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>学习目标</span></div><div class="callout-body">
+<p>学完本节后，你将能够：</p>
+<ul>
+<li>解释商品贸易余额、经常账户余额和单方面转移</li>
+<li>识别美国经常账户余额的各个组成部分</li>
+<li>利用一国的进出口数据计算商品贸易余额和经常账户余额</li>
+</ul>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>Learning Objectives</span></div><div class="callout-body">
+<p>By the end of this section, you will be able to:</p>
+<ul>
+<li>Explain merchandise trade balance, current account balance, and unilateral transfers</li>
+<li>Identify components of the U.S. current account balance</li>
+<li>Calculate the merchandise trade balance and current account balance using import and export data for a country</li>
+</ul>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>几十年前，人们衡量贸易余额的常见做法是追踪通过飞机、火车和卡车在国与国之间运输的实体或有形货物。经济学家将这一指标称为<span class="term" data-en="merchandise trade balance">商品贸易余额（merchandise trade balance）</span>。然而，在包括美国在内的大多数高收入经济体中，有形商品在国家总产出中所占比例不到一半，而服务所占比例则超过一半。近二十年来，国际服务贸易迅猛增长：电信与计算机技术的进步，使得客户服务、金融、法律、广告、管理咨询、软件、建筑工程以及产品设计等领域都能够实现跨境出口或进口。尽管如此，全球贸易的大头仍以有形商品而非服务为主，政府定期公布、媒体重点报道的也往往是商品贸易余额——旧习惯总是不易改变。然而，经济学家通常依赖更宽泛的指标，例如总体贸易余额或<span class="term" data-en="current account balance">经常账户余额（current account balance）</span>，后者还纳入了其他国际收入流动和对外援助。</p>
+</div><div class="col-en"><p>A few decades ago, it was common to track the solid or physical items that planes, trains, and trucks transported between countries as a way of measuring the balance of trade. Economists call this measurement the <span class="term" data-en="merchandise trade balance">merchandise trade balance</span>. In most high-income economies, including the United States, goods comprise less than half of a country’s total production, while services comprise more than half. The last two decades have seen a surge in international trade in services, powered by technological advances in telecommunications and computers that have made it possible to export or import customer services, finance, law, advertising, management consulting, software, construction engineering, and product design. Most global trade still takes the form of goods rather than services, and the government announces and the media prominently report the merchandise trade balance. Old habits are hard to break. Economists, however, typically rely on broader measures such as the balance of trade or the <span class="term" data-en="current account balance">current account balance</span> which includes other international flows of income and foreign aid.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idp90728032">美国经常账户余额的构成</h2>
+</div><div class="col-en"><h2 id="fs-idp90728032">Components of the U.S. Current Account Balance</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p><a href="#Table_23_01">表 23.1</a> 拆解了 2015 年最后一个季度（经季节调整）美国经常账户余额的四大主要组成部分。[译注：此处英文原书正文沿用旧版误作“2015 年最后一个季度（经季节调整）”，表 23.1 实际列示的是 2020 年全年数据。]第一行显示的是商品贸易余额，即有形商品的出口与进口。由于进口大于出口，最后一列中的贸易余额为负值，表明出现了商品贸易逆差。接下来的「概念辨析」专栏将介绍政府是如何收集这些贸易数据的。</p>
+</div><div class="col-en"><p><a href="#Table_23_01">Table 23.1</a> breaks down the four main components of the U.S. current account balance for the last quarter of 2015 (seasonally adjusted). The first line shows the merchandise trade balance; that is, exports and imports of goods. Because imports exceed exports, the trade balance in the final column is negative, showing a merchandise trade deficit. We can explain how the government collects this trade information in the following Clear It Up feature.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><div class="table-scroll"><table id="Table_23_01">
+<caption><strong>表 23.1 2020 年美国经常账户余额的构成（单位：十亿美元）。</strong> 数据来源：https://apps.bea.gov/itable/index.cfm，ITA 表 1.1。</caption>
+<thead>
+<tr><th></th><th>出口额（流入美国的资金）</th><th>进口额（流出美国的资金）</th><th>余额</th></tr>
+</thead>
+<tbody>
+<tr><td>商品</td><td>$1,428.8</td><td>$2,350.8</td><td>–$922.0</td></tr>
+<tr><td>服务</td><td>$705.6</td><td>$460.3</td><td>$245.3</td></tr>
+<tr><td>收入收支</td><td>$957.9</td><td>$769.4</td><td>$188.5</td></tr>
+<tr><td>单方面转移</td><td>$166.3</td><td>$294.2</td><td>–$127.9</td></tr>
+<tr><td><strong>经常账户余额</strong></td><td>$3,258.6</td><td>$3,874.7</td><td>–$616.1</td></tr>
+</tbody>
+</table></div>
+
+</div><div class="col-en"><div class="table-scroll"><table id="Table_23_01">
+<caption><strong>Table 23.1 Components of the U.S. Current Account Balance for 2020 (in billions of dollars).</strong> Source: https://apps.bea.gov/itable/index.cfm, ITA Table 1.1.</caption>
+<thead>
+<tr><th></th><th>Value of Exports (money flowing into the United States)</th><th>Value of Imports (money flowing out of the United States)</th><th>Balance</th></tr>
+</thead>
+<tbody>
+<tr><td>Goods</td><td>$1,428.8</td><td>$2,350.8</td><td>–$922.0</td></tr>
+<tr><td>Services</td><td>$705.6</td><td>$460.3</td><td>$245.3</td></tr>
+<tr><td>Income receipts and payments</td><td>$957.9</td><td>$769.4</td><td>$188.5</td></tr>
+<tr><td>Unilateral transfers</td><td>$166.3</td><td>$294.2</td><td>–$127.9</td></tr>
+<tr><td><strong>Current account balance</strong></td><td>$3,258.6</td><td>$3,874.7</td><td>–$616.1</td></tr>
+</tbody>
+</table></div>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-clear-it-up" data-callout="clear-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◈</span>概念辨析</span><span class="callout-title">美国政府如何收集贸易统计数据？</span></div><div class="callout-body">
+<p>切勿将贸易余额（追踪进口与出口）与经常账户余额混淆——后者不仅包括<span class="term" data-en="exports">出口（exports）</span>和<span class="term" data-en="imports">进口（imports）</span>，还包括投资收入和转移支付。</p>
+<p>隶属于<span class="term" data-en="u.s. department of commerce">美国商务部（U.S. Department of Commerce）</span>的<span class="term" data-en="bureau of economic analysis (bea)">美国经济分析局（Bureau of Economic Analysis，BEA）</span>综合多种不同渠道来编制贸易余额统计数据。有形商品的进出口商必须按月向美国人口普查局提交报关文件，这为追踪货物贸易提供了基础数据。为了衡量国际服务贸易——它可以通过电话线或计算机网络完成，无需运送任何实物商品——BEA 开展了一系列专项调查。BEA 的另一系列调查用于追踪投资流动，甚至还有专门调查收集美国居民赴加拿大和墨西哥旅行的支出信息。在衡量单方面转移时，BEA 既掌握美国政府官方对外援助支出数据，也对向海外捐款的慈善机构开展调查。</p>
+<p>随后，BEA 会将这些国际商品与资本流动信息与其他可用数据进行交叉核验。例如，人口普查局还从航运业采集数据，可用于核对货物贸易统计；所有涉及国际资本流动的企业——包括银行以及进行股票等金融投资的公司——均须提交报告，最终由美国财政部审查。此外，BEA 还可以查阅其他国家统计的对美外贸数据以及各国际组织汇总的数据，对美国外贸信息加以比对校验。把这些数据来源汇聚起来、审慎核对，便构成了美国贸易余额统计。本章引用的大部分统计数据均出自这些权威来源。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-clear-it-up" data-callout="clear-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◈</span>Clear It Up</span><span class="callout-title">How does the U.S. government collect trade statistics?</span></div><div class="callout-body">
+<p>Do not confuse the balance of trade (which tracks imports and exports), with the current account balance, which includes not just <span class="term" data-en="exports">exports</span> and <span class="term" data-en="imports">imports</span>, but also income from investment and transfers.</p>
+<p>The <span class="term" data-en="bureau of economic analysis (bea)">Bureau of Economic Analysis (BEA)</span> within the <span class="term" data-en="u.s. department of commerce">U.S. Department of Commerce</span> compiles statistics on the balance of trade using a variety of different sources. Merchandise importers and exporters must file monthly documents with the Census Bureau, which provides the basic data for tracking trade. To measure international trade in services—which can happen over a telephone line or computer network without shipping any physical goods—the BEA carries out a set of surveys. Another set of BEA surveys tracks investment flows, and there are even specific surveys to collect travel information from U.S. residents visiting Canada and Mexico. For measuring unilateral transfers, the BEA has access to official U.S. government spending on aid, and then also carries out a survey of charitable organizations that make foreign donations.</p>
+<p>The BEA then cross-checks this information on international flows of goods and capital against other available data. For example, the Census Bureau also collects data from the shipping industry, which it can use to check the data on trade in goods. All companies involved in international flows of capital—including banks and companies making financial investments like stocks—must file reports, which the U.S. Department of the Treasury ultimately checks. The BEA also can cross check information on foreign trade by looking at data collected by other countries on their foreign trade with the United States, and also at the data collected by various international organizations. Take these data sources, stir carefully, and you have the U.S. balance of trade statistics. Much of the statistics that we cite in this chapter come from these sources.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p><a href="#Table_23_01">表 23.1</a> 第二行提供了服务贸易的数据。在这一项目上，美国经济录得<span class="term" data-en="surplus">盈余（surplus）</span>（即服务贸易顺差）。尽管与商品贸易相比，服务贸易的规模仍相对较小，但近几十年来服务贸易的重要性已大幅跃升。例如，2020 年美国的服务出口额约相当于商品出口额的一半，而在 1980 年这一比例还只有五分之一。</p>
+</div><div class="col-en"><p>The second row of <a href="#Table_23_01">Table 23.1</a> provides data on trade in services. Here, the U.S. economy is running a <span class="term" data-en="surplus">surplus</span>. Although the level of trade in services is still relatively small compared to trade in goods, the importance of services has expanded substantially over the last few decades. For example, U.S. exports of services were equal to about one-half of U.S. exports of goods in 2020, compared to one-fifth in 1980.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>经常账户余额的第三大组成部分标为“<span class="term" data-en="income payments">收入支付（income payments）</span>”，指的是美国金融投资者从海外投资获得的收益（流入美国的资金）与向在美投资的外国投资者支付的收益（流出美国的资金）。之所以将这些海外投资收益连同商品和服务一并纳入总体贸易衡量指标，是因为从经济学视角看，投资收益与汽车、小麦或石油货运一样属于实实在在的经济交易——只不过它发生在金融资本市场中而已。</p>
+</div><div class="col-en"><p>The third component of the current account balance, labeled “<span class="term" data-en="income payments">income payments</span>,” refers to money that U.S. financial investors received on their foreign investments (money flowing into the United States) and payments to foreign investors who had invested their funds here (money flowing out of the United States). The reason for including this money on foreign investment in the overall measure of trade, along with goods and services, is that, from an economic perspective, income is just as much an economic transaction as car, wheat, or oil shipments: it is just trade that is happening in the financial capital market.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>经常账户余额的最后一类是<span class="term" data-en="unilateral transfers">单方面转移（unilateral transfers）</span>，即政府、私人慈善机构或个人向国外汇出的款项，支付方并不据此直接换取任何商品或服务。美国政府向他国提供的经济援助或军事援助属于此类，慈善机构为缓解贫困或社会不平等而在海外进行的支出亦属此类；居住在美国的个人（如部分移民）向海外亲属汇款也计入该项目。经常账户余额将这些单方面支付视同进口处理，因为它们同样代表资金流向国外。对美国经济而言，单方面转移余额几乎总是负值，但这一规律并非绝对。例如在 1991 年海湾战争期间，美国率领国际联军对抗萨达姆·侯赛因领导的伊拉克，许多其他国家同意向美国支付款项以分摊美方的战争开支；这些款项数额巨大，使得 1991 年美国单方面转移总余额出现了 100 亿美元的正值。</p>
+</div><div class="col-en"><p>The final category of the current account balance is <span class="term" data-en="unilateral transfers">unilateral transfers</span>, which are payments that government, private charities, or individuals make in which they send money abroad without receiving any direct good or service. Economic or military assistance from the U.S. government to other countries fits into this category, as does spending abroad by charities to address poverty or social inequalities. When an individual in the United States sends money overseas, as is the case with some immigrants, it is also counted in this category. The current account balance treats these unilateral payments like imports, because they also involve a stream of payments leaving the country. For the U.S. economy, unilateral transfers are almost always negative. This pattern, however, does not always hold. In 1991, for example, when the United States led an international coalition against Saddam Hussein’s Iraq in the Gulf War, many other nations agreed that they would make payments to the United States to offset the U.S. war expenses. These payments were large enough that, in 1991, the overall U.S. balance on unilateral transfers was a positive $10 billion.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>下面的「实战演练」栏目将带你一步步利用商品、服务和收入支付数据，计算商品贸易余额与经常账户余额。</p>
+
+</div><div class="col-en"><p>The following Work It Out feature steps you through the process of using the values for goods, services, and income payments to calculate the merchandise balance and the current account balance.</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-work-it-out" data-callout="work-it-out"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">▸</span>实战演练</span><span class="callout-title">计算商品贸易余额与经常账户余额</span></div><div class="callout-body">
+<div class="table-scroll"><table id="Table_23_02">
+<caption><strong>表 23.2 计算商品贸易余额与经常账户余额</strong></caption>
+<thead>
+<tr><th></th><th>出口（单位：十亿美元）</th><th>进口（单位：十亿美元）</th><th>余额</th></tr>
+</thead>
+<tbody>
+<tr><td>商品</td><td></td><td></td><td></td></tr>
+<tr><td>服务</td><td></td><td></td><td></td></tr>
+<tr><td>收入支付</td><td></td><td></td><td></td></tr>
+<tr><td>单方面转移</td><td></td><td></td><td></td></tr>
+<tr><td><strong>经常账户余额</strong></td><td></td><td></td><td></td></tr>
+</tbody>
+</table></div>
+<p>请利用以下已知信息填写 <a href="#Table_23_02">表 23.2</a>，并据此计算：</p>
+<ul>
+<li>商品贸易余额</li>
+<li>经常账户余额</li>
+</ul>
+<p>已知信息（单位：十亿美元）：</p>
+<ul>
+<li>单方面转移：$130</li>
+<li>商品出口：$1,046</li>
+<li>服务出口：$509</li>
+<li>商品进口：$1,562</li>
+<li>服务进口：$371</li>
+<li>美国投资者从外国股票和债券获得的收入：$561</li>
+<li>外国投资者从美国资产获得的收入：$472</li>
+</ul>
+<p>第 1 步：先关注商品和服务。将商品出口和服务出口的美元金额分别填入“出口”列。</p>
+<p>第 2 步：将商品进口和服务进口的美元金额分别填入“进口”列。</p>
+<p>第 3 步：在“出口”列对应的“收入支付”行中，填入流回美国的金融资金，即美国投资者从海外赚取的投资收入。</p>
+<p>第 4 步：在“进口”列对应的“收入支付”行中，填入从美国流向外国投资者的金融资金，即外国投资者从美国股票等资产中赚取的收入。</p>
+<p>第 5 步：单方面转移是以军事援助、对外援助和国际慈善等形式流出美国的资金。由于资金流出本国，将其填入“进口”列，并在最后一列“余额”中记为负数。</p>
+<p>第 6 步：用出口减去进口，分别算出商品与服务的贸易余额，填入最后一列“余额”中。余额既可能为正，也可能为负。</p>
+<p>第 7 步：用流回美国的收入（“出口”列）减去流出美国的收入支付（“进口”列），将结果填入“余额”列。</p>
+<p>第 8 步：将单方面转移以负值填入“余额”列。</p>
+<p>第 9 步：商品贸易余额就是商品出口与商品进口之差——即“余额”列中的第一个数字。</p>
+<p>第 10 步：最后，分别汇总“出口”、“进口”和“余额”三列。最底行的余额合计数即为经常账户余额。</p>
+<p>商品贸易余额等于商品出口减去商品进口。在本例中，它等于 $1,046 − $1,562 = –$516（单位：十亿美元），即 5,160 亿美元的商品贸易逆差。经常账户余额为 -4,190 亿美元（表中计为 –$419）。填完后的表格见 <a href="#Table_23_03">表 23.3</a>。</p>
+<div class="table-scroll"><table id="Table_23_03">
+<caption><strong>表 23.3 填完后的商品贸易余额与经常账户余额</strong></caption>
+<thead>
+<tr><th></th><th>出口额（流入美国的资金）</th><th>进口额（流出美国的资金）</th><th>余额</th></tr>
+</thead>
+<tbody>
+<tr><td>商品</td><td>$1,046</td><td>$1,562</td><td>–$516</td></tr>
+<tr><td>服务</td><td>$509</td><td>$371</td><td>$138</td></tr>
+<tr><td>收入收支</td><td>$561</td><td>$472</td><td>$89</td></tr>
+<tr><td>单方面转移</td><td>$0</td><td>$130</td><td>–$130</td></tr>
+<tr><td><strong>经常账户余额</strong></td><td>$2,116</td><td>$2,535</td><td>–$419</td></tr>
+</tbody>
+</table></div>
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-work-it-out" data-callout="work-it-out"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">▸</span>Work It Out</span><span class="callout-title">Calculating the Merchandise Balance and the Current Account Balance</span></div><div class="callout-body">
+<div class="table-scroll"><table id="Table_23_02">
+<caption><strong>Table 23.2 Calculating Merchandise Balance and Current Account Balance</strong></caption>
+<thead>
+<tr><th></th><th>Exports (in $ billions)</th><th>Imports (in $ billions)</th><th>Balance</th></tr>
+</thead>
+<tbody>
+<tr><td>Goods</td><td></td><td></td><td></td></tr>
+<tr><td>Services</td><td></td><td></td><td></td></tr>
+<tr><td>Income payments</td><td></td><td></td><td></td></tr>
+<tr><td>Unilateral transfers</td><td></td><td></td><td></td></tr>
+<tr><td><strong>Current account balance</strong></td><td></td><td></td><td></td></tr>
+</tbody>
+</table></div>
+<p>Use the information given below to fill in <a href="#Table_23_02">Table 23.2</a>, and then calculate:</p>
+<ul>
+<li>The merchandise balance</li>
+<li>The current account balance</li>
+</ul>
+<p>Known information:</p>
+<ul>
+<li>Unilateral transfers: $130</li>
+<li>Exports in goods: $1,046</li>
+<li>Exports in services: $509</li>
+<li>Imports in goods: $1,562</li>
+<li>Imports in services: $371</li>
+<li>Income received by U.S. investors on foreign stocks and bonds: $561</li>
+<li>Income received by foreign investors on U.S. assets: $472</li>
+</ul>
+<p>Step 1. Focus on goods and services first. Enter the dollar amount of exports of both goods and services under the Export column.</p>
+<p>Step 2. Enter imports of goods and services under the Import column.</p>
+<p>Step 3. Under the Export column and in the row for Income payments, enter the financial flows of money coming back to the United States. U.S. investors are earning this income from abroad.</p>
+<p>Step 4. Under the Import column and in the row for Income payments, enter the financial flows of money going out of the United States to foreign investors. Foreign investors are earning this money on U.S. assets, like stocks.</p>
+<p>Step 5. Unilateral transfers are money flowing out of the United States in the form of, for example, military aid, foreign aid, and global charities. Because the money leaves the country, enter it under Imports and in the final column as well, as a negative.</p>
+<p>Step 6. Calculate the trade balance by subtracting imports from exports in both goods and services. Enter this in the final Balance column. This can be positive or negative.</p>
+<p>Step 7. Subtract the income payments flowing out of the country (under Imports) from the money coming back to the United States (under Exports) and enter this amount under the Balance column.</p>
+<p>Step 8. Enter unilateral transfers as a negative amount under the Balance column.</p>
+<p>Step 9. The merchandise trade balance is the difference between exports of goods and imports of goods—the first number under Balance.</p>
+<p>Step 10. Now sum up your columns for Exports, Imports, and Balance. The final balance number is the current account balance.</p>
+<p>The merchandise balance of trade is the difference between exports and imports. In this case, it is equal to $1,046 – $1,562, a trade deficit of –$516 billion. The current account balance is –$419 billion. See the completed <a href="#Table_23_03">Table 23.3</a>.</p>
+<div class="table-scroll"><table id="Table_23_03">
+<caption><strong>Table 23.3 Completed Merchandise Balance and Current Account Balance</strong></caption>
+<thead>
+<tr><th></th><th>Value of Exports (money flowing into the United States)</th><th>Value of Imports (money flowing out of the United States)</th><th>Balance</th></tr>
+</thead>
+<tbody>
+<tr><td>Goods</td><td>$1,046</td><td>$1,562</td><td>–$516</td></tr>
+<tr><td>Services</td><td>$509</td><td>$371</td><td>$138</td></tr>
+<tr><td>Income receipts and payments</td><td>$561</td><td>$472</td><td>$89</td></tr>
+<tr><td>Unilateral transfers</td><td>$0</td><td>$130</td><td>–$130</td></tr>
+<tr><td><strong>Current account balance</strong></td><td>$2,116</td><td>$2,535</td><td>–$419</td></tr>
+</tbody>
+</table></div>
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="summary">
+<h2 id="fs-idp83268624">核心概念与小结</h2>
+<p>贸易余额衡量一国出口与进口之间的差额。在大多数高收入经济体中，有形商品占总产出的比例不足一半，而服务占比超过一半。过去二十年间国际服务贸易大幅增长，但全球贸易的主体仍是商品而非服务。经常账户余额涵盖商品贸易、服务贸易，以及因投资收益和单方面转移而流入和流出本国的资金。</p>
+</section>
+</div><div class="col-en"><section class="summary">
+<h2 id="fs-idp83268624">Key Concepts and Summary</h2>
+<p>The trade balance measures the gap between a country’s exports and its imports. In most high-income economies, goods comprise less than half of a country’s total production, while services comprise more than half. The last two decades have seen a surge in international trade in services; however, most global trade still takes the form of goods rather than services. The current account balance includes the trade in goods, services, and money flowing into and out of a country from investments and unilateral transfers.</p>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="self-check-questions">
+<h2 id="fs-idm68833024">自测题</h2>
+<div class="exercise" id="fs-idm35814224" data-num="1">
+<p><strong>1.</strong> 如果外国投资者购买了更多美国股票和债券，这会如何反映在经常账户余额中？</p>
+<details class="solution" id="fs-idp929664">
+<summary>参考答案</summary>
+<div class="solution-body">
+<p>股票和债券本身的交易金额不会出现在经常账户中。但是，这些股票支付的股息和债券支付的利息会作为收入项目的支出（视同进口）计入经常账户。</p>
+</div>
+</details>
+</div>
+<div class="exercise" id="fs-idm28618688" data-num="2">
+<p><strong>2.</strong> 如果美国的贸易逆差扩大，经常账户余额会受到怎样的影响？</p>
+<details class="solution" id="fs-idm48748816">
+<summary>参考答案</summary>
+<div class="solution-body">
+<p>经常账户余额的负值会进一步扩大，因为对经常账户起负向作用的进口增速快于起正向作用的出口增速。</p>
+</div>
+</details>
+</div>
+<div class="exercise" id="fs-idm33917680" data-num="3">
+<p><strong>3.</strong> 请说明下列每一项事件涉及的是流向墨西哥经济的资金流入，还是流出墨西哥经济的资金流出：</p>
+<ol>
+<li><strong>(a)</strong> 墨西哥从日本进口服务</li>
+<li><strong>(b)</strong> 墨西哥向加拿大出口商品</li>
+<li><strong>(c)</strong> 美国投资者从过去对墨西哥的金融投资中获得回报</li>
+</ol>
+<details class="solution" id="fs-idp30990384">
+<summary>参考答案</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> 资金流出墨西哥经济。</li>
+<li><strong>(b)</strong> 资金流入墨西哥经济。</li>
+<li><strong>(c)</strong> 资金流出墨西哥经济。</li>
+</ol>
+</div>
+</details>
+</div>
+</section>
+</div><div class="col-en"><section class="self-check-questions">
+<h2 id="fs-idm68833024">Self-Check Questions</h2>
+<div class="exercise" id="fs-idm35814224" data-num="1">
+<p><strong>1.</strong> If foreign investors buy more U.S. stocks and bonds, how would that show up in the current account balance?</p>
+<details class="solution" id="fs-idp929664">
+<summary>Solution</summary>
+<div class="solution-body">
+<p>The stock and bond values will not show up in the current account. However, the dividends from the stocks and the interest from the bonds show up as an import to income in the current account.</p>
+</div>
+</details>
+</div>
+<div class="exercise" id="fs-idm28618688" data-num="2">
+<p><strong>2.</strong> If the trade deficit of the United States increases, how is the current account balance affected?</p>
+<details class="solution" id="fs-idm48748816">
+<summary>Solution</summary>
+<div class="solution-body">
+<p>It becomes more negative as imports, which are a negative to the current account, are growing faster than exports, which are a positive.</p>
+</div>
+</details>
+</div>
+<div class="exercise" id="fs-idm33917680" data-num="3">
+<p><strong>3.</strong> State whether each of the following events involves a financial flow to the Mexican economy or a financial flow out of the Mexican economy:</p>
+<ol>
+<li><strong>(a)</strong> Mexico imports services from Japan</li>
+<li><strong>(b)</strong> Mexico exports goods to Canada</li>
+<li><strong>(c)</strong> U.S. investors receive a return from past financial investments in Mexico</li>
+</ol>
+<details class="solution" id="fs-idp30990384">
+<summary>Solution</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> Money flows out of the Mexican economy.</li>
+<li><strong>(b)</strong> Money flows into the Mexican economy.</li>
+<li><strong>(c)</strong> Money flows out of the Mexican economy.</li>
+</ol>
+</div>
+</details>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="review-questions">
+<h2 id="fs-idp161205440">复习题</h2>
+<div class="exercise" id="fs-idp119482672" data-num="4">
+<p><strong>4.</strong> 如果进口大于出口，这是贸易逆差还是贸易顺差？如果出口大于进口呢？</p>
+</div>
+<div class="exercise" id="fs-idp116681472" data-num="5">
+<p><strong>5.</strong> 经常账户余额包含哪些内容？</p>
+</div>
+</section>
+</div><div class="col-en"><section class="review-questions">
+<h2 id="fs-idp161205440">Review Questions</h2>
+<div class="exercise" id="fs-idp119482672" data-num="4">
+<p><strong>4.</strong> If imports exceed exports, is it a trade deficit or a trade surplus? What about if exports exceed imports?</p>
+</div>
+<div class="exercise" id="fs-idp116681472" data-num="5">
+<p><strong>5.</strong> What is included in the current account balance?</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="critical-thinking">
+<h2 id="fs-idm27767088">批判性思考题</h2>
+<div class="exercise" id="fs-idp80787232" data-num="6">
+<p><strong>6.</strong> 偶尔会有政府官员宣称，一国应当同时争取贸易顺差和来自海外的健康资本流入。请解释为什么这种说法在经济学上是不可能实现的。</p>
+</div>
+<div class="exercise" id="fs-idm17496608" data-num="7">
+<p><strong>7.</strong> 一位政府官员宣布了一项新政策：该国希望消除贸易逆差，同时大力鼓励外国企业前来开展金融投资。请解释为什么这一表态自相矛盾。</p>
+</div>
+</section>
+</div><div class="col-en"><section class="critical-thinking">
+<h2 id="fs-idm27767088">Critical Thinking Questions</h2>
+<div class="exercise" id="fs-idp80787232" data-num="6">
+<p><strong>6.</strong> Occasionally, a government official will argue that a country should strive for both a trade surplus and a healthy inflow of capital from abroad. Explain why such a statement is economically impossible.</p>
+</div>
+<div class="exercise" id="fs-idm17496608" data-num="7">
+<p><strong>7.</strong> A government official announces a new policy. The country wishes to eliminate its trade deficit, but will strongly encourage financial investment from foreign firms. Explain why such a statement is contradictory.</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="problems">
+<h2 id="fs-idm61341296">计算与应用题</h2>
+<div class="exercise" id="fs-idp56075584" data-num="8">
+<p><strong>8.</strong> 2001 年，英国经济出口了价值 1,920 亿英镑的商品，另出口了价值 770 亿英镑的服务；同时进口了价值 2,250 亿英镑的商品和价值 660 亿英镑的服务。来自海外的收入流入为 1,400 亿英镑，流往海外的收入支付为 1,310 亿英镑。英国政府向世界其他地区支付的转移款项为 230 亿英镑，而英国各政府机构从世界其他地区收到的款项为 160 亿英镑。</p>
+<ol>
+<li><strong>(a)</strong> 计算 2001 年英国的商品贸易逆差。</li>
+<li><strong>(b)</strong> 计算 2001 年英国的经常账户余额。</li>
+<li><strong>(c)</strong> 解释你是如何判断跨境投资收益收支和政府转移支付在 2001 年英国经常账户余额中应当记为正项还是负项的。</li>
+</ol>
+</div>
+</section>
+</div><div class="col-en"><section class="problems">
+<h2 id="fs-idm61341296">Problems</h2>
+<div class="exercise" id="fs-idp56075584" data-num="8">
+<p><strong>8.</strong> In 2001, the United Kingdom's economy exported goods worth £192 billion and services worth another £77 billion. It imported goods worth £225 billion and services worth £66 billion. Receipts of income from abroad were £140 billion while income payments going abroad were £131 billion. Government transfers from the United Kingdom to the rest of the world were £23 billion, while various U.K government agencies received payments of £16 billion from the rest of the world.</p>
+<ol>
+<li><strong>(a)</strong> Calculate the U.K. merchandise trade deficit for 2001.</li>
+<li><strong>(b)</strong> Calculate the current account balance for 2001.</li>
+<li><strong>(c)</strong> Explain how you decided whether payments on foreign investment and government transfers counted on the positive or the negative side of the current account balance for the United Kingdom in 2001.</li>
+</ol>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="references">
+<h2 id="fs-idp52601856">参考文献</h2>
+<p>Central Intelligence Agency. “The World Factbook.” Last modified October 31, 2013. https://www.cia.gov/library/publications/the-world-factbook/geos/gm.html.</p>
+<p>U.S. Department of Commerce. “Bureau of Economic Analysis.” Last modified December 1, 2013. http://www.bea.gov/.</p>
+<p>U.S. Department of Commerce. “United States Census Bureau.” http://www.census.gov/.</p>
+</section>
+</div><div class="col-en"><section class="references">
+<h2 id="fs-idp52601856">References</h2>
+<p>Central Intelligence Agency. “The World Factbook.” Last modified October 31, 2013. https://www.cia.gov/library/publications/the-world-factbook/geos/gm.html.</p>
+<p>U.S. Department of Commerce. “Bureau of Economic Analysis.” Last modified December 1, 2013. http://www.bea.gov/.</p>
+<p>U.S. Department of Commerce. “United States Census Bureau.” http://www.census.gov/.</p>
+</section>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="glossary">核心术语表</h2>
+</div><div class="col-en"><h2 id="glossary">Glossary</h2>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><dl>
+<dt data-en="balance of trade (trade balance)">贸易余额（贸易差额）（balance of trade / trade balance）</dt>
+<dd>一国出口与进口之间存在的差额（如有）。</dd>
+<dt data-en="current account balance">经常账户余额（current account balance）</dt>
+<dd>一种广义的贸易余额衡量指标，既包含商品与服务贸易，也涵盖国际收入流动和对外援助。</dd>
+<dt data-en="merchandise trade balance">商品贸易余额（merchandise trade balance）</dt>
+<dd>仅考察有形商品进出口的贸易余额。</dd>
+<dt data-en="unilateral transfers">单方面转移（unilateral transfers）</dt>
+<dd>政府、私人机构或个人向国外汇出的“单向支付”款项，支付方不据此换取任何回报。</dd>
+</dl></div><div class="col-en"><dl>
+<dt data-en="balance of trade (trade balance)">balance of trade (trade balance)</dt>
+<dd>the gap, if any, between a nation’s exports and imports</dd>
+<dt data-en="current account balance">current account balance</dt>
+<dd>a broad measure of the balance of trade that includes trade in goods and services, as well as international flows of income and foreign aid</dd>
+<dt data-en="merchandise trade balance">merchandise trade balance</dt>
+<dd>the balance of trade looking only at goods</dd>
+<dt data-en="unilateral transfers">unilateral transfers</dt>
+<dd>“one-way payments” that governments, private entities, or individuals make that they sent abroad with nothing received in return</dd>
+</dl></div></div></div><nav class="pager" aria-label="章节导航"><a class="pager-card pager-prev" href="m64021.html"><span class="pager-dir">← 上一节</span><span class="pager-title">23.0 国际贸易与资本流动简介</span></a><a class="pager-card pager-next" href="m64152.html"><span class="pager-dir">下一节 →</span><span class="pager-title">23.2 历史与国际视角下的贸易余额</span></a></nav></article>
+        <footer class="site-footer">
+          <div>
+            <strong>经济学原理（第三版）</strong>（原著：<em>Principles of Economics 3e</em>，OpenStax / Rice University）。
+            原著由 <a href="https://openstax.org/details/books/principles-economics-3e" target="_blank" rel="noopener">OpenStax</a> 依据 CC BY 4.0 协议公开发布；本简体中文译本及重绘矢量图表采用
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 协议发布。
+            <a href="about.html">查看完整版权与致谢声明</a>。
+          </div>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <div id="search-backdrop" class="search-backdrop" role="dialog" aria-modal="true" aria-label="全书搜索">
+    <div class="search-dialog">
+      <div class="search-input-wrap">
+        <span>🔍</span>
+        <input id="search-modal-input" class="search-modal-input" type="search" placeholder="搜索中英文正文、章节标题或核心术语…" autocomplete="off" />
+        <span class="kbd-hint">ESC</span>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="assets/glossary_data.js"></script>
+  <script src="assets/search_index.js"></script>
+  <script src="assets/web.js"></script>
+</body>
+</html>
