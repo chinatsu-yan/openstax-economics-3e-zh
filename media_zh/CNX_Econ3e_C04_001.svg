@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 520" width="840" height="520" role="img" aria-label="劳动力市场示例：明尼阿波利斯—圣保罗—布卢明顿的护士供求">
+<style>
+  text { font-family: 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', 'Source Han Sans SC', 'Hiragino Sans GB', 'SimHei', sans-serif; user-select: none; }
+</style>
+<defs>
+<marker id="arrow-navy" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#1B365D"/></marker>
+<marker id="arrow-sm-navy" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#1B365D"/></marker>
+<marker id="arrow-lg-navy" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#1B365D"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#0072B2"/></marker>
+<marker id="arrow-sm-blue" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#0072B2"/></marker>
+<marker id="arrow-lg-blue" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#0072B2"/></marker>
+<marker id="arrow-blue-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#56A3D9"/></marker>
+<marker id="arrow-sm-blue-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#56A3D9"/></marker>
+<marker id="arrow-lg-blue-light" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#56A3D9"/></marker>
+<marker id="arrow-crimson" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#C0392B"/></marker>
+<marker id="arrow-sm-crimson" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#C0392B"/></marker>
+<marker id="arrow-lg-crimson" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#C0392B"/></marker>
+<marker id="arrow-crimson-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#E07A6E"/></marker>
+<marker id="arrow-sm-crimson-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#E07A6E"/></marker>
+<marker id="arrow-lg-crimson-light" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#E07A6E"/></marker>
+<marker id="arrow-amber" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#D97706"/></marker>
+<marker id="arrow-sm-amber" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#D97706"/></marker>
+<marker id="arrow-lg-amber" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#D97706"/></marker>
+<marker id="arrow-teal" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#0F766E"/></marker>
+<marker id="arrow-sm-teal" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#0F766E"/></marker>
+<marker id="arrow-lg-teal" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#0F766E"/></marker>
+<marker id="arrow-purple" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#6D28D9"/></marker>
+<marker id="arrow-sm-purple" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#6D28D9"/></marker>
+<marker id="arrow-lg-purple" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#6D28D9"/></marker>
+<marker id="arrow-dark" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#1E293B"/></marker>
+<marker id="arrow-sm-dark" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#1E293B"/></marker>
+<marker id="arrow-lg-dark" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#1E293B"/></marker>
+<marker id="arrow-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#475569"/></marker>
+<marker id="arrow-sm-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#475569"/></marker>
+<marker id="arrow-lg-muted" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#475569"/></marker>
+<pattern id="hatch-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#0072B2" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#0072B2" stroke-width="1.8" stroke-opacity="0.24"/></pattern>
+<pattern id="hatch-crimson" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="8" height="8" fill="#C0392B" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#C0392B" stroke-width="1.8" stroke-opacity="0.24"/></pattern>
+<pattern id="hatch-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#D97706" fill-opacity="0.13"/><line x1="0" y1="0" x2="0" y2="8" stroke="#D97706" stroke-width="1.8" stroke-opacity="0.28"/></pattern>
+<pattern id="hatch-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="8" height="8" fill="#0F766E" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#0F766E" stroke-width="1.8" stroke-opacity="0.24"/></pattern>
+<pattern id="hatch-navy" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#1B365D" fill-opacity="0.09"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1B365D" stroke-width="1.8" stroke-opacity="0.18"/></pattern>
+<filter id="soft-shadow" x="-10%" y="-10%" width="125%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="2.8" flood-color="#0F172A" flood-opacity="0.09"/></filter>
+<clipPath id="card-clip"><rect x="1" y="1" width="838" height="518" rx="10" ry="10"/></clipPath>
+<clipPath id="clip-plot-1"><rect x="110.0" y="88.0" width="672.0" height="354.0"/></clipPath>
+</defs>
+<g id="layer-bg">
+<rect x="1" y="1" width="838" height="518" rx="10" ry="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="1" y="1" width="838" height="5" fill="#1B365D" opacity="0.92" clip-path="url(#card-clip)"/>
+<rect x="110.0" y="88.0" width="672.0" height="354.0" fill="#FAFBFD"/>
+</g>
+<g id="layer-grid">
+<line x1="110.0" y1="442.0" x2="110.0" y2="447.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="208.8" y1="88.0" x2="208.8" y2="442.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="208.8" y1="442.0" x2="208.8" y2="447.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="307.6" y1="88.0" x2="307.6" y2="442.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="307.6" y1="442.0" x2="307.6" y2="447.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="406.5" y1="88.0" x2="406.5" y2="442.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="406.5" y1="442.0" x2="406.5" y2="447.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="505.3" y1="88.0" x2="505.3" y2="442.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="505.3" y1="442.0" x2="505.3" y2="447.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="604.1" y1="88.0" x2="604.1" y2="442.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="604.1" y1="442.0" x2="604.1" y2="447.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="105.0" y1="442.0" x2="110.0" y2="442.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="110.0" y1="409.2" x2="782.0" y2="409.2" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="105.0" y1="409.2" x2="110.0" y2="409.2" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="110.0" y1="376.4" x2="782.0" y2="376.4" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="105.0" y1="376.4" x2="110.0" y2="376.4" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="110.0" y1="343.7" x2="782.0" y2="343.7" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="105.0" y1="343.7" x2="110.0" y2="343.7" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="110.0" y1="310.9" x2="782.0" y2="310.9" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="105.0" y1="310.9" x2="110.0" y2="310.9" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="110.0" y1="278.1" x2="782.0" y2="278.1" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="105.0" y1="278.1" x2="110.0" y2="278.1" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="110.0" y1="245.3" x2="782.0" y2="245.3" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="105.0" y1="245.3" x2="110.0" y2="245.3" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="110.0" y1="212.6" x2="782.0" y2="212.6" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="105.0" y1="212.6" x2="110.0" y2="212.6" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="110.0" y1="179.8" x2="782.0" y2="179.8" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="105.0" y1="179.8" x2="110.0" y2="179.8" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="110.0" y1="147.0" x2="782.0" y2="147.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="105.0" y1="147.0" x2="110.0" y2="147.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="110.0" y1="114.2" x2="782.0" y2="114.2" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="105.0" y1="114.2" x2="110.0" y2="114.2" stroke="#1B365D" stroke-width="1.2"/>
+</g>
+<g id="layer-guides">
+<line x1="110.0" y1="147.0" x2="554.7" y2="147.0" stroke="#6D28D9" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="515.2" y1="163.4" x2="515.2" y2="442.0" stroke="#1B365D" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="110.0" y1="163.4" x2="515.2" y2="163.4" stroke="#1B365D" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="110.0" y1="196.2" x2="574.5" y2="196.2" stroke="#6D28D9" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="562.6" y1="147.0" x2="633.8" y2="140.4" stroke="#64748B" stroke-width="1.2" stroke-dasharray="3,3"/>
+<line x1="542.8" y1="163.4" x2="633.8" y2="163.4" stroke="#64748B" stroke-width="1.2" stroke-dasharray="3,3"/>
+<line x1="582.4" y1="196.2" x2="633.8" y2="196.2" stroke="#64748B" stroke-width="1.2" stroke-dasharray="3,3"/>
+</g>
+<g id="layer-curves">
+<path d="M 623.88,212.56 L 574.47,196.17 L 544.82,179.78 L 515.18,163.39 L 505.29,147.00 L 495.41,130.61" fill="none" stroke="#0072B2" stroke-width="2.8" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  clip-path="url(#clip-plot-1)"/>
+<path d="M 376.82,212.56 L 446.00,196.17 L 485.53,179.78 L 515.18,163.39 L 554.71,147.00 L 584.35,130.61" fill="none" stroke="#C0392B" stroke-width="2.8" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  clip-path="url(#clip-plot-1)"/>
+</g>
+<g id="layer-markers">
+<circle cx="623.9" cy="212.6" r="4.2" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="574.5" cy="196.2" r="4.2" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="544.8" cy="179.8" r="4.2" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="505.3" cy="147.0" r="4.2" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="495.4" cy="130.6" r="4.2" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="376.8" cy="212.6" r="4.2" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="446.0" cy="196.2" r="4.2" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="485.5" cy="179.8" r="4.2" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="554.7" cy="147.0" r="4.2" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="584.4" cy="130.6" r="4.2" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="515.2" cy="163.4" r="5.5" fill="#1B365D" stroke="#FFFFFF" stroke-width="1.8"/>
+</g>
+<g id="layer-annotations">
+<text x="633.9" y="221.5" font-size="14.0" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">D</tspan></text>
+<text x="633.9" y="221.5" font-size="14.0" font-weight="700" text-anchor="start" fill="#0072B2"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">D</tspan></text>
+<text x="594.4" y="131.5" font-size="14.0" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">S</tspan></text>
+<text x="594.4" y="131.5" font-size="14.0" font-weight="700" text-anchor="start" fill="#C0392B"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">S</tspan></text>
+<text x="529.2" y="166.3" font-size="14.0" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">E</tspan></text>
+<text x="529.2" y="166.3" font-size="14.0" font-weight="700" text-anchor="start" fill="#1B365D"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">E</tspan></text>
+<path d="M 495.4,122.4 Q 499.9,117.5 511.4,117.5 L 532.8,117.1 Q 539.0,116.9 539.9,111.4 Q 540.8,116.9 547.0,117.1 L 568.3,117.5 Q 579.9,117.5 584.4,122.4" fill="none" stroke="#D97706" stroke-width="2.1"/>
+<text x="539.9" y="102.6" font-size="12.0" font-weight="700" text-anchor="middle" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true">劳动力超额供给（过剩）</text>
+<text x="539.9" y="102.6" font-size="12.0" font-weight="700" text-anchor="middle" fill="#D97706">劳动力超额供给（过剩）</text>
+<path d="M 446.0,205.3 Q 452.4,210.3 469.1,210.3 L 500.0,210.6 Q 509.0,210.8 510.2,216.3 Q 511.5,210.8 520.5,210.6 L 551.3,210.3 Q 568.0,210.3 574.5,205.3" fill="none" stroke="#D97706" stroke-width="2.1"/>
+<text x="510.2" y="243.5" font-size="12.0" font-weight="700" text-anchor="middle" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true">劳动力超额需求（短缺）</text>
+<text x="510.2" y="243.5" font-size="12.0" font-weight="700" text-anchor="middle" fill="#D97706">劳动力超额需求（短缺）</text>
+<text x="638.7" y="144.5" font-size="11.5" font-weight="600" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true">高于均衡的薪金（$90,000）</text>
+<text x="638.7" y="144.5" font-size="11.5" font-weight="600" text-anchor="start" fill="#1B365D">高于均衡的薪金（$90,000）</text>
+<text x="638.7" y="167.4" font-size="11.5" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true">均衡薪金（$85,000）</text>
+<text x="638.7" y="167.4" font-size="11.5" font-weight="700" text-anchor="start" fill="#1B365D">均衡薪金（$85,000）</text>
+<text x="638.7" y="200.2" font-size="11.5" font-weight="600" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true">低于均衡的薪金（$75,000）</text>
+<text x="638.7" y="200.2" font-size="11.5" font-weight="600" text-anchor="start" fill="#1B365D">低于均衡的薪金（$75,000）</text>
+</g>
+<g id="layer-ui">
+<text x="420.0" y="35.0" font-size="17.0" font-weight="700" text-anchor="middle" fill="#1B365D">劳动力市场示例：明尼阿波利斯—圣保罗—布卢明顿的护士供求</text>
+<text x="420.0" y="55.4" font-size="12.5" font-weight="400" text-anchor="middle" fill="#475569">均衡年薪为 $85,000、均衡就业量为 41,000 名护士；偏离均衡薪金将导致过剩或短缺</text>
+<text x="110.0" y="462.7" font-size="10.5" font-weight="500" text-anchor="middle" fill="#475569">0</text>
+<text x="208.8" y="462.7" font-size="10.5" font-weight="500" text-anchor="middle" fill="#475569">10,000</text>
+<text x="307.6" y="462.7" font-size="10.5" font-weight="500" text-anchor="middle" fill="#475569">20,000</text>
+<text x="406.5" y="462.7" font-size="10.5" font-weight="500" text-anchor="middle" fill="#475569">30,000</text>
+<text x="505.3" y="462.7" font-size="10.5" font-weight="500" text-anchor="middle" fill="#475569">40,000</text>
+<text x="604.1" y="462.7" font-size="10.5" font-weight="500" text-anchor="middle" fill="#475569">50,000</text>
+<text x="100.0" y="445.7" font-size="10.5" font-weight="500" text-anchor="end" fill="#475569">$0</text>
+<text x="100.0" y="412.9" font-size="10.5" font-weight="500" text-anchor="end" fill="#475569">$10,000</text>
+<text x="100.0" y="380.1" font-size="10.5" font-weight="500" text-anchor="end" fill="#475569">$20,000</text>
+<text x="100.0" y="347.3" font-size="10.5" font-weight="500" text-anchor="end" fill="#475569">$30,000</text>
+<text x="100.0" y="314.6" font-size="10.5" font-weight="500" text-anchor="end" fill="#475569">$40,000</text>
+<text x="100.0" y="281.8" font-size="10.5" font-weight="500" text-anchor="end" fill="#475569">$50,000</text>
+<text x="100.0" y="249.0" font-size="10.5" font-weight="500" text-anchor="end" fill="#475569">$60,000</text>
+<text x="100.0" y="216.2" font-size="10.5" font-weight="500" text-anchor="end" fill="#475569">$70,000</text>
+<text x="100.0" y="183.5" font-size="10.5" font-weight="500" text-anchor="end" fill="#475569">$80,000</text>
+<text x="100.0" y="150.7" font-size="10.5" font-weight="500" text-anchor="end" fill="#475569">$90,000</text>
+<text x="100.0" y="117.9" font-size="10.5" font-weight="500" text-anchor="end" fill="#475569">$100,000</text>
+<line x1="110.0" y1="442.0" x2="110.0" y2="78.0" stroke="#1B365D" stroke-width="2.0" stroke-linecap="square" marker-end="url(#arrow-navy)"/>
+<line x1="110.0" y1="442.0" x2="792.0" y2="442.0" stroke="#1B365D" stroke-width="2.0" stroke-linecap="square" marker-end="url(#arrow-navy)"/>
+<text x="446.0" y="486.6" font-size="13.0" font-weight="700" text-anchor="middle" fill="#1B365D">护士数量（人）</text>
+<text x="38.0" y="269.6" font-size="13.0" font-weight="700" text-anchor="middle" transform="rotate(-90.0 38.0 265.0)" fill="#1B365D">年薪（美元）</text>
+</g>
+</svg>
