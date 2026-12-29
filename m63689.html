@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>12.1 污染的经济学分析 — 经济学原理（第三版）</title>
+  <link rel="stylesheet" href="assets/katex/katex.min.css" />
+  <link rel="stylesheet" href="assets/web.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button type="button" id="btn-sidebar" class="tool-btn tool-btn-icon" title="展开/收起目录" aria-label="切换目录">☰</button>
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark">经</span>
+        <span>经济学原理（第三版）</span>
+      </a>
+      <span class="breadcrumb-sep">/</span>
+      <span class="topbar-crumb">第 12 章 环境保护与负外部性 / 污染的经济学分析</span>
+    </div>
+    <div class="topbar-right">
+      <button type="button" id="btn-bilingual" class="tool-btn" title="切换纯中文与中英双语对照视图">纯中文 / 对照</button>
+      <button type="button" id="btn-search" class="tool-btn" title="全文检索 (Ctrl+K 或 /)">🔍 搜索 <span class="kbd-hint">/</span></button>
+      <button type="button" id="btn-font-dec" class="tool-btn tool-btn-icon" title="缩小字号" aria-label="缩小字号">A-</button>
+      <button type="button" id="btn-font-inc" class="tool-btn tool-btn-icon" title="增大字号" aria-label="增大字号">A+</button>
+      <button type="button" id="btn-theme" class="tool-btn" title="切换深浅主题">☾ 深色</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="全书目录"><div class="sidebar-nav-links"><a class="sidebar-pill" href="index.html">首页</a><a class="sidebar-pill" href="glossary.html">术语表</a><a class="sidebar-pill" href="about.html">版权</a></div><div class="toc-part-label">前言与导读</div><details class="toc-chapter"><summary class="toc-chapter-summary">前言</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64268.html"><span>前言</span></a></li></ul></details><div class="toc-part-label">微观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 1 章 欢迎走进经济学！</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63579.html"><span class="toc-sec-num">1.0</span><span>导言</span></a></li><li><a class="toc-module-link" href="m63580.html"><span class="toc-sec-num">1.1</span><span>什么是经济学，它为何如此重要？</span></a></li><li><a class="toc-module-link" href="m63581.html"><span class="toc-sec-num">1.2</span><span>微观经济学与宏观经济学</span></a></li><li><a class="toc-module-link" href="m63582.html"><span class="toc-sec-num">1.3</span><span>经济学家如何运用理论与模型理解经济问题</span></a></li><li><a class="toc-module-link" href="m63584.html"><span class="toc-sec-num">1.4</span><span>如何组织经济体：经济体制概览</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 2 章 稀缺世界中的选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63593.html"><span class="toc-sec-num">2.0</span><span>稀缺世界中的选择简介</span></a></li><li><a class="toc-module-link" href="m63594.html"><span class="toc-sec-num">2.1</span><span>个人如何基于预算约束作出选择</span></a></li><li><a class="toc-module-link" href="m63610.html"><span class="toc-sec-num">2.2</span><span>生产可能性边界与社会选择</span></a></li><li><a class="toc-module-link" href="m63611.html"><span class="toc-sec-num">2.3</span><span>回应针对经济学思维方式的质疑</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 3 章 需求与供给</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63600.html"><span class="toc-sec-num">3.0</span><span>需求与供给简介</span></a></li><li><a class="toc-module-link" href="m63601.html"><span class="toc-sec-num">3.1</span><span>商品与服务市场中的需求、供给与均衡</span></a></li><li><a class="toc-module-link" href="m63602.html"><span class="toc-sec-num">3.2</span><span>商品与服务的需求移动与供给移动</span></a></li><li><a class="toc-module-link" href="m63603.html"><span class="toc-sec-num">3.3</span><span>均衡价格与均衡数量的变动：四步分析法</span></a></li><li><a class="toc-module-link" href="m63604.html"><span class="toc-sec-num">3.4</span><span>价格上限与价格下限</span></a></li><li><a class="toc-module-link" href="m63605.html"><span class="toc-sec-num">3.5</span><span>需求、供给与效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 4 章 劳动力市场与金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63595.html"><span class="toc-sec-num">4.0</span><span>劳动力市场与金融市场简介</span></a></li><li><a class="toc-module-link" href="m63596.html"><span class="toc-sec-num">4.1</span><span>劳动力市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63597.html"><span class="toc-sec-num">4.2</span><span>金融市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63599.html"><span class="toc-sec-num">4.3</span><span>作为高效信息传递机制的市场体系</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 5 章 弹性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63915.html"><span class="toc-sec-num">5.0</span><span>弹性简介</span></a></li><li><a class="toc-module-link" href="m63916.html"><span class="toc-sec-num">5.1</span><span>需求价格弹性与供给价格弹性</span></a></li><li><a class="toc-module-link" href="m63917.html"><span class="toc-sec-num">5.2</span><span>弹性的极端情形与恒定弹性</span></a></li><li><a class="toc-module-link" href="m63925.html"><span class="toc-sec-num">5.3</span><span>弹性与定价</span></a></li><li><a class="toc-module-link" href="m63929.html"><span class="toc-sec-num">5.4</span><span>价格以外领域的弹性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 6 章 消费者选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63895.html"><span class="toc-sec-num">6.0</span><span>消费者选择简介</span></a></li><li><a class="toc-module-link" href="m63893.html"><span class="toc-sec-num">6.1</span><span>消费选择</span></a></li><li><a class="toc-module-link" href="m63894.html"><span class="toc-sec-num">6.2</span><span>收入与价格变动如何影响消费选择</span></a></li><li><a class="toc-module-link" href="m63892.html"><span class="toc-sec-num">6.3</span><span>行为经济学：消费者选择的另一种分析框架</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 7 章 生产、成本与行业结构</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63680.html"><span class="toc-sec-num">7.0</span><span>生产、成本与行业结构简介</span></a></li><li><a class="toc-module-link" href="m63677.html"><span class="toc-sec-num">7.1</span><span>显性成本与隐性成本、会计利润与经济利润</span></a></li><li><a class="toc-module-link" href="m63678.html"><span class="toc-sec-num">7.2</span><span>短期生产</span></a></li><li><a class="toc-module-link" href="m63679.html"><span class="toc-sec-num">7.3</span><span>短期成本</span></a></li><li><a class="toc-module-link" href="m63681.html"><span class="toc-sec-num">7.4</span><span>长期生产</span></a></li><li><a class="toc-module-link" href="m63682.html"><span class="toc-sec-num">7.5</span><span>长期成本</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 8 章 完全竞争</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63797.html"><span class="toc-sec-num">8.0</span><span>完全竞争简介</span></a></li><li><a class="toc-module-link" href="m63837.html"><span class="toc-sec-num">8.1</span><span>完全竞争及其重要意义</span></a></li><li><a class="toc-module-link" href="m63906.html"><span class="toc-sec-num">8.2</span><span>完全竞争企业如何做出产出决策</span></a></li><li><a class="toc-module-link" href="m63836.html"><span class="toc-sec-num">8.3</span><span>长期内的进入与退出决策</span></a></li><li><a class="toc-module-link" href="m63896.html"><span class="toc-sec-num">8.4</span><span>完全竞争市场的效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 9 章 垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63911.html"><span class="toc-sec-num">9.0</span><span>垄断简介</span></a></li><li><a class="toc-module-link" href="m63913.html"><span class="toc-sec-num">9.1</span><span>垄断是如何形成的：进入壁垒</span></a></li><li><a class="toc-module-link" href="m63942.html"><span class="toc-sec-num">9.2</span><span>利润最大化的垄断企业如何选择产量和价格</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 10 章 垄断竞争与寡头垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63855.html"><span class="toc-sec-num">10.0</span><span>垄断竞争与寡头垄断简介</span></a></li><li><a class="toc-module-link" href="m63857.html"><span class="toc-sec-num">10.1</span><span>垄断竞争</span></a></li><li><a class="toc-module-link" href="m63856.html"><span class="toc-sec-num">10.2</span><span>寡头垄断</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 11 章 垄断与反垄断政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63886.html"><span class="toc-sec-num">11.0</span><span>垄断与反垄断政策简介</span></a></li><li><a class="toc-module-link" href="m63887.html"><span class="toc-sec-num">11.1</span><span>企业合并</span></a></li><li><a class="toc-module-link" href="m63888.html"><span class="toc-sec-num">11.2</span><span>管制反竞争行为</span></a></li><li><a class="toc-module-link" href="m63889.html"><span class="toc-sec-num">11.3</span><span>管制自然垄断</span></a></li><li><a class="toc-module-link" href="m63891.html"><span class="toc-sec-num">11.4</span><span>放松管制大实验</span></a></li></ul></details><details class="toc-chapter" open="open"><summary class="toc-chapter-summary">第 12 章 环境保护与负外部性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63688.html"><span class="toc-sec-num">12.0</span><span>环境保护与负外部性简介</span></a></li><li><a class="toc-module-link active" href="m63689.html"><span class="toc-sec-num">12.1</span><span>污染的经济学分析</span></a></li><li><a class="toc-module-link" href="m63690.html"><span class="toc-sec-num">12.2</span><span>命令控制型管制</span></a></li><li><a class="toc-module-link" href="m63691.html"><span class="toc-sec-num">12.3</span><span>市场导向型环境政策工具</span></a></li><li><a class="toc-module-link" href="m63693.html"><span class="toc-sec-num">12.4</span><span>美国环境法的收益与成本</span></a></li><li><a class="toc-module-link" href="m63695.html"><span class="toc-sec-num">12.5</span><span>国际环境问题</span></a></li><li><a class="toc-module-link" href="m63696.html"><span class="toc-sec-num">12.6</span><span>经济产出与环境保护之间的权衡</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 13 章 正外部性与公共物品</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63697.html"><span class="toc-sec-num">13.0</span><span>正外部性与公共物品简介</span></a></li><li><a class="toc-module-link" href="m63698.html"><span class="toc-sec-num">13.1</span><span>创新投资</span></a></li><li><a class="toc-module-link" href="m63699.html"><span class="toc-sec-num">13.2</span><span>政府如何鼓励创新</span></a></li><li><a class="toc-module-link" href="m63700.html"><span class="toc-sec-num">13.3</span><span>公共物品</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 14 章 劳动力市场与收入</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63935.html"><span class="toc-sec-num">14.0</span><span>劳动力市场与收入简介</span></a></li><li><a class="toc-module-link" href="m63937.html"><span class="toc-sec-num">14.1</span><span>劳动力市场理论</span></a></li><li><a class="toc-module-link" href="m63938.html"><span class="toc-sec-num">14.2</span><span>不完全竞争劳动力市场中的工资与就业</span></a></li><li><a class="toc-module-link" href="m63939.html"><span class="toc-sec-num">14.3</span><span>劳动力市场供给方的市场势力：工会</span></a></li><li><a class="toc-module-link" href="m63940.html"><span class="toc-sec-num">14.4</span><span>双边垄断</span></a></li><li><a class="toc-module-link" href="m64067.html"><span class="toc-sec-num">14.5</span><span>就业歧视</span></a></li><li><a class="toc-module-link" href="m64068.html"><span class="toc-sec-num">14.6</span><span>移民</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 15 章 贫困与经济不平等</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63897.html"><span class="toc-sec-num">15.0</span><span>贫困与经济不平等简介</span></a></li><li><a class="toc-module-link" href="m63907.html"><span class="toc-sec-num">15.1</span><span>划定贫困线</span></a></li><li><a class="toc-module-link" href="m63909.html"><span class="toc-sec-num">15.2</span><span>贫困陷阱</span></a></li><li><a class="toc-module-link" href="m63910.html"><span class="toc-sec-num">15.3</span><span>社会安全网</span></a></li><li><a class="toc-module-link" href="m63904.html"><span class="toc-sec-num">15.4</span><span>收入不平等：衡量方法与成因</span></a></li><li><a class="toc-module-link" href="m63908.html"><span class="toc-sec-num">15.5</span><span>政府减少收入不平等的政策</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 16 章 信息、风险与保险</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63683.html"><span class="toc-sec-num">16.0</span><span>信息、风险与保险导论</span></a></li><li><a class="toc-module-link" href="m63684.html"><span class="toc-sec-num">16.1</span><span>不完全信息与信息不对称问题</span></a></li><li><a class="toc-module-link" href="m63685.html"><span class="toc-sec-num">16.2</span><span>保险与不完全信息</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 17 章 金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63860.html"><span class="toc-sec-num">17.0</span><span>金融市场导论</span></a></li><li><a class="toc-module-link" href="m63861.html"><span class="toc-sec-num">17.1</span><span>企业如何筹集金融资本</span></a></li><li><a class="toc-module-link" href="m63862.html"><span class="toc-sec-num">17.2</span><span>家庭如何供给金融资本</span></a></li><li><a class="toc-module-link" href="m63863.html"><span class="toc-sec-num">17.3</span><span>如何积累个人财富</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 18 章 公共经济</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63901.html"><span class="toc-sec-num">18.0</span><span>公共经济导论</span></a></li><li><a class="toc-module-link" href="m63903.html"><span class="toc-sec-num">18.1</span><span>选民参与与选举成本</span></a></li><li><a class="toc-module-link" href="m63902.html"><span class="toc-sec-num">18.2</span><span>特殊利益政治</span></a></li><li><a class="toc-module-link" href="m63898.html"><span class="toc-sec-num">18.3</span><span>民主政体的缺陷</span></a></li></ul></details><div class="toc-part-label">宏观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 19 章 宏观经济学视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63717.html"><span class="toc-sec-num">19.0</span><span>宏观经济学视角导言</span></a></li><li><a class="toc-module-link" href="m63719.html"><span class="toc-sec-num">19.1</span><span>衡量经济规模：国内生产总值</span></a></li><li><a class="toc-module-link" href="m63724.html"><span class="toc-sec-num">19.2</span><span>将名义价值调整为实际价值</span></a></li><li><a class="toc-module-link" href="m63727.html"><span class="toc-sec-num">19.3</span><span>跨时期追踪实际 GDP</span></a></li><li><a class="toc-module-link" href="m63733.html"><span class="toc-sec-num">19.4</span><span>国别间的 GDP 比较</span></a></li><li><a class="toc-module-link" href="m63734.html"><span class="toc-sec-num">19.5</span><span>GDP 能在多大程度上衡量社会福祉</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 20 章 经济增长</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64104.html"><span class="toc-sec-num">20.0</span><span>经济增长导言</span></a></li><li><a class="toc-module-link" href="m64111.html"><span class="toc-sec-num">20.1</span><span>经济增长是相对晚近的历史现象</span></a></li><li><a class="toc-module-link" href="m64108.html"><span class="toc-sec-num">20.2</span><span>劳动生产率与经济增长</span></a></li><li><a class="toc-module-link" href="m64112.html"><span class="toc-sec-num">20.3</span><span>经济增长的构成要素</span></a></li><li><a class="toc-module-link" href="m64102.html"><span class="toc-sec-num">20.4</span><span>经济趋同</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 21 章 失业</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64096.html"><span class="toc-sec-num">21.0</span><span>失业导言</span></a></li><li><a class="toc-module-link" href="m64100.html"><span class="toc-sec-num">21.1</span><span>经济学家如何定义和计算失业率</span></a></li><li><a class="toc-module-link" href="m64092.html"><span class="toc-sec-num">21.2</span><span>失业的演变规律与分布特征</span></a></li><li><a class="toc-module-link" href="m64090.html"><span class="toc-sec-num">21.3</span><span>短期内引发失业变动的原因</span></a></li><li><a class="toc-module-link" href="m64098.html"><span class="toc-sec-num">21.4</span><span>长期内引发失业变动的原因</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 22 章 通货膨胀</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64150.html"><span class="toc-sec-num">22.0</span><span>通货膨胀简介</span></a></li><li><a class="toc-module-link" href="m64146.html"><span class="toc-sec-num">22.1</span><span>追踪通货膨胀</span></a></li><li><a class="toc-module-link" href="m64154.html"><span class="toc-sec-num">22.2</span><span>如何衡量生活成本的变化</span></a></li><li><a class="toc-module-link" href="m64156.html"><span class="toc-sec-num">22.3</span><span>美国及其他国家的通货膨胀经历</span></a></li><li><a class="toc-module-link" href="m64139.html"><span class="toc-sec-num">22.4</span><span>关于通货膨胀的困惑</span></a></li><li><a class="toc-module-link" href="m64138.html"><span class="toc-sec-num">22.5</span><span>指数化及其局限性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 23 章 国际贸易与资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64021.html"><span class="toc-sec-num">23.0</span><span>国际贸易与资本流动简介</span></a></li><li><a class="toc-module-link" href="m64147.html"><span class="toc-sec-num">23.1</span><span>衡量贸易余额</span></a></li><li><a class="toc-module-link" href="m64152.html"><span class="toc-sec-num">23.2</span><span>历史与国际视角下的贸易余额</span></a></li><li><a class="toc-module-link" href="m64155.html"><span class="toc-sec-num">23.3</span><span>贸易余额与金融资本流动</span></a></li><li><a class="toc-module-link" href="m64157.html"><span class="toc-sec-num">23.4</span><span>国民储蓄与投资恒等式</span></a></li><li><a class="toc-module-link" href="m64158.html"><span class="toc-sec-num">23.5</span><span>贸易逆差与顺差的利与弊</span></a></li><li><a class="toc-module-link" href="m64159.html"><span class="toc-sec-num">23.6</span><span>贸易水平与贸易余额的区别</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 24 章 总需求—总供给模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63805.html"><span class="toc-sec-num">24.0</span><span>总供给—总需求模型导言</span></a></li><li><a class="toc-module-link" href="m63812.html"><span class="toc-sec-num">24.1</span><span>需求与供给的宏观经济学视角</span></a></li><li><a class="toc-module-link" href="m63807.html"><span class="toc-sec-num">24.2</span><span>构建总需求与总供给模型</span></a></li><li><a class="toc-module-link" href="m63808.html"><span class="toc-sec-num">24.3</span><span>总供给的移动</span></a></li><li><a class="toc-module-link" href="m63809.html"><span class="toc-sec-num">24.4</span><span>总需求的移动</span></a></li><li><a class="toc-module-link" href="m63810.html"><span class="toc-sec-num">24.5</span><span>AD/AS 模型如何纳入经济增长、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63811.html"><span class="toc-sec-num">24.6</span><span>AD/AS 模型中的凯恩斯定律与萨伊定律</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 25 章 凯恩斯主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63849.html"><span class="toc-sec-num">25.0</span><span>凯恩斯主义视角导言</span></a></li><li><a class="toc-module-link" href="m63850.html"><span class="toc-sec-num">25.1</span><span>凯恩斯主义分析中的总需求</span></a></li><li><a class="toc-module-link" href="m63851.html"><span class="toc-sec-num">25.2</span><span>凯恩斯主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63852.html"><span class="toc-sec-num">25.3</span><span>菲利普斯曲线</span></a></li><li><a class="toc-module-link" href="m63853.html"><span class="toc-sec-num">25.4</span><span>凯恩斯主义关于市场力量的观点</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 26 章 新古典主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63798.html"><span class="toc-sec-num">26.0</span><span>新古典主义视角导言</span></a></li><li><a class="toc-module-link" href="m63802.html"><span class="toc-sec-num">26.1</span><span>新古典主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63803.html"><span class="toc-sec-num">26.2</span><span>新古典主义视角的政策含义</span></a></li><li><a class="toc-module-link" href="m63804.html"><span class="toc-sec-num">26.3</span><span>平衡凯恩斯主义模型与新古典主义模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 27 章 货币与银行</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63710.html"><span class="toc-sec-num">27.0</span><span>货币与银行导言</span></a></li><li><a class="toc-module-link" href="m63711.html"><span class="toc-sec-num">27.1</span><span>根据职能定义货币</span></a></li><li><a class="toc-module-link" href="m63712.html"><span class="toc-sec-num">27.2</span><span>货币的度量：通货、M1 与 M2</span></a></li><li><a class="toc-module-link" href="m63713.html"><span class="toc-sec-num">27.3</span><span>银行的作用</span></a></li><li><a class="toc-module-link" href="m63714.html"><span class="toc-sec-num">27.4</span><span>银行如何创造货币</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 28 章 货币政策与银行监管</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63716.html"><span class="toc-sec-num">28.0</span><span>货币政策与银行监管导言</span></a></li><li><a class="toc-module-link" href="m63726.html"><span class="toc-sec-num">28.1</span><span>联邦储备银行体系与中央银行</span></a></li><li><a class="toc-module-link" href="m63945.html"><span class="toc-sec-num">28.2</span><span>银行监管</span></a></li><li><a class="toc-module-link" href="m63944.html"><span class="toc-sec-num">28.3</span><span>中央银行如何执行货币政策</span></a></li><li><a class="toc-module-link" href="m63941.html"><span class="toc-sec-num">28.4</span><span>货币政策与经济结果</span></a></li><li><a class="toc-module-link" href="m63943.html"><span class="toc-sec-num">28.5</span><span>货币政策的陷阱</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 29 章 汇率与国际资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64190.html"><span class="toc-sec-num">29.0</span><span>汇率与国际资本流动导言</span></a></li><li><a class="toc-module-link" href="m64200.html"><span class="toc-sec-num">29.1</span><span>外汇市场的运作机制</span></a></li><li><a class="toc-module-link" href="m64192.html"><span class="toc-sec-num">29.2</span><span>外汇市场中的需求与供给变动</span></a></li><li><a class="toc-module-link" href="m64196.html"><span class="toc-sec-num">29.3</span><span>汇率的宏观经济效应</span></a></li><li><a class="toc-module-link" href="m64198.html"><span class="toc-sec-num">29.4</span><span>汇率政策</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 30 章 政府预算与财政政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63969.html"><span class="toc-sec-num">30.0</span><span>政府预算与财政政策导言</span></a></li><li><a class="toc-module-link" href="m63970.html"><span class="toc-sec-num">30.1</span><span>政府支出</span></a></li><li><a class="toc-module-link" href="m63971.html"><span class="toc-sec-num">30.2</span><span>税收</span></a></li><li><a class="toc-module-link" href="m63972.html"><span class="toc-sec-num">30.3</span><span>联邦赤字与国家债务</span></a></li><li><a class="toc-module-link" href="m63973.html"><span class="toc-sec-num">30.4</span><span>运用财政政策应对衰退、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63974.html"><span class="toc-sec-num">30.5</span><span>自动稳定器</span></a></li><li><a class="toc-module-link" href="m63975.html"><span class="toc-sec-num">30.6</span><span>相机抉择财政政策的现实难题</span></a></li><li><a class="toc-module-link" href="m63976.html"><span class="toc-sec-num">30.7</span><span>平衡预算之争</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 31 章 政府借贷的影响</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64113.html"><span class="toc-sec-num">31.0</span><span>政府借贷的影响导言</span></a></li><li><a class="toc-module-link" href="m64118.html"><span class="toc-sec-num">31.1</span><span>政府借贷如何影响投资与贸易余额</span></a></li><li><a class="toc-module-link" href="m64121.html"><span class="toc-sec-num">31.2</span><span>财政政策与贸易余额</span></a></li><li><a class="toc-module-link" href="m64114.html"><span class="toc-sec-num">31.3</span><span>政府借贷如何影响私人储蓄</span></a></li><li><a class="toc-module-link" href="m64137.html"><span class="toc-sec-num">31.4</span><span>财政政策、投资与经济增长</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 32 章 世界各国的宏观经济政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64022.html"><span class="toc-sec-num">32.0</span><span>世界各国的宏观经济政策导言</span></a></li><li><a class="toc-module-link" href="m64130.html"><span class="toc-sec-num">32.1</span><span>世界各国与经济体的多样性</span></a></li><li><a class="toc-module-link" href="m64133.html"><span class="toc-sec-num">32.2</span><span>提高各国的生活水平</span></a></li><li><a class="toc-module-link" href="m64135.html"><span class="toc-sec-num">32.3</span><span>世界各国失业的成因</span></a></li><li><a class="toc-module-link" href="m64124.html"><span class="toc-sec-num">32.4</span><span>不同国家和地区通货膨胀的成因</span></a></li><li><a class="toc-module-link" href="m64126.html"><span class="toc-sec-num">32.5</span><span>贸易余额问题</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 33 章 国际贸易</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63822.html"><span class="toc-sec-num">33.0</span><span>国际贸易简介</span></a></li><li><a class="toc-module-link" href="m63823.html"><span class="toc-sec-num">33.1</span><span>绝对优势与比较优势</span></a></li><li><a class="toc-module-link" href="m63824.html"><span class="toc-sec-num">33.2</span><span>当一国在所有商品上都拥有绝对优势时会发生什么</span></a></li><li><a class="toc-module-link" href="m63825.html"><span class="toc-sec-num">33.3</span><span>相似经济体之间的产业内贸易</span></a></li><li><a class="toc-module-link" href="m63826.html"><span class="toc-sec-num">33.4</span><span>削减国际贸易壁垒的益处</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 34 章 全球化与保护主义</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63827.html"><span class="toc-sec-num">34.0</span><span>全球化与保护主义简介</span></a></li><li><a class="toc-module-link" href="m63829.html"><span class="toc-sec-num">34.1</span><span>贸易保护主义：消费者对生产者的间接补贴</span></a></li><li><a class="toc-module-link" href="m63831.html"><span class="toc-sec-num">34.2</span><span>国际贸易对就业、工资和工作条件的影响</span></a></li><li><a class="toc-module-link" href="m63833.html"><span class="toc-sec-num">34.3</span><span>支持限制进口的论点</span></a></li><li><a class="toc-module-link" href="m63834.html"><span class="toc-sec-num">34.4</span><span>政府如何在全球、区域和国家层面制定贸易政策</span></a></li><li><a class="toc-module-link" href="m63835.html"><span class="toc-sec-num">34.5</span><span>贸易政策的权衡取舍</span></a></li></ul></details><div class="toc-part-label">附录</div><details class="toc-chapter"><summary class="toc-chapter-summary">附录 A：经济学原理中的数学应用</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63990.html"><span class="toc-sec-num">App A</span><span>经济学原理中的数学应用</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 B：无差异曲线</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63992.html"><span class="toc-sec-num">App B</span><span>无差异曲线</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 C：贴现现值</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63993.html"><span class="toc-sec-num">App C</span><span>贴现现值</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 D：支出—产出模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64270.html"><span class="toc-sec-num">App D</span><span>支出—产出模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 E：有限准备金环境下公开市场操作如何影响资产负债表</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m00001.html"><span class="toc-sec-num">App E</span><span>有限准备金环境下公开市场操作如何影响资产负债表</span></a></li></ul></details></aside>
+    <main class="main-content">
+      <div class="article-container">
+        <article><header class="module-header"><div class="module-kicker"><span>微观经济学 · 第 12 章 环境保护与负外部性 · § 12.1</span> <span class="status-pill status-pill-zh">简体中文译本</span></div><h1 class="module-title">污染的经济学分析</h1><p class="module-subtitle-en">The Economics of Pollution</p></header><div class="bilingual-header-bar"><div>简体中文译文</div><div>OpenStax English Original</div></div><div class="article-body"><div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>学习目标</span></div><div class="callout-body">
+<p>学完本节后，你将能够：</p>
+<ul>
+<li>解释正外部性与负外部性并举例说明</li>
+<li>确定均衡价格和均衡数量</li>
+<li>评估企业行为如何导致市场失灵</li>
+</ul>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>Learning Objectives</span></div><div class="callout-body">
+<p>By the end of this section, you will be able to:</p>
+<ul>
+<li>Explain and give examples of positive and negative externalities</li>
+<li>Identify equilibrium price and quantity</li>
+<li>Evaluate how firms can contribute to market failure</li>
+</ul>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>1990 年至 2023 年间，美国人口增长了约 38%，美国经济规模扩大至原来的 3.5 倍以上。然而，自 20 世纪 90 年代以来，美国通过实施一系列污染防治政策，在多种污染物的减排方面取得了切实进展。<a href="#Table_12_01">表 12.1</a> 列出了美国能源信息署（EIA）统计的按燃料来源分列的工业部门直接二氧化碳排放量变化情况。该表显示，1990 年至 2023 年间，煤炭产生的二氧化碳排放量大幅下降，石油产生的二氧化碳排放量也有所减少。在此期间，燃煤二氧化碳年排放量减少了 1.71 亿公吨（MMT），降幅高达 66%。这似乎表明，美国在削减导致温室效应的二氧化碳总体排放方面已经取得了一定成效。</p>
+</div><div class="col-en"><p>From 1990 to 2023, the U.S. population increased by approximately 38 percent, and the size of the U.S. economy increased by more than 3.5-fold. Since the 1990s, however, the United States, using a variety of anti-pollution policies, has made genuine progress against a number of pollutants. <a href="#Table_12_01">Table 12.1</a> lists the change in industrial sector direct carbon dioxide emissions by fuel source according to the U.S. Energy Information Administration (EIA). The table shows that carbon dioxide emissions by coal declined substantially from 1990 to 2023, and carbon dioxide emissions by petroleum also declined. Over this time period, carbon dioxide emissions from coal dropped 171 million metric tons (MMT) a year—a 66% reduction. This seems to indicate that there has been progress made in the United States in reducing overall carbon dioxide emissions, which contribute to the greenhouse effect.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><div class="table-scroll"><table id="Table_12_01">
+<caption><strong>表 12.1 按燃料来源分列的工业部门直接二氧化碳排放量</strong>（数据来源：美国能源信息署（EIA）独立统计与分析）</caption>
+<thead>
+<tr><th>年份</th><th>煤炭</th><th>天然气</th><th>石油</th><th>总计</th></tr>
+</thead>
+<tbody>
+<tr><td>1990</td><td>259</td><td>435</td><td>369</td><td>1,063</td></tr>
+<tr><td>2010</td><td>152</td><td>428</td><td>345</td><td>925</td></tr>
+<tr><td>2023</td><td>88</td><td>554</td><td>327</td><td>969</td></tr>
+</tbody>
+</table></div>
+</div><div class="col-en"><div class="table-scroll"><table id="Table_12_01">
+<caption><strong>Table 12.1 Industrial Sector Direct Carbon Dioxide Emissions By Fuel Source</strong> (Source: U.S. Energy Information Administration (EIA) Independent Statistics and Analysis)</caption>
+<thead>
+<tr><th>Year</th><th>Coal</th><th>Natural Gas</th><th>Petroleum</th><th>Total</th></tr>
+</thead>
+<tbody>
+<tr><td>1990</td><td>259</td><td>435</td><td>369</td><td>1,063</td></tr>
+<tr><td>2010</td><td>152</td><td>428</td><td>345</td><td>925</td></tr>
+<tr><td>2023</td><td>88</td><td>554</td><td>327</td><td>969</td></tr>
+</tbody>
+</table></div>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>尽管化石燃料排放量正逐步下降，但许多重大的环境问题依然严峻。除了居高不下的空气和水体污染外，其他问题还包括危险废弃物处置、湿地及其他野生动植物栖息地遭到破坏，以及污染对人类健康造成的危害。</p>
+</div><div class="col-en"><p>Despite the gradual reduction in emissions from fossil fuels, many important environmental issues remain. Along with the still high levels of air and water pollution, other issues include hazardous waste disposal, destruction of wetlands and other wildlife habitats, and the impact on human health from pollution.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idm25868944">外部性</h2>
+</div><div class="col-en"><h2 id="fs-idm25868944">Externalities</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>诸如手机行业之类的<span class="term" data-en="private markets">私人市场（private markets）</span>，为买卖双方搭建了高效对接的平台，并决定了生产什么商品、如何生产以及由谁获得这些商品。自愿交易令买卖双方同时受益，这一原则是经济学思维方式的重要基石。然而，当一项自愿交易影响到既非买方又非卖方的第三方时，会发生什么呢？</p>
+</div><div class="col-en"><p><span class="term" data-en="private markets">Private markets</span>, such as the cell phone industry, offer an efficient way to put buyers and sellers together and determine what goods they produce, how they produce them and who gets them. The principle that voluntary exchange benefits both buyers and sellers is a fundamental building block of the economic way of thinking. However, what happens when a voluntary exchange affects a third party who is neither the buyer nor the seller?</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>举例来说，假设一位演唱会制作人打算在距离你所居住社区半英里处修建一座露天演出场馆，专门举办乡村音乐会。届时，你坐在自家后院门廊——甚至就在餐厅里——都能听到这些露天演出的声音。在这一情形下，演唱会门票的卖方和买方或许都对彼此的自愿交易十分满意，但你在他们的市场交易中却没有任何发言权。市场交易对处于交易之外（即“外部”）的第三方所产生的影响，称为<span class="term" data-en="externality">外部性（externality）</span>。由于市场交易中产生的外部性波及了交易直接参与方以外的其他人，外部性有时也被称为<span class="term" data-en="spillovers">溢出效应（spillovers）</span>。</p>
+</div><div class="col-en"><p>As an example, consider a concert producer who wants to build an outdoor arena that will host country music concerts a half-mile from your neighborhood. You will be able to hear these outdoor concerts while sitting on your back porch—or perhaps even in your dining room. In this case, the sellers and buyers of concert tickets may both be quite satisfied with their voluntary exchange, but you have no voice in their market transaction. The effect of a market exchange on a third party who is outside or “external” to the exchange is called an <span class="term" data-en="externality">externality</span>. Because externalities that occur in market transactions affect other parties beyond those involved, they are sometimes called <span class="term" data-en="spillovers">spillovers</span>.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>外部性既可能是负面的，也可能是正面的。如果你讨厌乡村音乐，那么每晚飘进家里的歌声就是一种<span class="term" data-en="negative externality">负外部性（negative externality）</span>。如果你酷爱乡村音乐，那么这相当于接连不断的免费音乐会，对你而言便是一种<span class="term" data-en="positive externality">正外部性（positive externality）</span>。</p>
+</div><div class="col-en"><p>Externalities can be negative or positive. If you hate country music, then having it waft into your house every night would be a <span class="term" data-en="negative externality">negative externality</span>. If you love country music, then what amounts to a series of free concerts would be a <span class="term" data-en="positive externality">positive externality</span>.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idm158889968">作为负外部性的污染</h2>
+</div><div class="col-en"><h2 id="fs-idm158889968">Pollution as a Negative Externality</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>污染就是一种负外部性。经济学家借助需求与供给图来直观展示生产的<span class="term" data-en="social costs">社会成本（social costs）</span>。社会成本既包括企业自身承担的私人生产成本，也包括转嫁给全社会的污染外部成本。<a href="#CNX_Econ_C12_001">图 12.2</a> 展示了冰箱制造业的需求与供给状况。需求曲线（D）表示在每一价格水平下消费者的需求量；供给曲线（S<sub>private</sub>）则表示假定全行业所有企业仅考虑自身私人成本且获准零成本排放污染物时，在每一价格水平下愿意提供的冰箱供给量。供给量等于需求量的市场均衡点（E<sub>0</sub>）位于价格每台 650 美元、数量 45,000 台冰箱处。<a href="#Table_12_02">表 12.2</a> 的前三列呈现了这些数据。</p>
+</div><div class="col-en"><p>Pollution is a negative externality. Economists illustrate the <span class="term" data-en="social costs">social costs</span> of production with a demand and supply diagram. The social costs include the private costs of production that a company incurs and the external costs of pollution that pass on to society. <a href="#CNX_Econ_C12_001">Figure 12.2</a> shows the demand and supply for manufacturing refrigerators. The demand curve (D) shows the quantity demanded at each price. The supply curve (S<sub>private</sub>) shows the quantity of refrigerators that all firms in the industry supply at each price assuming they are taking only their private costs into account and they are allowed to emit pollution at zero cost. The market equilibrium (E<sub>0</sub>), where quantity supplied equals quantity demanded, is at a price of $650 per refrigerator and a quantity of 45,000 refrigerators. <a href="#Table_12_02">Table 12.2</a> reflects this information in the first three columns.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><figure data-has-l2-svg="true" id="CNX_Econ_C12_001"><div class="figure-toolbar"><span class="figure-badge figure-badge-l2">中文矢量重绘图</span><button type="button" class="fig-toggle-btn" data-mode="zh" title="切换中文矢量重绘图与 OpenStax 英文原图">切换英文原图</button></div><img src="media_zh/CNX_Econ3e_C12_001.svg" data-zh-src="media_zh/CNX_Econ3e_C12_001.svg" data-en-src="media/CNX_Econ3e_C12_001.jpg" data-fig-lang="zh" class="figure-img figure-img-svg" loading="lazy" alt="该图展示了一条向右下方倾斜的需求曲线和两条向右上方倾斜的供给曲线。右侧供给曲线标注为私人供给曲线，左侧供给曲线标注为社会供给曲线。图中标出了两个均衡点：需求曲线与私人供给曲线交于价格 650 美元、数量 45,000 台处；需求曲线与社会供给曲线交于价格 700 美元、数量 40,000 台处。"><figcaption><strong>图 12.2 计入社会成本：供给曲线的移动</strong> 如果企业只考虑自身的生产成本，其供给曲线为 S<sub>private</sub>，市场均衡位于 E<sub>0</sub>。若每生产一单位产品需计入 100 美元的额外外部成本，企业的供给曲线便移至 S<sub>social</sub>，新的均衡位于 E<sub>1</sub>。</figcaption><div class="figure-legend"><strong>图内标注对照：</strong>纵轴 Price（价格，美元）；横轴 Refrigerators（冰箱数量）；<span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi></mrow><annotation encoding="application/x-tex">D</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span></span></span></span></span>：需求曲线；<span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mtext>private</mtext></msub></mrow><annotation encoding="application/x-tex">S_{\text{private}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3175em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">private</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span></span></span>：私人供给曲线；<span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mtext>social</mtext></msub></mrow><annotation encoding="application/x-tex">S_{\text{social}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">social</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span>：社会供给曲线；<span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mn>0</mn></msub><mo stretchy="false">(</mo><mn>45,000</mn><mo separator="true">,</mo><mn>650</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">E_0(45{,}000, 650)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord">45</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">000</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">650</span><span class="mclose">)</span></span></span></span></span>：仅计入私人成本时的市场均衡点；<span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mn>1</mn></msub><mo stretchy="false">(</mo><mn>40,000</mn><mo separator="true">,</mo><mn>700</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">E_1(40{,}000, 700)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord">40</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">000</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">700</span><span class="mclose">)</span></span></span></span></span>：计入社会成本后的市场均衡点。</div></figure>
+</div><div class="col-en"><figure data-has-l2-svg="true" id="CNX_Econ_C12_001"><div class="figure-toolbar"><span class="figure-badge figure-badge-l2">中文矢量重绘图</span><button type="button" class="fig-toggle-btn" data-mode="zh" title="切换中文矢量重绘图与 OpenStax 英文原图">切换英文原图</button></div><img src="media_zh/CNX_Econ3e_C12_001.svg" data-zh-src="media_zh/CNX_Econ3e_C12_001.svg" data-en-src="media/CNX_Econ3e_C12_001.jpg" data-fig-lang="zh" class="figure-img figure-img-svg" loading="lazy" alt="This graph shows a market with downward-sloping demand curve, and two upward-sloping supply curves. One of the supply curves is to the right of the other. The one to the right is labeled the private supply curve, and the other is labeled the social supply curve. Two equilibrium points are illustrated. One occurs at the intersection of demand and private supply, a price of 650 dollars and 45,000 quantity. The other equilibrium occurs at the intersection of demand and social supply, a price of 700 dollars and 40,000 quantity."><figcaption><strong>Figure 12.2 Taking Social Costs into Account: A Supply Shift</strong> If the firm takes only its own costs of production into account, then its supply curve will be S<sub>private</sub>, and the market equilibrium will occur at E<sub>0</sub>. Accounting for additional external costs of $100 for every unit produced, the firm’s supply curve will be S<sub>social</sub>. The new equilibrium will occur at E<sub>1</sub>.</figcaption></figure>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><div class="table-scroll"><table id="Table_12_02">
+<caption><strong>表 12.2 污染成本引发的供给移动</strong></caption>
+<thead>
+<tr><th>价格</th><th>需求量</th><th>未考虑污染成本时的供给量</th><th>考虑污染成本后的供给量</th></tr>
+</thead>
+<tbody>
+<tr><td>$600</td><td>50,000</td><td>40,000</td><td>30,000</td></tr>
+<tr><td>$650</td><td>45,000</td><td>45,000</td><td>35,000</td></tr>
+<tr><td>$700</td><td>40,000</td><td>50,000</td><td>40,000</td></tr>
+<tr><td>$750</td><td>35,000</td><td>55,000</td><td>45,000</td></tr>
+<tr><td>$800</td><td>30,000</td><td>60,000</td><td>50,000</td></tr>
+<tr><td>$850</td><td>25,000</td><td>65,000</td><td>55,000</td></tr>
+<tr><td>$900</td><td>20,000</td><td>70,000</td><td>60,000</td></tr>
+</tbody>
+</table></div>
+</div><div class="col-en"><div class="table-scroll"><table id="Table_12_02">
+<caption><strong>Table 12.2 A Supply Shift Caused by Pollution Costs</strong></caption>
+<thead>
+<tr><th>Price</th><th>Quantity Demanded</th><th>Quantity Supplied before Considering Pollution Cost</th><th>Quantity Supplied after Considering Pollution Cost</th></tr>
+</thead>
+<tbody>
+<tr><td>$600</td><td>50,000</td><td>40,000</td><td>30,000</td></tr>
+<tr><td>$650</td><td>45,000</td><td>45,000</td><td>35,000</td></tr>
+<tr><td>$700</td><td>40,000</td><td>50,000</td><td>40,000</td></tr>
+<tr><td>$750</td><td>35,000</td><td>55,000</td><td>45,000</td></tr>
+<tr><td>$800</td><td>30,000</td><td>60,000</td><td>50,000</td></tr>
+<tr><td>$850</td><td>25,000</td><td>65,000</td><td>55,000</td></tr>
+<tr><td>$900</td><td>20,000</td><td>70,000</td><td>60,000</td></tr>
+</tbody>
+</table></div>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>然而，作为冰箱制造商使用金属、塑料、化学品和能源的副产品，生产过程会产生一定量的污染。假设这些污染物排入空气和水体后，每生产一台冰箱便会造成 100 美元的损失。这类成本可能源于对人类健康、房地产价值或野生动植物栖息地的不利影响，源于休闲娱乐机会的减少，或是源于其他负面后果。在缺乏污染防治限制的市场中，企业可以完全免费地处置某些废弃物。现在设想，冰箱制造企业必须将这些污染的<span class="term" data-en="external costs">外部成本（external costs）</span>纳入考量——也就是说，企业不仅要核算劳动力和原材料成本，还必须考虑污染对人类健康造成的损害及其他更广泛的社会成本。如果企业每生产一台冰箱都必须为污染的<span class="term" data-en="additional external costs">额外外部成本（additional external costs）</span>支付 100 美元，生产成本便会上升，整条供给曲线随之向上移动 100 美元。</p>
+</div><div class="col-en"><p>However, as a by-product of the metals, plastics, chemicals and energy that refrigerator manufacturers use, some pollution is created. Let’s say that, if these pollutants were emitted into the air and water, they would create costs of $100 per refrigerator produced. These costs might occur because of adverse effects on human health, property values, or wildlife habitat, reduction of recreation possibilities, or because of other negative impacts. In a market with no anti-pollution restrictions, firms can dispose of certain wastes absolutely free. Now imagine that firms which produce refrigerators must factor in these <span class="term" data-en="external costs">external costs</span> of pollution—that is, the firms have to consider not only labor and material costs, but also the broader costs to society of harm to health and other costs caused by pollution. If the firm is required to pay $100 for the <span class="term" data-en="additional external costs">additional external costs</span> of pollution each time it produces a refrigerator, production becomes more costly and the entire supply curve shifts up by $100.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>正如<a href="#Table_12_02">表 12.2</a> 和<a href="#CNX_Econ_C12_001">图 12.2</a> 所示，此时企业需要获得每台 700 美元的价格，产量降至 40,000 台——企业的新供给曲线为 S<sub>social</sub>，新的均衡位于 E<sub>1</sub>。简而言之，将污染的额外外部成本纳入核算会带来更高的价格、更低的产量以及更少的污染排放。下面这则「实战演练」将通过一个带音乐伴奏的例子带你一步步完成分析。</p>
+
+</div><div class="col-en"><p>As <a href="#Table_12_02">Table 12.2</a> and <a href="#CNX_Econ_C12_001">Figure 12.2</a> illustrate, the firm will need to receive a price of $700 per refrigerator and produce a quantity of 40,000—and the firm’s new supply curve will be S<sub>social</sub>. The new equilibrium will occur at E<sub>1</sub>. In short, taking the additional external costs of pollution into account results in a higher price, a lower quantity of production, and a lower quantity of pollution. The following Work It Out feature will walk you through an example, this time with musical accompaniment.</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-work-it-out" data-callout="work-it-out"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">▸</span>实战演练</span><span class="callout-title">确定均衡价格和均衡数量</span></div><div class="callout-body">
+<p><a href="#Table_12_03">表 12.3</a> 给出了一家应顾客邀请在街头演奏小号的公司的供给与需求状况。我们以演奏的曲目数量衡量其产出。</p>
+<div class="table-scroll"><table id="Table_12_03">
+<caption><strong>表 12.3 街头小号演奏公司的供给与需求状况</strong></caption>
+<thead>
+<tr><th>价格</th><th>需求量</th><th>未支付外部性成本时的供给量</th><th>支付外部性成本后的供给量</th></tr>
+</thead>
+<tbody>
+<tr><td>$20</td><td>0</td><td>10</td><td>8</td></tr>
+<tr><td>$18</td><td>1</td><td>9</td><td>7</td></tr>
+<tr><td>$15</td><td>2.5</td><td>7.5</td><td>5.5</td></tr>
+<tr><td>$12</td><td>4</td><td>6</td><td>4</td></tr>
+<tr><td>$10</td><td>5</td><td>5</td><td>3</td></tr>
+<tr><td>$5</td><td>7.5</td><td>2.5</td><td>0.5</td></tr>
+</tbody>
+</table></div>
+<p>步骤 1：确定这一情境下的负外部性。为此，你需要全面审视该情境并考虑所有可能受到影响的群体。此处的一个负外部性可能是该公司演奏区域内的噪声污染加剧。</p>
+<p>步骤 2：确定仅考虑私人成本时的初始均衡价格与均衡数量；随后确定同时考虑私人成本与社会成本时的新均衡。请记住，均衡出现在需求量等于供给量之处。</p>
+<p>步骤 3：自上而下查看表格，找出需求量（第二列）与“未支付外部性成本时的供给量”（第三列）相等的那一行，再对照该行第一列确定均衡价格。在本例中，仅考虑私人成本时，均衡价格为 10 美元，均衡数量为 5 首。</p>
+<p>步骤 4：确定计入额外外部成本时的均衡价格与均衡数量。自上而下查看需求量（第二列）与“支付外部性成本后的供给量”（第四列），再对照该行第一列确定均衡价格。在本例中，新的均衡价格为 12 美元，均衡数量为 4 首。</p>
+<p>步骤 5：思考计入外部性如何影响均衡价格与均衡数量。你可以通过比较上述两种均衡状态来得出结论：如果企业被迫承担其额外外部成本，演奏小号曲目的生产成本就会上升，供给曲线随之向上移动。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-work-it-out" data-callout="work-it-out"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">▸</span>Work It Out</span><span class="callout-title">Identifying the Equilibrium Price and Quantity</span></div><div class="callout-body">
+<p><a href="#Table_12_03">Table 12.3</a> shows the supply and demand conditions for a firm that will play trumpets on the streets when requested. We measure output as the number of songs played.</p>
+<div class="table-scroll"><table id="Table_12_03">
+<caption><strong>Table 12.3 Supply and Demand Conditions for a Trumpet-Playing Firm</strong></caption>
+<thead>
+<tr><th>Price</th><th>Quantity Demanded</th><th>Quantity Supplied without paying the costs of the externality</th><th>Quantity Supplied after paying the costs of the externality</th></tr>
+</thead>
+<tbody>
+<tr><td>$20</td><td>0</td><td>10</td><td>8</td></tr>
+<tr><td>$18</td><td>1</td><td>9</td><td>7</td></tr>
+<tr><td>$15</td><td>2.5</td><td>7.5</td><td>5.5</td></tr>
+<tr><td>$12</td><td>4</td><td>6</td><td>4</td></tr>
+<tr><td>$10</td><td>5</td><td>5</td><td>3</td></tr>
+<tr><td>$5</td><td>7.5</td><td>2.5</td><td>0.5</td></tr>
+</tbody>
+</table></div>
+<p>Step 1. Determine the negative externality in this situation. To do this, you must think about the situation and consider all parties that might be impacted. A negative externality might be the increase in noise pollution in the area where the firm is playing.</p>
+<p>Step 2. Identify the initial equilibrium price and quantity only taking private costs into account. Next, identify the new equilibrium taking into account social costs as well as private costs. Remember that equilibrium is where the quantity demanded is equal to the quantity supplied.</p>
+<p>Step 3. Look down the columns to where the quantity demanded (the second column) is equal to the “quantity supplied without paying the costs of the externality” (the third column). Then refer to the first column of that row to determine the equilibrium price. In this case, the equilibrium price and quantity would be at a price of $10 and a quantity of five when we only take into account private costs.</p>
+<p>Step 4. Identify the equilibrium price and quantity when we take into account the additional external costs. Look down the columns of quantity demanded (the second column) and the “quantity supplied after paying the costs of the externality” (the fourth column) then refer to the first column of that row to determine the equilibrium price. In this case, the equilibrium will be at a price of $12 and a quantity of four.</p>
+<p>Step 5. Consider how taking into account the externality affects the equilibrium price and quantity. Do this by comparing the two equilibrium situations. If the firm is forced to pay its additional external costs, then production of trumpet songs becomes more costly, and the supply curve will shift up.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>请记住，供给曲线基于企业根据边际成本作出的生产决策，而需求曲线则基于个人在实现效用最大化过程中所感知到的收益。如果不存在外部性，私人成本就会等同于全社会的成本，私人收益也会等同于全社会的收益。因此，在没有外部性的世界里，需求与供给的相互作用能够自动协调社会成本与社会收益。</p>
+</div><div class="col-en"><p>Remember that the supply curve is based on choices about production that firms make while looking at their marginal costs, while the demand curve is based on the benefits that individuals perceive while maximizing utility. If no externalities existed, private costs would be the same as the costs to society as a whole, and private benefits would be the same as the benefits to society as a whole. Thus, if no externalities existed, the interaction of demand and supply will coordinate social costs and benefits.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>然而，当污染这种外部性存在时，供给曲线便不再涵盖全部社会成本。由于外部性意味着市场不再考虑全部社会成本而只顾及其中一部分，经济学家通常将外部性视为<span class="term" data-en="market failure">市场失灵（market failure）</span>的典型例证。发生市场失灵时，私人市场无法实现有效率的产出水平，原因在于企业未能将生产过程中产生的全部成本计入考量，且（或）消费者未能将获得的全部收益计入考量（即正外部性）。就污染而言，在市场自发形成的产出水平上，生产的社会成本超过了消费者的社会收益，市场生产了过多的产品。</p>
+</div><div class="col-en"><p>However, when the externality of pollution exists, the supply curve no longer represents all social costs. Because externalities represent a case where markets no longer consider all social costs, but only some of them, economists commonly refer to externalities as an example of <span class="term" data-en="market failure">market failure</span>. When there is market failure, the private market fails to achieve efficient output, because either firms do not account for all costs incurred in the production of output and/or consumers do not account for all benefits obtained (a positive externality). In the case of pollution, at the market output, social costs of production exceed social benefits to consumers, and the market produces too much of the product.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>由此我们可以提炼出一条普遍启示：如果要求企业承担污染的社会成本，它们制造的污染会减少，但同时产品产量也会降低，售价则会提高。在下一节中，我们将探讨政府如何要求企业将污染的社会成本纳入考量。</p>
+</div><div class="col-en"><p>We can see a general lesson here. If firms were required to pay the social costs of pollution, they would create less pollution but produce less of the product and charge a higher price. In the next module, we will explore how governments require firms to account for the social costs of pollution.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="summary">
+<h2 id="fs-idm80967744">核心概念与小结</h2>
+<p>经济生产可能对环境造成破坏。无论高收入国家还是低收入国家，无论市场导向型经济还是指令导向型经济，所有国家都面临这一权衡。</p>
+<p>当买方与卖方之间的交易影响到未参与该交易的第三方时，便产生了外部性。外部性有时也称为溢出效应，它对第三方的影响既可能是负面的，也可能是正面的。如果对他人施加负外部性的行为人不得不考虑其行为所带来的更广泛社会成本，他们就会有激励减少引发负外部性的生产活动。而在正外部性的情形下，第三方从买卖双方的交易中获得了好处，却并未为此付费。此时，由于供给者并未察觉到来自其他方的额外需求，市场往往会出现产出不足。如果为他人创造收益的一方能够以某种方式获得针对这些外部收益的补偿，他们就会有激励增加引发正外部性的产出。无论哪种情形，由于资源未能得到有效配置，外部性都会导致市场失灵。</p>
+</section>
+</div><div class="col-en"><section class="summary">
+<h2 id="fs-idm80967744">Key Concepts and Summary</h2>
+<p>Economic production can cause environmental damage. This tradeoff arises for all countries, whether high-income or low-income, and whether their economies are market-oriented or command-oriented.</p>
+<p>An externality occurs when an exchange between a buyer and seller has an impact on a third party who is not part of the exchange. An externality, which is sometimes also called a spillover, can have a negative or a positive impact on the third party. If those parties imposing a negative externality on others had to account for the broader social cost of their behavior, they would have an incentive to reduce the production of whatever is causing the negative externality. In the case of a positive externality, the third party obtains benefits from the exchange between a buyer and a seller, but they are not paying for these benefits. If this is the case, then markets would tend to under produce output because suppliers are not aware of the additional demand from others. If the parties generating benefits to others would somehow receive compensation for these external benefits, they would have an incentive to increase production of whatever is causing the positive externality. In either case, because resources are not being allocated efficiently, the externality leads to market failure.</p>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="self-check-questions">
+<h2 id="fs-idp29418144">自测题</h2>
+<div class="exercise" id="fs-idm9948688" data-num="1">
+<p><strong>1.</strong> 判断下列情境分别属于负外部性还是正外部性：</p>
+<ol>
+<li><strong>(a)</strong> 你是一位观鸟爱好者，你的邻居在院子里搭建了好几个鸟舍，还种植了能吸引鸟类的花草树木。</li>
+<li><strong>(b)</strong> 你的邻居把自家房子刷成了一种极其难看的颜色。</li>
+<li><strong>(c)</strong> 私人教育投资提高了你所在国家的生活水平。</li>
+<li><strong>(d)</strong> 上游倾倒的垃圾顺流而下，径直飘过你家门前。</li>
+<li><strong>(e)</strong> 你的室友抽烟，而你不抽烟。</li>
+</ol>
+<details class="solution" id="fs-idm61218256">
+<summary>参考答案</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> 正外部性</li>
+<li><strong>(b)</strong> 负外部性</li>
+<li><strong>(c)</strong> 正外部性</li>
+<li><strong>(d)</strong> 负外部性</li>
+<li><strong>(e)</strong> 负外部性</li>
+</ol>
+</div>
+</details>
+</div>
+<div class="exercise" id="fs-idp37271888" data-num="2">
+<p><strong>2.</strong> 判断在下列情形下，市场供给曲线会向右移动、向左移动还是保持不变：</p>
+<ol>
+<li><strong>(a)</strong> 某行业内的企业被要求为其二氧化碳排放缴纳罚款。</li>
+<li><strong>(b)</strong> 企业因污染河流水体而遭到起诉。</li>
+<li><strong>(c)</strong> 某城市的发电厂无需对其影响空气质量的排放物采取任何应对措施。</li>
+<li><strong>(d)</strong> 采用水力压裂法（fracking）从岩层中开采石油和天然气的企业被要求清理所造成的环境破坏。</li>
+</ol>
+<details class="solution" id="fs-idm87261248">
+<summary>参考答案</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> 供给曲线向左移动</li>
+<li><strong>(b)</strong> 供给曲线向左移动</li>
+<li><strong>(c)</strong> 供给曲线保持不变</li>
+<li><strong>(d)</strong> 供给曲线向左移动</li>
+</ol>
+</div>
+</details>
+</div>
+<div class="exercise" id="fs-idm7564448" data-num="3">
+<p><strong>3.</strong> 针对你在<a href="#fs-idp37271888">习题 2</a> 中的每一项答案，均衡价格会上升、下降还是保持不变？</p>
+<details class="solution" id="fs-idp13880384">
+<summary>参考答案</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> 价格将上升</li>
+<li><strong>(b)</strong> 价格将上升</li>
+<li><strong>(c)</strong> 价格保持不变</li>
+<li><strong>(d)</strong> 价格将上升</li>
+</ol>
+</div>
+</details>
+</div>
+<div class="exercise" id="fs-idm11018080" data-num="4">
+<p><strong>4.</strong> <a href="#Table_12_04">表 12.4</a> 给出了一家制造企业的供给与需求状况。第三列表示未计入污染社会成本时的供给曲线，第四列表示要求该企业计入污染社会成本时的供给曲线。请分别确定计入生产社会成本之前与之后的均衡点。</p>
+<div class="table-scroll"><table id="Table_12_04">
+<caption><strong>表 12.4</strong></caption>
+<thead>
+<tr><th>价格</th><th>需求量</th><th>未支付污染成本时的供给量</th><th>支付污染成本后的供给量</th></tr>
+</thead>
+<tbody>
+<tr><td>$10</td><td>450</td><td>400</td><td>250</td></tr>
+<tr><td>$15</td><td>440</td><td>440</td><td>290</td></tr>
+<tr><td>$20</td><td>430</td><td>480</td><td>330</td></tr>
+<tr><td>$25</td><td>420</td><td>520</td><td>370</td></tr>
+<tr><td>$30</td><td>410</td><td>560</td><td>410</td></tr>
+</tbody>
+</table></div>
+<details class="solution" id="fs-idm57204592">
+<summary>参考答案</summary>
+<div class="solution-body">
+<p>初始均衡（未计入污染的外部社会成本之前）位于私人供给曲线与需求曲线的交点处，即价格为 15 美元、数量为 440 单位。计入污染的额外外部成本后，生产成本上升，供给曲线向上移动。新的均衡位于价格 30 美元、数量 410 单位处。</p>
+</div>
+</details>
+</div>
+</section>
+</div><div class="col-en"><section class="self-check-questions">
+<h2 id="fs-idp29418144">Self-Check Questions</h2>
+<div class="exercise" id="fs-idm9948688" data-num="1">
+<p><strong>1.</strong> Identify the following situations as an example of a negative or a positive externality:</p>
+<ol>
+<li><strong>(a)</strong> You are a birder (bird watcher), and your neighbor has put up several birdhouses in the yard as well as planting trees and flowers that attract birds.</li>
+<li><strong>(b)</strong> Your neighbor paints his house a hideous color.</li>
+<li><strong>(c)</strong> Investments in private education raise your country’s standard of living.</li>
+<li><strong>(d)</strong> Trash dumped upstream flows downstream right past your home.</li>
+<li><strong>(e)</strong> Your roommate is a smoker, but you are a nonsmoker.</li>
+</ol>
+<details class="solution" id="fs-idm61218256">
+<summary>Solution</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> positive externality</li>
+<li><strong>(b)</strong> negative externality</li>
+<li><strong>(c)</strong> positive externality</li>
+<li><strong>(d)</strong> negative externality</li>
+<li><strong>(e)</strong> negative externality</li>
+</ol>
+</div>
+</details>
+</div>
+<div class="exercise" id="fs-idp37271888" data-num="2">
+<p><strong>2.</strong> Identify whether the market supply curve will shift right or left or will stay the same for the following:</p>
+<ol>
+<li><strong>(a)</strong> Firms in an industry are required to pay a fine for their carbon dioxide emissions.</li>
+<li><strong>(b)</strong> Companies are sued for polluting the water in a river.</li>
+<li><strong>(c)</strong> Power plants in a specific city are not required to address the impact of their air quality emissions.</li>
+<li><strong>(d)</strong> Companies that use fracking to remove oil and gas from rock are required to clean up the damage.</li>
+</ol>
+<details class="solution" id="fs-idm87261248">
+<summary>Solution</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> supply shifts left</li>
+<li><strong>(b)</strong> supply shifts left</li>
+<li><strong>(c)</strong> supply stays the same</li>
+<li><strong>(d)</strong> supply shifts left</li>
+</ol>
+</div>
+</details>
+</div>
+<div class="exercise" id="fs-idm7564448" data-num="3">
+<p><strong>3.</strong> For each of your answers to <a href="#fs-idp37271888">Exercise 2</a>, will equilibrium price rise or fall or stay the same?</p>
+<details class="solution" id="fs-idp13880384">
+<summary>Solution</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> price will rise</li>
+<li><strong>(b)</strong> price will rise</li>
+<li><strong>(c)</strong> price stays the same</li>
+<li><strong>(d)</strong> price will rise.</li>
+</ol>
+</div>
+</details>
+</div>
+<div class="exercise" id="fs-idm11018080" data-num="4">
+<p><strong>4.</strong> <a href="#Table_12_04">Table 12.4</a> provides the supply and demand conditions for a manufacturing firm. The third column represents a supply curve without accounting for the social cost of pollution. The fourth column represents the supply curve when the firm is required to account for the social cost of pollution. Identify the equilibrium before the social cost of production is included and after the social cost of production is included.</p>
+<div class="table-scroll"><table id="Table_12_04">
+<caption><strong>Table 12.4</strong></caption>
+<thead>
+<tr><th>Price</th><th>Quantity Demanded</th><th>Quantity Supplied without paying the cost of the pollution</th><th>Quantity Supplied after paying the cost of the pollution</th></tr>
+</thead>
+<tbody>
+<tr><td>$10</td><td>450</td><td>400</td><td>250</td></tr>
+<tr><td>$15</td><td>440</td><td>440</td><td>290</td></tr>
+<tr><td>$20</td><td>430</td><td>480</td><td>330</td></tr>
+<tr><td>$25</td><td>420</td><td>520</td><td>370</td></tr>
+<tr><td>$30</td><td>410</td><td>560</td><td>410</td></tr>
+</tbody>
+</table></div>
+<details class="solution" id="fs-idm57204592">
+<summary>Solution</summary>
+<div class="solution-body">
+<p>The original equilibrium (before the external social cost of pollution is taken into account) is where the private supply curve crosses the demand curve. This original equilibrium is at a price of $15 and a quantity of 440. After taking into account the additional external cost of pollution, the production becomes more costly, and the supply curve shifts up. The new equilibrium will be at a price of $30 and a quantity of 410.</p>
+</div>
+</details>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="review-questions">
+<h2 id="fs-idm189262016">复习题</h2>
+<div class="exercise" id="fs-idm141024960" data-num="5">
+<p><strong>5.</strong> 什么是外部性？</p>
+</div>
+<div class="exercise" id="fs-idm119224208" data-num="6">
+<p><strong>6.</strong> 请分别举出一个正外部性和一个负外部性的例子。</p>
+</div>
+<div class="exercise" id="fs-idm119180320" data-num="7">
+<p><strong>7.</strong> 私人成本与社会成本之间有何区别？</p>
+</div>
+<div class="exercise" id="fs-idm209431392" data-num="8">
+<p><strong>8.</strong> 在缺乏环境管制的市场中，企业的供给曲线反映的是私人成本、外部成本、两者皆有，还是两者皆无？请加以解释。</p>
+</div>
+</section>
+</div><div class="col-en"><section class="review-questions">
+<h2 id="fs-idm189262016">Review Questions</h2>
+<div class="exercise" id="fs-idm141024960" data-num="5">
+<p><strong>5.</strong> What is an externality?</p>
+</div>
+<div class="exercise" id="fs-idm119224208" data-num="6">
+<p><strong>6.</strong> Give an example of a positive externality and an example of a negative externality.</p>
+</div>
+<div class="exercise" id="fs-idm119180320" data-num="7">
+<p><strong>7.</strong> What is the difference between private costs and social costs?</p>
+</div>
+<div class="exercise" id="fs-idm209431392" data-num="8">
+<p><strong>8.</strong> In a market without environmental regulations, will the supply curve for a firm account for private costs, external costs, both, or neither? Explain.</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="critical-thinking">
+<h2 id="fs-idm91535344">批判性思考题</h2>
+<div class="exercise" id="fs-idp3987872" data-num="9">
+<p><strong>9.</strong> 假设你希望为一座发电厂碳排放所造成的外部成本赋予一个货币估值。为了衡量外部成本（而非社会成本），你需要获取哪些信息或数据？</p>
+</div>
+</section>
+</div><div class="col-en"><section class="critical-thinking">
+<h2 id="fs-idm91535344">Critical Thinking Questions</h2>
+<div class="exercise" id="fs-idp3987872" data-num="9">
+<p><strong>9.</strong> Suppose you want to put a dollar value on the external costs of carbon emissions from a power plant. What information or data would you obtain to measure the external [not social] cost?</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="problems">
+<h2 id="fs-idm293648">计算与应用题</h2>
+<div class="exercise" id="fs-idm71014256" data-num="10">
+<p><strong>10.</strong> 假定不存在禁止在公共场所吸烟的法律，请画出处于均衡状态的香烟市场图形，将私人市场的均衡价格与均衡数量分别标注为 Pm 和 Qm。在模型中补充必要内容，以展示二手烟所带来的负外部性影响。（提示：在此情形下，产生负外部性的是消费者而非卖方。）将社会最优价格和产量分别标注为 Pe 和 Qe。在图中用阴影标出市场产量下的无谓损失。</p>
+</div>
+<div class="exercise" id="fs-idm82381072" data-num="11">
+<p><strong>11.</strong> 参见<a href="#Table_12_02">表 12.2</a>。冰箱生产所产生的外部性为 100 美元。然而，当我们同时计入私人成本与额外外部成本后，市场价格仅上涨了 50 美元。既然外部成本是 100 美元，为什么计入全部成本后价格只上涨了 50 美元？</p>
+</div>
+<div class="exercise" id="fs-idp37025168" data-num="12">
+<p><strong>12.</strong> <a href="#Table_12_05">表 12.5</a> 给出了一家应顾客邀请在街头演奏小号的公司的供给与需求状况。Qs<sub>1</sub> 为不考虑社会成本时的供给量，Qs<sub>2</sub> 为考虑社会成本时的供给量。这一情境下的负外部性是什么？请分别确定仅考虑私人成本时和考虑社会成本时的均衡价格与均衡数量。将外部性纳入考量如何影响均衡价格与均衡数量？</p>
+<div class="table-scroll"><table id="Table_12_05">
+<caption><strong>表 12.5</strong></caption>
+<thead>
+<tr><th>P</th><th>Qd</th><th>Qs<sub>1</sub></th><th>Qs<sub>2</sub></th></tr>
+</thead>
+<tbody>
+<tr><td>$20</td><td>0</td><td>10</td><td>8</td></tr>
+<tr><td>$18</td><td>1</td><td>9</td><td>7</td></tr>
+<tr><td>$15</td><td>2.5</td><td>7.5</td><td>5.5</td></tr>
+<tr><td>$12</td><td>4</td><td>6</td><td>4</td></tr>
+<tr><td>$10</td><td>5</td><td>5</td><td>3</td></tr>
+<tr><td>$5</td><td>7.5</td><td>2.5</td><td>0.5</td></tr>
+</tbody>
+</table></div>
+</div>
+</section>
+</div><div class="col-en"><section class="problems">
+<h2 id="fs-idm293648">Problems</h2>
+<div class="exercise" id="fs-idm71014256" data-num="10">
+<p><strong>10.</strong> Show the market for cigarettes in equilibrium, assuming that there are no laws banning smoking in public. Label the equilibrium private market price and quantity as Pm and Qm. Add whatever is needed to the model to show the impact of the negative externality from second-hand smoking. (Hint: In this case it is the consumers, not the sellers, who are creating the negative externality.) Label the socially optimal output and price as Pe and Qe. On the graph, shade in the deadweight loss at the market output.</p>
+</div>
+<div class="exercise" id="fs-idm82381072" data-num="11">
+<p><strong>11.</strong> Refer to <a href="#Table_12_02">Table 12.2</a>. The externality created by the refrigerator production was $100. However, once we accounted for both the private and additional external costs, the market price increased by only $50. If the external costs were $100 why did the price only increase by $50 when we accounted for all costs?</p>
+</div>
+<div class="exercise" id="fs-idp37025168" data-num="12">
+<p><strong>12.</strong> <a href="#Table_12_05">Table 12.5</a> shows the supply and demand conditions for a firm that will play trumpets on the streets when requested. Qs<sub>1</sub> is the quantity supplied without social costs. Qs<sub>2</sub> is the quantity supplied with social costs. What is the negative externality in this situation? Identify the equilibrium price and quantity when we account only for private costs, and then when we account for social costs. How does accounting for the externality affect the equilibrium price and quantity?</p>
+<div class="table-scroll"><table id="Table_12_05">
+<caption><strong>Table 12.5</strong></caption>
+<thead>
+<tr><th>P</th><th>Qd</th><th>Qs<sub>1</sub></th><th>Qs<sub>2</sub></th></tr>
+</thead>
+<tbody>
+<tr><td>$20</td><td>0</td><td>10</td><td>8</td></tr>
+<tr><td>$18</td><td>1</td><td>9</td><td>7</td></tr>
+<tr><td>$15</td><td>2.5</td><td>7.5</td><td>5.5</td></tr>
+<tr><td>$12</td><td>4</td><td>6</td><td>4</td></tr>
+<tr><td>$10</td><td>5</td><td>5</td><td>3</td></tr>
+<tr><td>$5</td><td>7.5</td><td>2.5</td><td>0.5</td></tr>
+</tbody>
+</table></div>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="references">
+<h2 id="fs-idp45088736">参考文献</h2>
+<p>Johnson, Oscar William. “Back on Track: Earth Day Success Story; The Chattanooga Choo-Choo No Longer Spews Foul Air.” <em>Sports Illustrated</em>. April 30, 1990. http://www.si.com/vault/1990/04/30/121923/back-on-track-earth-day-success-story-the-chattanooga-choo-choo-no-longer-spews-foul-air.</p>
+<p>U.S. Energy Information Administration. “Total Energy: Monthly Energy Review.” <em>U.S. Department of Energy</em>. Accessed December 19, 2013. http://www.eia.gov/totalenergy/data/monthly/.</p>
+</section>
+</div><div class="col-en"><section class="references">
+<h2 id="fs-idp45088736">References</h2>
+<p>Johnson, Oscar William. “Back on Track: Earth Day Success Story; The Chattanooga Choo-Choo No Longer Spews Foul Air.” <em>Sports Illustrated</em>. April 30, 1990. http://www.si.com/vault/1990/04/30/121923/back-on-track-earth-day-success-story-the-chattanooga-choo-choo-no-longer-spews-foul-air.</p>
+<p>U.S. Energy Information Administration. “Total Energy: Monthly Energy Review.” <em>U.S. Department of Energy</em>. Accessed December 19, 2013. http://www.eia.gov/totalenergy/data/monthly/.</p>
+</section>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="glossary">核心术语表</h2>
+</div><div class="col-en"><h2 id="glossary">Glossary</h2>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><dl>
+<dt data-en="additional external cost">额外外部成本（additional external cost）</dt>
+<dd>每多生产一单位产出时，由生产过程之外的第三方所承担的额外成本。</dd>
+<dt data-en="externality">外部性（externality）</dt>
+<dd>一项市场交易对处于交易之外（即“外部”）的第三方产生的影响，有时也称为“溢出效应”。</dd>
+<dt data-en="market failure">市场失灵（market failure）</dt>
+<dd>市场依靠自身机制无法以平衡社会成本与社会收益的方式有效配置资源的状况；外部性就是市场失灵的典型例子。</dd>
+<dt data-en="negative externality">负外部性（negative externality）</dt>
+<dd>交易之外的第三方因他人的市场交易活动而蒙受损害的情形。</dd>
+<dt data-en="positive externality">正外部性（positive externality）</dt>
+<dd>交易之外的第三方从他人的市场交易活动中获益的情形。</dd>
+<dt data-en="social costs">社会成本（social costs）</dt>
+<dd>既包括企业自身承担的私人成本，也包括生产过程之外第三方所承担的额外成本（如污染成本）的总成本。</dd>
+<dt data-en="spillover">溢出效应（spillover）</dt>
+<dd>参见“外部性”。</dd>
+</dl></div><div class="col-en"><dl>
+<dt data-en="additional external cost">additional external cost</dt>
+<dd>additional costs incurred by third parties outside the production process when a unit of output is produced</dd>
+<dt data-en="externality">externality</dt>
+<dd>a market exchange that affects a third party who is outside or “external” to the exchange; sometimes called a “spillover”</dd>
+<dt data-en="market failure">market failure</dt>
+<dd>When the market on its own does not allocate resources efficiently in a way that balances social costs and benefits; externalities are one example of a market failure</dd>
+<dt data-en="negative externality">negative externality</dt>
+<dd>a situation where a third party, outside the transaction, suffers from a market transaction by others</dd>
+<dt data-en="positive externality">positive externality</dt>
+<dd>a situation where a third party, outside the transaction, benefits from a market transaction by others</dd>
+<dt data-en="social costs">social costs</dt>
+<dd>costs that include both the private costs incurred by firms and also additional costs incurred by third parties outside the production process, like costs of pollution</dd>
+<dt data-en="spillover">spillover</dt>
+<dd>see externality</dd>
+</dl></div></div></div><nav class="pager" aria-label="章节导航"><a class="pager-card pager-prev" href="m63688.html"><span class="pager-dir">← 上一节</span><span class="pager-title">12.0 环境保护与负外部性简介</span></a><a class="pager-card pager-next" href="m63690.html"><span class="pager-dir">下一节 →</span><span class="pager-title">12.2 命令控制型管制</span></a></nav></article>
+        <footer class="site-footer">
+          <div>
+            <strong>经济学原理（第三版）</strong>（原著：<em>Principles of Economics 3e</em>，OpenStax / Rice University）。
+            原著由 <a href="https://openstax.org/details/books/principles-economics-3e" target="_blank" rel="noopener">OpenStax</a> 依据 CC BY 4.0 协议公开发布；本简体中文译本及重绘矢量图表采用
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 协议发布。
+            <a href="about.html">查看完整版权与致谢声明</a>。
+          </div>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <div id="search-backdrop" class="search-backdrop" role="dialog" aria-modal="true" aria-label="全书搜索">
+    <div class="search-dialog">
+      <div class="search-input-wrap">
+        <span>🔍</span>
+        <input id="search-modal-input" class="search-modal-input" type="search" placeholder="搜索中英文正文、章节标题或核心术语…" autocomplete="off" />
+        <span class="kbd-hint">ESC</span>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="assets/glossary_data.js"></script>
+  <script src="assets/search_index.js"></script>
+  <script src="assets/web.js"></script>
+</body>
+</html>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>27.2 货币的度量：通货、M1 与 M2 — 经济学原理（第三版）</title>
+  <link rel="stylesheet" href="assets/katex/katex.min.css" />
+  <link rel="stylesheet" href="assets/web.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button type="button" id="btn-sidebar" class="tool-btn tool-btn-icon" title="展开/收起目录" aria-label="切换目录">☰</button>
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark">经</span>
+        <span>经济学原理（第三版）</span>
+      </a>
+      <span class="breadcrumb-sep">/</span>
+      <span class="topbar-crumb">第 27 章 货币与银行 / 货币的度量：通货、M1 与 M2</span>
+    </div>
+    <div class="topbar-right">
+      <button type="button" id="btn-bilingual" class="tool-btn" title="切换纯中文与中英双语对照视图">纯中文 / 对照</button>
+      <button type="button" id="btn-search" class="tool-btn" title="全文检索 (Ctrl+K 或 /)">🔍 搜索 <span class="kbd-hint">/</span></button>
+      <button type="button" id="btn-font-dec" class="tool-btn tool-btn-icon" title="缩小字号" aria-label="缩小字号">A-</button>
+      <button type="button" id="btn-font-inc" class="tool-btn tool-btn-icon" title="增大字号" aria-label="增大字号">A+</button>
+      <button type="button" id="btn-theme" class="tool-btn" title="切换深浅主题">☾ 深色</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="全书目录"><div class="sidebar-nav-links"><a class="sidebar-pill" href="index.html">首页</a><a class="sidebar-pill" href="glossary.html">术语表</a><a class="sidebar-pill" href="about.html">版权</a></div><div class="toc-part-label">前言与导读</div><details class="toc-chapter"><summary class="toc-chapter-summary">前言</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64268.html"><span>前言</span></a></li></ul></details><div class="toc-part-label">微观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 1 章 欢迎走进经济学！</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63579.html"><span class="toc-sec-num">1.0</span><span>导言</span></a></li><li><a class="toc-module-link" href="m63580.html"><span class="toc-sec-num">1.1</span><span>什么是经济学，它为何如此重要？</span></a></li><li><a class="toc-module-link" href="m63581.html"><span class="toc-sec-num">1.2</span><span>微观经济学与宏观经济学</span></a></li><li><a class="toc-module-link" href="m63582.html"><span class="toc-sec-num">1.3</span><span>经济学家如何运用理论与模型理解经济问题</span></a></li><li><a class="toc-module-link" href="m63584.html"><span class="toc-sec-num">1.4</span><span>如何组织经济体：经济体制概览</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 2 章 稀缺世界中的选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63593.html"><span class="toc-sec-num">2.0</span><span>稀缺世界中的选择简介</span></a></li><li><a class="toc-module-link" href="m63594.html"><span class="toc-sec-num">2.1</span><span>个人如何基于预算约束作出选择</span></a></li><li><a class="toc-module-link" href="m63610.html"><span class="toc-sec-num">2.2</span><span>生产可能性边界与社会选择</span></a></li><li><a class="toc-module-link" href="m63611.html"><span class="toc-sec-num">2.3</span><span>回应针对经济学思维方式的质疑</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 3 章 需求与供给</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63600.html"><span class="toc-sec-num">3.0</span><span>需求与供给简介</span></a></li><li><a class="toc-module-link" href="m63601.html"><span class="toc-sec-num">3.1</span><span>商品与服务市场中的需求、供给与均衡</span></a></li><li><a class="toc-module-link" href="m63602.html"><span class="toc-sec-num">3.2</span><span>商品与服务的需求移动与供给移动</span></a></li><li><a class="toc-module-link" href="m63603.html"><span class="toc-sec-num">3.3</span><span>均衡价格与均衡数量的变动：四步分析法</span></a></li><li><a class="toc-module-link" href="m63604.html"><span class="toc-sec-num">3.4</span><span>价格上限与价格下限</span></a></li><li><a class="toc-module-link" href="m63605.html"><span class="toc-sec-num">3.5</span><span>需求、供给与效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 4 章 劳动力市场与金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63595.html"><span class="toc-sec-num">4.0</span><span>劳动力市场与金融市场简介</span></a></li><li><a class="toc-module-link" href="m63596.html"><span class="toc-sec-num">4.1</span><span>劳动力市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63597.html"><span class="toc-sec-num">4.2</span><span>金融市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63599.html"><span class="toc-sec-num">4.3</span><span>作为高效信息传递机制的市场体系</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 5 章 弹性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63915.html"><span class="toc-sec-num">5.0</span><span>弹性简介</span></a></li><li><a class="toc-module-link" href="m63916.html"><span class="toc-sec-num">5.1</span><span>需求价格弹性与供给价格弹性</span></a></li><li><a class="toc-module-link" href="m63917.html"><span class="toc-sec-num">5.2</span><span>弹性的极端情形与恒定弹性</span></a></li><li><a class="toc-module-link" href="m63925.html"><span class="toc-sec-num">5.3</span><span>弹性与定价</span></a></li><li><a class="toc-module-link" href="m63929.html"><span class="toc-sec-num">5.4</span><span>价格以外领域的弹性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 6 章 消费者选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63895.html"><span class="toc-sec-num">6.0</span><span>消费者选择简介</span></a></li><li><a class="toc-module-link" href="m63893.html"><span class="toc-sec-num">6.1</span><span>消费选择</span></a></li><li><a class="toc-module-link" href="m63894.html"><span class="toc-sec-num">6.2</span><span>收入与价格变动如何影响消费选择</span></a></li><li><a class="toc-module-link" href="m63892.html"><span class="toc-sec-num">6.3</span><span>行为经济学：消费者选择的另一种分析框架</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 7 章 生产、成本与行业结构</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63680.html"><span class="toc-sec-num">7.0</span><span>生产、成本与行业结构简介</span></a></li><li><a class="toc-module-link" href="m63677.html"><span class="toc-sec-num">7.1</span><span>显性成本与隐性成本、会计利润与经济利润</span></a></li><li><a class="toc-module-link" href="m63678.html"><span class="toc-sec-num">7.2</span><span>短期生产</span></a></li><li><a class="toc-module-link" href="m63679.html"><span class="toc-sec-num">7.3</span><span>短期成本</span></a></li><li><a class="toc-module-link" href="m63681.html"><span class="toc-sec-num">7.4</span><span>长期生产</span></a></li><li><a class="toc-module-link" href="m63682.html"><span class="toc-sec-num">7.5</span><span>长期成本</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 8 章 完全竞争</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63797.html"><span class="toc-sec-num">8.0</span><span>完全竞争简介</span></a></li><li><a class="toc-module-link" href="m63837.html"><span class="toc-sec-num">8.1</span><span>完全竞争及其重要意义</span></a></li><li><a class="toc-module-link" href="m63906.html"><span class="toc-sec-num">8.2</span><span>完全竞争企业如何做出产出决策</span></a></li><li><a class="toc-module-link" href="m63836.html"><span class="toc-sec-num">8.3</span><span>长期内的进入与退出决策</span></a></li><li><a class="toc-module-link" href="m63896.html"><span class="toc-sec-num">8.4</span><span>完全竞争市场的效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 9 章 垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63911.html"><span class="toc-sec-num">9.0</span><span>垄断简介</span></a></li><li><a class="toc-module-link" href="m63913.html"><span class="toc-sec-num">9.1</span><span>垄断是如何形成的：进入壁垒</span></a></li><li><a class="toc-module-link" href="m63942.html"><span class="toc-sec-num">9.2</span><span>利润最大化的垄断企业如何选择产量和价格</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 10 章 垄断竞争与寡头垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63855.html"><span class="toc-sec-num">10.0</span><span>垄断竞争与寡头垄断简介</span></a></li><li><a class="toc-module-link" href="m63857.html"><span class="toc-sec-num">10.1</span><span>垄断竞争</span></a></li><li><a class="toc-module-link" href="m63856.html"><span class="toc-sec-num">10.2</span><span>寡头垄断</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 11 章 垄断与反垄断政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63886.html"><span class="toc-sec-num">11.0</span><span>垄断与反垄断政策简介</span></a></li><li><a class="toc-module-link" href="m63887.html"><span class="toc-sec-num">11.1</span><span>企业合并</span></a></li><li><a class="toc-module-link" href="m63888.html"><span class="toc-sec-num">11.2</span><span>管制反竞争行为</span></a></li><li><a class="toc-module-link" href="m63889.html"><span class="toc-sec-num">11.3</span><span>管制自然垄断</span></a></li><li><a class="toc-module-link" href="m63891.html"><span class="toc-sec-num">11.4</span><span>放松管制大实验</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 12 章 环境保护与负外部性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63688.html"><span class="toc-sec-num">12.0</span><span>环境保护与负外部性简介</span></a></li><li><a class="toc-module-link" href="m63689.html"><span class="toc-sec-num">12.1</span><span>污染的经济学分析</span></a></li><li><a class="toc-module-link" href="m63690.html"><span class="toc-sec-num">12.2</span><span>命令控制型管制</span></a></li><li><a class="toc-module-link" href="m63691.html"><span class="toc-sec-num">12.3</span><span>市场导向型环境政策工具</span></a></li><li><a class="toc-module-link" href="m63693.html"><span class="toc-sec-num">12.4</span><span>美国环境法的收益与成本</span></a></li><li><a class="toc-module-link" href="m63695.html"><span class="toc-sec-num">12.5</span><span>国际环境问题</span></a></li><li><a class="toc-module-link" href="m63696.html"><span class="toc-sec-num">12.6</span><span>经济产出与环境保护之间的权衡</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 13 章 正外部性与公共物品</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63697.html"><span class="toc-sec-num">13.0</span><span>正外部性与公共物品简介</span></a></li><li><a class="toc-module-link" href="m63698.html"><span class="toc-sec-num">13.1</span><span>创新投资</span></a></li><li><a class="toc-module-link" href="m63699.html"><span class="toc-sec-num">13.2</span><span>政府如何鼓励创新</span></a></li><li><a class="toc-module-link" href="m63700.html"><span class="toc-sec-num">13.3</span><span>公共物品</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 14 章 劳动力市场与收入</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63935.html"><span class="toc-sec-num">14.0</span><span>劳动力市场与收入简介</span></a></li><li><a class="toc-module-link" href="m63937.html"><span class="toc-sec-num">14.1</span><span>劳动力市场理论</span></a></li><li><a class="toc-module-link" href="m63938.html"><span class="toc-sec-num">14.2</span><span>不完全竞争劳动力市场中的工资与就业</span></a></li><li><a class="toc-module-link" href="m63939.html"><span class="toc-sec-num">14.3</span><span>劳动力市场供给方的市场势力：工会</span></a></li><li><a class="toc-module-link" href="m63940.html"><span class="toc-sec-num">14.4</span><span>双边垄断</span></a></li><li><a class="toc-module-link" href="m64067.html"><span class="toc-sec-num">14.5</span><span>就业歧视</span></a></li><li><a class="toc-module-link" href="m64068.html"><span class="toc-sec-num">14.6</span><span>移民</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 15 章 贫困与经济不平等</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63897.html"><span class="toc-sec-num">15.0</span><span>贫困与经济不平等简介</span></a></li><li><a class="toc-module-link" href="m63907.html"><span class="toc-sec-num">15.1</span><span>划定贫困线</span></a></li><li><a class="toc-module-link" href="m63909.html"><span class="toc-sec-num">15.2</span><span>贫困陷阱</span></a></li><li><a class="toc-module-link" href="m63910.html"><span class="toc-sec-num">15.3</span><span>社会安全网</span></a></li><li><a class="toc-module-link" href="m63904.html"><span class="toc-sec-num">15.4</span><span>收入不平等：衡量方法与成因</span></a></li><li><a class="toc-module-link" href="m63908.html"><span class="toc-sec-num">15.5</span><span>政府减少收入不平等的政策</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 16 章 信息、风险与保险</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63683.html"><span class="toc-sec-num">16.0</span><span>信息、风险与保险导论</span></a></li><li><a class="toc-module-link" href="m63684.html"><span class="toc-sec-num">16.1</span><span>不完全信息与信息不对称问题</span></a></li><li><a class="toc-module-link" href="m63685.html"><span class="toc-sec-num">16.2</span><span>保险与不完全信息</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 17 章 金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63860.html"><span class="toc-sec-num">17.0</span><span>金融市场导论</span></a></li><li><a class="toc-module-link" href="m63861.html"><span class="toc-sec-num">17.1</span><span>企业如何筹集金融资本</span></a></li><li><a class="toc-module-link" href="m63862.html"><span class="toc-sec-num">17.2</span><span>家庭如何供给金融资本</span></a></li><li><a class="toc-module-link" href="m63863.html"><span class="toc-sec-num">17.3</span><span>如何积累个人财富</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 18 章 公共经济</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63901.html"><span class="toc-sec-num">18.0</span><span>公共经济导论</span></a></li><li><a class="toc-module-link" href="m63903.html"><span class="toc-sec-num">18.1</span><span>选民参与与选举成本</span></a></li><li><a class="toc-module-link" href="m63902.html"><span class="toc-sec-num">18.2</span><span>特殊利益政治</span></a></li><li><a class="toc-module-link" href="m63898.html"><span class="toc-sec-num">18.3</span><span>民主政体的缺陷</span></a></li></ul></details><div class="toc-part-label">宏观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 19 章 宏观经济学视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63717.html"><span class="toc-sec-num">19.0</span><span>宏观经济学视角导言</span></a></li><li><a class="toc-module-link" href="m63719.html"><span class="toc-sec-num">19.1</span><span>衡量经济规模：国内生产总值</span></a></li><li><a class="toc-module-link" href="m63724.html"><span class="toc-sec-num">19.2</span><span>将名义价值调整为实际价值</span></a></li><li><a class="toc-module-link" href="m63727.html"><span class="toc-sec-num">19.3</span><span>跨时期追踪实际 GDP</span></a></li><li><a class="toc-module-link" href="m63733.html"><span class="toc-sec-num">19.4</span><span>国别间的 GDP 比较</span></a></li><li><a class="toc-module-link" href="m63734.html"><span class="toc-sec-num">19.5</span><span>GDP 能在多大程度上衡量社会福祉</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 20 章 经济增长</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64104.html"><span class="toc-sec-num">20.0</span><span>经济增长导言</span></a></li><li><a class="toc-module-link" href="m64111.html"><span class="toc-sec-num">20.1</span><span>经济增长是相对晚近的历史现象</span></a></li><li><a class="toc-module-link" href="m64108.html"><span class="toc-sec-num">20.2</span><span>劳动生产率与经济增长</span></a></li><li><a class="toc-module-link" href="m64112.html"><span class="toc-sec-num">20.3</span><span>经济增长的构成要素</span></a></li><li><a class="toc-module-link" href="m64102.html"><span class="toc-sec-num">20.4</span><span>经济趋同</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 21 章 失业</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64096.html"><span class="toc-sec-num">21.0</span><span>失业导言</span></a></li><li><a class="toc-module-link" href="m64100.html"><span class="toc-sec-num">21.1</span><span>经济学家如何定义和计算失业率</span></a></li><li><a class="toc-module-link" href="m64092.html"><span class="toc-sec-num">21.2</span><span>失业的演变规律与分布特征</span></a></li><li><a class="toc-module-link" href="m64090.html"><span class="toc-sec-num">21.3</span><span>短期内引发失业变动的原因</span></a></li><li><a class="toc-module-link" href="m64098.html"><span class="toc-sec-num">21.4</span><span>长期内引发失业变动的原因</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 22 章 通货膨胀</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64150.html"><span class="toc-sec-num">22.0</span><span>通货膨胀简介</span></a></li><li><a class="toc-module-link" href="m64146.html"><span class="toc-sec-num">22.1</span><span>追踪通货膨胀</span></a></li><li><a class="toc-module-link" href="m64154.html"><span class="toc-sec-num">22.2</span><span>如何衡量生活成本的变化</span></a></li><li><a class="toc-module-link" href="m64156.html"><span class="toc-sec-num">22.3</span><span>美国及其他国家的通货膨胀经历</span></a></li><li><a class="toc-module-link" href="m64139.html"><span class="toc-sec-num">22.4</span><span>关于通货膨胀的困惑</span></a></li><li><a class="toc-module-link" href="m64138.html"><span class="toc-sec-num">22.5</span><span>指数化及其局限性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 23 章 国际贸易与资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64021.html"><span class="toc-sec-num">23.0</span><span>国际贸易与资本流动简介</span></a></li><li><a class="toc-module-link" href="m64147.html"><span class="toc-sec-num">23.1</span><span>衡量贸易余额</span></a></li><li><a class="toc-module-link" href="m64152.html"><span class="toc-sec-num">23.2</span><span>历史与国际视角下的贸易余额</span></a></li><li><a class="toc-module-link" href="m64155.html"><span class="toc-sec-num">23.3</span><span>贸易余额与金融资本流动</span></a></li><li><a class="toc-module-link" href="m64157.html"><span class="toc-sec-num">23.4</span><span>国民储蓄与投资恒等式</span></a></li><li><a class="toc-module-link" href="m64158.html"><span class="toc-sec-num">23.5</span><span>贸易逆差与顺差的利与弊</span></a></li><li><a class="toc-module-link" href="m64159.html"><span class="toc-sec-num">23.6</span><span>贸易水平与贸易余额的区别</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 24 章 总需求—总供给模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63805.html"><span class="toc-sec-num">24.0</span><span>总供给—总需求模型导言</span></a></li><li><a class="toc-module-link" href="m63812.html"><span class="toc-sec-num">24.1</span><span>需求与供给的宏观经济学视角</span></a></li><li><a class="toc-module-link" href="m63807.html"><span class="toc-sec-num">24.2</span><span>构建总需求与总供给模型</span></a></li><li><a class="toc-module-link" href="m63808.html"><span class="toc-sec-num">24.3</span><span>总供给的移动</span></a></li><li><a class="toc-module-link" href="m63809.html"><span class="toc-sec-num">24.4</span><span>总需求的移动</span></a></li><li><a class="toc-module-link" href="m63810.html"><span class="toc-sec-num">24.5</span><span>AD/AS 模型如何纳入经济增长、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63811.html"><span class="toc-sec-num">24.6</span><span>AD/AS 模型中的凯恩斯定律与萨伊定律</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 25 章 凯恩斯主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63849.html"><span class="toc-sec-num">25.0</span><span>凯恩斯主义视角导言</span></a></li><li><a class="toc-module-link" href="m63850.html"><span class="toc-sec-num">25.1</span><span>凯恩斯主义分析中的总需求</span></a></li><li><a class="toc-module-link" href="m63851.html"><span class="toc-sec-num">25.2</span><span>凯恩斯主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63852.html"><span class="toc-sec-num">25.3</span><span>菲利普斯曲线</span></a></li><li><a class="toc-module-link" href="m63853.html"><span class="toc-sec-num">25.4</span><span>凯恩斯主义关于市场力量的观点</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 26 章 新古典主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63798.html"><span class="toc-sec-num">26.0</span><span>新古典主义视角导言</span></a></li><li><a class="toc-module-link" href="m63802.html"><span class="toc-sec-num">26.1</span><span>新古典主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63803.html"><span class="toc-sec-num">26.2</span><span>新古典主义视角的政策含义</span></a></li><li><a class="toc-module-link" href="m63804.html"><span class="toc-sec-num">26.3</span><span>平衡凯恩斯主义模型与新古典主义模型</span></a></li></ul></details><details class="toc-chapter" open="open"><summary class="toc-chapter-summary">第 27 章 货币与银行</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63710.html"><span class="toc-sec-num">27.0</span><span>货币与银行导言</span></a></li><li><a class="toc-module-link" href="m63711.html"><span class="toc-sec-num">27.1</span><span>根据职能定义货币</span></a></li><li><a class="toc-module-link active" href="m63712.html"><span class="toc-sec-num">27.2</span><span>货币的度量：通货、M1 与 M2</span></a></li><li><a class="toc-module-link" href="m63713.html"><span class="toc-sec-num">27.3</span><span>银行的作用</span></a></li><li><a class="toc-module-link" href="m63714.html"><span class="toc-sec-num">27.4</span><span>银行如何创造货币</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 28 章 货币政策与银行监管</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63716.html"><span class="toc-sec-num">28.0</span><span>货币政策与银行监管导言</span></a></li><li><a class="toc-module-link" href="m63726.html"><span class="toc-sec-num">28.1</span><span>联邦储备银行体系与中央银行</span></a></li><li><a class="toc-module-link" href="m63945.html"><span class="toc-sec-num">28.2</span><span>银行监管</span></a></li><li><a class="toc-module-link" href="m63944.html"><span class="toc-sec-num">28.3</span><span>中央银行如何执行货币政策</span></a></li><li><a class="toc-module-link" href="m63941.html"><span class="toc-sec-num">28.4</span><span>货币政策与经济结果</span></a></li><li><a class="toc-module-link" href="m63943.html"><span class="toc-sec-num">28.5</span><span>货币政策的陷阱</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 29 章 汇率与国际资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64190.html"><span class="toc-sec-num">29.0</span><span>汇率与国际资本流动导言</span></a></li><li><a class="toc-module-link" href="m64200.html"><span class="toc-sec-num">29.1</span><span>外汇市场的运作机制</span></a></li><li><a class="toc-module-link" href="m64192.html"><span class="toc-sec-num">29.2</span><span>外汇市场中的需求与供给变动</span></a></li><li><a class="toc-module-link" href="m64196.html"><span class="toc-sec-num">29.3</span><span>汇率的宏观经济效应</span></a></li><li><a class="toc-module-link" href="m64198.html"><span class="toc-sec-num">29.4</span><span>汇率政策</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 30 章 政府预算与财政政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63969.html"><span class="toc-sec-num">30.0</span><span>政府预算与财政政策导言</span></a></li><li><a class="toc-module-link" href="m63970.html"><span class="toc-sec-num">30.1</span><span>政府支出</span></a></li><li><a class="toc-module-link" href="m63971.html"><span class="toc-sec-num">30.2</span><span>税收</span></a></li><li><a class="toc-module-link" href="m63972.html"><span class="toc-sec-num">30.3</span><span>联邦赤字与国家债务</span></a></li><li><a class="toc-module-link" href="m63973.html"><span class="toc-sec-num">30.4</span><span>运用财政政策应对衰退、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63974.html"><span class="toc-sec-num">30.5</span><span>自动稳定器</span></a></li><li><a class="toc-module-link" href="m63975.html"><span class="toc-sec-num">30.6</span><span>相机抉择财政政策的现实难题</span></a></li><li><a class="toc-module-link" href="m63976.html"><span class="toc-sec-num">30.7</span><span>平衡预算之争</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 31 章 政府借贷的影响</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64113.html"><span class="toc-sec-num">31.0</span><span>政府借贷的影响导言</span></a></li><li><a class="toc-module-link" href="m64118.html"><span class="toc-sec-num">31.1</span><span>政府借贷如何影响投资与贸易余额</span></a></li><li><a class="toc-module-link" href="m64121.html"><span class="toc-sec-num">31.2</span><span>财政政策与贸易余额</span></a></li><li><a class="toc-module-link" href="m64114.html"><span class="toc-sec-num">31.3</span><span>政府借贷如何影响私人储蓄</span></a></li><li><a class="toc-module-link" href="m64137.html"><span class="toc-sec-num">31.4</span><span>财政政策、投资与经济增长</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 32 章 世界各国的宏观经济政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64022.html"><span class="toc-sec-num">32.0</span><span>世界各国的宏观经济政策导言</span></a></li><li><a class="toc-module-link" href="m64130.html"><span class="toc-sec-num">32.1</span><span>世界各国与经济体的多样性</span></a></li><li><a class="toc-module-link" href="m64133.html"><span class="toc-sec-num">32.2</span><span>提高各国的生活水平</span></a></li><li><a class="toc-module-link" href="m64135.html"><span class="toc-sec-num">32.3</span><span>世界各国失业的成因</span></a></li><li><a class="toc-module-link" href="m64124.html"><span class="toc-sec-num">32.4</span><span>不同国家和地区通货膨胀的成因</span></a></li><li><a class="toc-module-link" href="m64126.html"><span class="toc-sec-num">32.5</span><span>贸易余额问题</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 33 章 国际贸易</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63822.html"><span class="toc-sec-num">33.0</span><span>国际贸易简介</span></a></li><li><a class="toc-module-link" href="m63823.html"><span class="toc-sec-num">33.1</span><span>绝对优势与比较优势</span></a></li><li><a class="toc-module-link" href="m63824.html"><span class="toc-sec-num">33.2</span><span>当一国在所有商品上都拥有绝对优势时会发生什么</span></a></li><li><a class="toc-module-link" href="m63825.html"><span class="toc-sec-num">33.3</span><span>相似经济体之间的产业内贸易</span></a></li><li><a class="toc-module-link" href="m63826.html"><span class="toc-sec-num">33.4</span><span>削减国际贸易壁垒的益处</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 34 章 全球化与保护主义</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63827.html"><span class="toc-sec-num">34.0</span><span>全球化与保护主义简介</span></a></li><li><a class="toc-module-link" href="m63829.html"><span class="toc-sec-num">34.1</span><span>贸易保护主义：消费者对生产者的间接补贴</span></a></li><li><a class="toc-module-link" href="m63831.html"><span class="toc-sec-num">34.2</span><span>国际贸易对就业、工资和工作条件的影响</span></a></li><li><a class="toc-module-link" href="m63833.html"><span class="toc-sec-num">34.3</span><span>支持限制进口的论点</span></a></li><li><a class="toc-module-link" href="m63834.html"><span class="toc-sec-num">34.4</span><span>政府如何在全球、区域和国家层面制定贸易政策</span></a></li><li><a class="toc-module-link" href="m63835.html"><span class="toc-sec-num">34.5</span><span>贸易政策的权衡取舍</span></a></li></ul></details><div class="toc-part-label">附录</div><details class="toc-chapter"><summary class="toc-chapter-summary">附录 A：经济学原理中的数学应用</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63990.html"><span class="toc-sec-num">App A</span><span>经济学原理中的数学应用</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 B：无差异曲线</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63992.html"><span class="toc-sec-num">App B</span><span>无差异曲线</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 C：贴现现值</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63993.html"><span class="toc-sec-num">App C</span><span>贴现现值</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 D：支出—产出模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64270.html"><span class="toc-sec-num">App D</span><span>支出—产出模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 E：有限准备金环境下公开市场操作如何影响资产负债表</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m00001.html"><span class="toc-sec-num">App E</span><span>有限准备金环境下公开市场操作如何影响资产负债表</span></a></li></ul></details></aside>
+    <main class="main-content">
+      <div class="article-container">
+        <article><header class="module-header"><div class="module-kicker"><span>宏观经济学 · 第 27 章 货币与银行 · § 27.2</span> <span class="status-pill status-pill-zh">简体中文译本</span></div><h1 class="module-title">货币的度量：通货、M1 与 M2</h1><p class="module-subtitle-en">Measuring Money: Currency, M1, and M2</p></header><div class="bilingual-header-bar"><div>简体中文译文</div><div>OpenStax English Original</div></div><div class="article-body"><div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>学习目标</span></div><div class="callout-body">
+<p>学完本节后，你将能够：</p>
+<ul>
+<li>对比 M1 货币供给与 M2 货币供给</li>
+<li>将各类货币归类为 M1 货币供给或 M2 货币供给</li>
+</ul>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>Learning Objectives</span></div><div class="callout-body">
+<p>By the end of this section, you will be able to:</p>
+<ul>
+<li>Contrast M1 money supply and M2 money supply</li>
+<li>Classify monies as M1 money supply or M2 money supply</li>
+</ul>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>你口袋里的现金无疑是货币，那么支票或信用卡呢？它们也是货币吗？经济学家并没有试图只用单一标准来衡量货币，而是依据流动性提出了更广泛的货币定义。<span class="term" data-en="liquidity">流动性（liquidity）</span>是指你可以多快地将某项金融资产用于购买商品或服务。例如，现金的流动性极高：午餐时你可以轻而易举地用一张 10 美元钞票买一个汉堡。然而，存放在你储蓄账户里的 10 美元用起来就没那么方便——你必须前往银行或自动取款机（ATM）把现金取出来，才能支付午餐费用。因此，储蓄账户里的 10 美元流动性<em>较低</em>。</p>
+</div><div class="col-en"><p>Cash in your pocket certainly serves as money; however, what about checks or credit cards? Are they money, too? Rather than trying to state a single way of measuring money, economists offer broader definitions of money based on liquidity. <span class="term" data-en="liquidity">Liquidity</span> refers to how quickly you can use a financial asset to buy a good or service. For example, cash is very liquid. You can use your $10 bill easily to buy a hamburger at lunchtime. However, $10 that you have in your savings account is not so easy to use. You must go to the bank or ATM machine and withdraw that cash to buy your lunch. Thus, $10 in your savings account is <em>less</em> liquid.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>作为美国的中央银行，<span class="term" data-en="federal reserve bank">联邦储备银行（Federal Reserve Bank）</span>[译注：此处统称美国联邦储备系统，简称美联储]承担着银行监管和制定货币政策的职责，并按流动性来界定货币。货币供给有两个主要口径：M1 货币供给与 M2 货币供给。历史上，<span class="term" data-en="m1 money supply">M1 货币供给（M1 money supply）</span>涵盖流动性极高的货币，例如现金、支票（活期）存款和旅行支票；而<span class="term" data-en="m2 money supply">M2 货币供给（M2 money supply）</span>涵盖流动性相对较低的货币，包括 M1 以及储蓄存款、定期存款、定期存单和货币市场基金。自 2020 年 5 月起，美联储调整了 M1 和 M2 的统计口径，其中最重大的变化是将储蓄存款划入了 M1。如今，M1 货币供给包括现金、支票（活期）存款和储蓄存款；M2 货币供给则等于 M1 加上定期存款、定期存单和货币市场基金。</p>
+</div><div class="col-en"><p>The <span class="term" data-en="federal reserve bank">Federal Reserve Bank</span>, which is the central bank of the United States, is a bank regulator and is responsible for monetary policy and defines money according to its liquidity. There are two definitions of money: M1 and M2 money supply. Historically, <span class="term" data-en="m1 money supply">M1 money supply</span> included those monies that are very liquid such as cash, checkable (demand) deposits, and traveler’s checks, while <span class="term" data-en="m2 money supply">M2 money supply</span> included those monies that are less liquid in nature; M2 included M1 plus savings and time deposits, certificates of deposits, and money market funds. Beginning in May 2020, the Federal Reserve changed the definition of both M1 and M2. The biggest change is that savings moved to be part of M1. M1 money supply now includes cash, checkable (demand) deposits, and savings. M2 money supply is now measured as M1 plus time deposits, certificates of deposits, and money market funds.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>M1 货币供给包含<span class="term" data-en="coins and currency in circulation">流通中的硬币与纸币（coins and currency in circulation）</span>——即在经济体中流通、未被美国财政部持有，也未存放在联邦储备银行或商业银行金库中的硬币与纸币。与通货关系最为密切的是支票存款，又称<span class="term" data-en="demand deposits">活期存款（demand deposits）</span>，即存放在支票账户中的金额。之所以称为活期存款或支票存款，是因为当客户开具支票或使用借记卡时，银行机构必须“按需”向存款持有人兑付资金。这些项目——通货与银行支票账户存款——共同构成了 M1 货币定义的基础，美国联邦储备系统每日都会对其进行统计监测。</p>
+</div><div class="col-en"><p>M1 money supply includes <span class="term" data-en="coins and currency in circulation">coins and currency in circulation</span>—the coins and bills that circulate in an economy that the U.S. Treasury does not hold at the Federal Reserve Bank, or in bank vaults. Closely related to currency are checkable deposits, also known as <span class="term" data-en="demand deposits">demand deposits</span>. These are the amounts held in checking accounts. They are called demand deposits or checkable deposits because the banking institution must give the deposit holder his money “on demand” when the customer writes a check or uses a debit card. These items together—currency, and checking accounts in banks—comprise the definition of money known as M1, which the Federal Reserve System measures daily.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>如前所述，如今 M1 还包括银行中的<span class="term" data-en="savings deposits">储蓄存款（savings deposits）</span>，这类银行账户虽然不能直接开具支票支取，但储户可以便捷地通过自动取款机或银行网点提取资金。</p>
+</div><div class="col-en"><p>As mentioned, M1 now includes <span class="term" data-en="savings deposits">savings deposits</span> in banks, which are bank accounts on which you cannot write a check directly, but from which you can easily withdraw the money at an automatic teller machine or bank.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>作为更广义的货币口径，M2 涵盖 M1 的全部内容，并纳入了其他类型的存款。许多银行及其他金融机构提供投资<span class="term" data-en="money market funds">货币市场基金（money market funds）</span>的机会，将众多个人投资者的存款汇集起来，投向短期政府债券等低风险、高安全性的金融资产。M2 的另一组成部分是金额相对较小（即低于约 10 万美元）的<span class="term" data-en="certificates of deposit (cds)">定期存单（CD，certificates of deposit）</span>或<span class="term" data-en="time deposits">定期存款（time deposits）</span>，即存款人承诺将资金在银行存满一定期限（短则数月，长则数年）以换取较高利率的账户。简而言之，所有这些 M2 资产都是你可以提取并用于消费的货币，只是支取起来比 M1 中的项目需要多费一些周折。<a href="#CNX_Econ_C27_001">图 27.3</a> 有助于直观理解 M1 与 M2 之间的关系。请注意，M2 的核算口径包含了 M1。</p>
+</div><div class="col-en"><p>A broader definition of money, M2 includes everything in M1 but also adds other types of deposits. Many banks and other financial institutions also offer a chance to invest in <span class="term" data-en="money market funds">money market funds</span>, where they pool together the deposits of many individual investors and invest them in a safe way, such as short-term government bonds. Another ingredient of M2 are the relatively small (that is, less than about $100,000) <span class="term" data-en="certificates of deposit (cds)">certificates of deposit (CDs)</span> or <span class="term" data-en="time deposits">time deposits</span>, which are accounts that the depositor has committed to leaving in the bank for a certain period of time, ranging from a few months to a few years, in exchange for a higher interest rate. In short, all these types of M2 are money that you can withdraw and spend, but which require a greater effort to do so than the items in M1. <a href="#CNX_Econ_C27_001">Figure 27.3</a> should help in visualizing the relationship between M1 and M2. Note that M1 is included in the M2 calculation.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><figure id="CNX_Econ_C27_001"><img src="media/CNX_Econ_C27_001.jpeg" class="figure-img" loading="lazy" alt="该示意图展示了 M1 货币供给的各组成部分包含在 M2 货币供给之中。M1 等于流通中的硬币与纸币加上支票（活期）存款再加上储蓄存款；M2 等于 M1 加上货币市场基金、定期存单及其他定期存款。"><figcaption><strong>图 27.3 M1 与 M2 货币之间的关系</strong> M1 与 M2 从狭义到广义界定了不同的货币口径。M1 = 流通中的硬币与纸币 + 支票（活期）存款 + 储蓄存款；M2 = M1 + 货币市场基金 + 定期存单 + 其他定期存款。</figcaption><div class="figure-legend"><strong>图内标注对照：</strong>内圈 M1 Money Supply（M1 货币供给）：Coins and Currency in Circulation（流通中的硬币与纸币）、Checkable Deposits（支票存款）、Savings Deposits（储蓄存款）；外圈 M2 Money Supply（M2 货币供给，除包含 M1 外另加）：Money Market Funds（货币市场基金）、Certificates of Deposit（定期存单）、Other Time Deposits（其他定期存款）。</div></figure>
+</div><div class="col-en"><figure id="CNX_Econ_C27_001"><img src="media/CNX_Econ_C27_001.jpeg" class="figure-img" loading="lazy" alt="The figure shows that the components of M1 money supply are part of the M2 money supply. M1 equals coins and currency in circulation plus checkable (demand) deposit plus savings deposits. M2 equals M1 plus money market funds, certificates of deposit, and other time deposits."><figcaption><strong>Figure 27.3 The Relationship between M1 and M2 Money</strong> M1 and M2 money have several definitions, ranging from narrow to broad. M1 = coins and currency in circulation + checkable (demand) deposit + savings deposits. M2 = M1 + money market funds + certificates of deposit + other time deposits.</figcaption></figure>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>美国联邦储备系统负责追踪 M1 与 M2 的规模，并每周发布货币供给统计报告。为了让你对这些规模有直观印象，根据联邦储备银行对美国货币存量的统计，截至 2021 年 11 月末，美国 M1 为 20.3 万亿美元，M2 为 21.4 万亿美元。<a href="#Table_27_01">表 27.1</a> 列出了联邦储备银行公布的 2021 年 11 月美国 M1 与 M2 各项构成的具体金额。</p>
+</div><div class="col-en"><p>The Federal Reserve System is responsible for tracking the amounts of M1 and M2 and prepares a weekly release of information about the money supply. To provide an idea of what these amounts sound like, according to the Federal Reserve Bank’s measure of the U.S. money stock, at the end of November 2021, M1 in the United States was $20.3 trillion, while M2 was $21.4 trillion. <a href="#Table_27_01">Table 27.1</a> provides a breakdown of the portion of each type of money that comprised M1 and M2 in November 2021, as provided by the Federal Reserve Bank.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><div class="table-scroll"><table id="Table_27_01">
+<caption><strong>表 27.1 美联储统计公报：M1 与 M2 货币存量度量</strong>（数据来源：Federal Reserve Statistical Release, http://www.federalreserve.gov/RELEASES/h6/current/default.htm#t2tg1link）</caption>
+<tbody>
+<tr><td><strong>美国 M1 的构成（2021 年 11 月，经季节调整）</strong></td><td><strong>单位：十亿美元</strong></td></tr>
+<tr><td>通货</td><td>$2,114.6</td></tr>
+<tr><td>活期存款</td><td>$4,764.1</td></tr>
+<tr><td>储蓄存款及其他流动性存款</td><td>$13,466.3</td></tr>
+<tr><td><em>M1 合计</em></td><td><em>$20,345（或 21.4 万亿美元）</em></td></tr>
+<tr><td><strong>美国 M2 的构成（2021 年 11 月，经季节调整）</strong></td><td><strong>单位：十亿美元</strong></td></tr>
+<tr><td>M1 货币供给</td><td>$19,221</td></tr>
+<tr><td>小额定期存款</td><td>$120</td></tr>
+<tr><td>零售货币市场基金余额</td><td>$1,027</td></tr>
+<tr><td><em>M2 合计</em></td><td><em>$20,368（或 20 万亿美元）</em></td></tr>
+</tbody>
+</table></div>
+</div><div class="col-en"><div class="table-scroll"><table id="Table_27_01">
+<caption><strong>Table 27.1 M1 and M2 Federal Reserve Statistical Release, Money Stock Measures</strong> (Source: Federal Reserve Statistical Release, http://www.federalreserve.gov/RELEASES/h6/current/default.htm#t2tg1link)</caption>
+<tbody>
+<tr><td><strong>Components of M1 in the U.S. (November 2021, Seasonally Adjusted)</strong></td><td><strong>$ billions</strong></td></tr>
+<tr><td>Currency</td><td>$2,114.6</td></tr>
+<tr><td>Demand deposits</td><td>$4,764.1</td></tr>
+<tr><td>Savings and other liquid deposits</td><td>$13,466.3</td></tr>
+<tr><td><em>Total M1</em></td><td><em>$20,345 (or $21.4 trillion)</em></td></tr>
+<tr><td><strong>Components of M2 in the U.S. (November 2021, Seasonally Adjusted)</strong></td><td><strong>$ billions</strong></td></tr>
+<tr><td>M1 money supply</td><td>$19,221</td></tr>
+<tr><td>Small-denomination time deposits</td><td>$120</td></tr>
+<tr><td>Retail money market fund balances</td><td>$1,027</td></tr>
+<tr><td><em>Total M2</em></td><td><em>$20,368 (or $20 trillion)</em></td></tr>
+</tbody>
+</table></div>
+</div></div>
+<div class="bilingual-row bilingual-row-grouped"><div class="col-zh"><p>[译注：英文原书表 27.1 存在两处编校误差，译文按原表保留数值并说明如下：（1）上半部分各项之和为 <span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2,114.6</mn><mo>+</mo><mn>4,764.1</mn><mo>+</mo><mn>13,466.3</mn><mo>=</mo><mn>20,345.0</mn></mrow><annotation encoding="application/x-tex">2{,}114.6 + 4{,}764.1 + 13{,}466.3 = 20{,}345.0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">2</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">114.6</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">4</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">764.1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">13</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">466.3</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">20</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">345.0</span></span></span></span></span>（表内单位为十亿美元），折合 20.345 万亿美元（与正文所述 20.3 万亿美元一致），原表括号内误植为“21.4 万亿美元”；（2）下半部分沿用了较早月份的数据（表内 M1 列为 19.221 万亿美元，与小额定期存款 1,200 亿美元及零售货币市场基金余额 1.027 万亿美元之和为 20.368 万亿美元，约 20.4 万亿美元，原表取整作 20 万亿美元），若按 2021 年 11 月的 M1（20.345 万亿美元）加总，M2 约为 21.49 万亿美元（正文作 21.4 万亿美元）。]</p>
+<p>划分 M1 与 M2 的界线有时会略显模糊。企业并不总是对 M1 中的各项一视同仁。例如，有些商家不接受大额个人支票，却愿意接受旅行支票或现金。银行业务惯例与金融科技的发展，也使原本归入 M2 的储蓄账户越来越接近 M1 中的支票账户[译注：此处及下文小结、自测题第 8 题参考答案沿用了 2020 年 5 月美联储调整口径前的传统表述；按现行口径，储蓄存款已计入 M1]。例如，某些储蓄账户允许储户开具支票、使用自动取款机以及在线支付账单，从而大大提高了使用储蓄账户的便利性。与经济学中的许多其他术语和统计指标一样，关键在于认识不同货币定义的优势与局限，而不必认为经济学家对货币的界定会像化学家对氮气的定义那样泾渭分明。</p>
+<p>那么，借记卡、信用卡和智能卡等“塑料货币”又该如何归类？<span class="term" data-en="debit card">借记卡（debit card）</span>与支票类似，是持卡人向开户银行发出的一项指令，要求银行直接、即时地将其银行账户中的资金划转给卖方。必须明确指出，在我们的货币定义中，真正属于货币的是<em>支票存款</em>，而不是纸质支票或借记卡本身。尽管你可以用<span class="term" data-en="credit card">信用卡（credit card）</span>消费，但金融机构并不把信用卡视作货币，而是将其视作信用卡公司向你提供的一笔短期贷款。当你刷信用卡购物时，信用卡公司会立即从其自身的支票账户向卖方划款，并在月末向你寄送当月消费账单。在你还清信用卡账单之前，你实际上是在向信用卡公司借钱。至于<span class="term" data-en="smart card">智能卡（smart card）</span>，你可以在卡片中预先存入一定价值的货币，随后刷卡消费。某些专用“智能卡”（如用于拨打长途电话，或在校园书店和食堂消费的卡片）其实算不上多“智能”，因为它们只能在特定场所或特定消费项目中使用。</p>
+<p>简言之，信用卡、借记卡和智能卡只是你在购物时划转货币的不同方式。拥有更多的信用卡或借记卡并不会增加经济体中的货币数量，正如多印几本支票簿并不会让你支票账户里的余额增加一样。</p>
+<p>通过上述关于 M1 与 M2 的讨论，我们可以得出一个核心认识：在现代经济中，货币远不只是纸币和硬币，而是与银行账户紧密相连。围绕货币展开的宏观经济政策，很大程度上是通过银行体系来实施的。下一节将阐释银行如何运作，以及一国的银行体系何以拥有创造货币的力量。</p>
+
+</div><div class="col-en"><p>The lines separating M1 and M2 can become a little blurry. Sometimes businesses do not treat elements of M1 alike. For example, some businesses will not accept personal checks for large amounts, but will accept traveler’s checks or cash. Changes in banking practices and technology have made the savings accounts in M2 more similar to the checking accounts in M1. For example, some savings accounts will allow depositors to write checks, use automatic teller machines, and pay bills over the internet, which has made it easier to access savings accounts. As with many other economic terms and statistics, the important point is to know the strengths and limitations of the various definitions of money, not to believe that such definitions are as clear-cut to economists as, say, the definition of nitrogen is to chemists.</p>
+<p>Where does “plastic money” like debit cards, credit cards, and smart money fit into this picture? A <span class="term" data-en="debit card">debit card</span>, like a check, is an instruction to the user’s bank to transfer money directly and immediately from your bank account to the seller. It is important to note that in our definition of money, it is <em>checkable deposits</em> that are money, not the paper check or the debit card. Although you can make a purchase with a <span class="term" data-en="credit card">credit card</span>, the financial institution does not consider it money but rather a short term loan from the credit card company to you. When you make a credit card purchase, the credit card company immediately transfers money from its checking account to the seller, and at the end of the month, the credit card company sends you a bill for what you have charged that month. Until you pay the credit card bill, you have effectively borrowed money from the credit card company. With a <span class="term" data-en="smart card">smart card</span>, you can store a certain value of money on the card and then use the card to make purchases. Some “smart cards” used for specific purposes, like long-distance phone calls or making purchases at a campus bookstore and cafeteria, are not really all that smart, because you can only use them for certain purchases or in certain places.</p>
+<p>In short, credit cards, debit cards, and smart cards are different ways to move money when you make a purchase. However, having more credit cards or debit cards does not change the quantity of money in the economy, any more than printing more checks increases the amount of money in your checking account.</p>
+<p>One key message underlying this discussion of M1 and M2 is that money in a modern economy is not just paper bills and coins. Instead, money is closely linked to bank accounts. The banking system largely conducts macroeconomic policies concerning money. The next section explains how banks function and how a nation’s banking system has the power to create money.</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-link-it-up" data-callout="link-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">↗</span>延伸阅读</span></div><div class="callout-body">
+<p>阅读这篇关于瑞典面临的货币挑战的简短<a href="https://openstax.org/l/Sweden">文章</a>。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-link-it-up" data-callout="link-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">↗</span>Link It Up</span></div><div class="callout-body">
+<p>Read a brief <a href="https://openstax.org/l/Sweden">article</a> on the monetary challenges in Sweden.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="summary">
+<h2 id="fs-idm70002320">核心概念与小结</h2>
+<p>我们通过若干口径来度量货币：M1 包括通货以及支票账户中的资金（活期存款）；旅行支票也是 M1 的组成部分，但使用频率正不断下降。M2 包括 M1 的全部内容，外加储蓄存款、定期存单等定期存款以及货币市场基金。</p>
+</section>
+</div><div class="col-en"><section class="summary">
+<h2 id="fs-idm70002320">Key Concepts and Summary</h2>
+<p>We measure money with several definitions: M1 includes currency and money in checking accounts (demand deposits). Traveler’s checks are also a component of M1, but are declining in use. M2 includes all of M1, plus savings deposits, time deposits like certificates of deposit, and money market funds.</p>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="self-check-questions">
+<h2 id="fs-idp20862960">自测题</h2>
+<div class="exercise" id="fs-idm17332224" data-num="8">
+<p><strong>8.</strong> 如果你外出选购衣服和图书，哪一种货币使用起来最方便快捷：M1 还是 M2？请解释原因。</p>
+<details class="solution" id="fs-idm48597312">
+<summary>参考答案</summary>
+<div class="solution-body">
+<p>M1 中的通货和支票消费起来最为便捷。直接花掉 M2 则相对困难，不过如果商场里有自动取款机，你可以很快将储蓄账户中的 M2 资金取出，转化为属于 M1 的现金。如果你的答案是“信用卡”，那么你实际上花费的依然是 M1——只不过那是来自信用卡公司账户的 M1，等你日后收到信用卡账单时仍需偿还。</p>
+</div>
+</details>
+</div>
+<div class="exercise" id="fs-idm45514080" data-num="9">
+<p><strong>9.</strong> 请指出下列各项分别属于 M1、M2，还是两者皆不属于：</p>
+<ol>
+<li><strong>(a)</strong> 你在美国银行（Bank of America）信用卡上的 5,000 美元信用额度</li>
+<li><strong>(b)</strong> 你尚未使用的价值 50 美元的旅行支票</li>
+<li><strong>(c)</strong> 你口袋里总计 1 美元的 25 美分硬币</li>
+<li><strong>(d)</strong> 你支票账户里的 1,200 美元</li>
+<li><strong>(e)</strong> 你货币市场账户里的 2,000 美元</li>
+</ol>
+<details class="solution" id="fs-idm46004528">
+<summary>参考答案</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> 既不属于 M1，也不属于 M2</li>
+<li><strong>(b)</strong> 属于 M1，而由于 M2 包含 M1，因此也属于 M2</li>
+<li><strong>(c)</strong> 公众持有的流通中通货既属于 M1，也属于 M2</li>
+<li><strong>(d)</strong> 支票存款既属于 M1，也属于 M2</li>
+<li><strong>(e)</strong> 货币市场账户属于 M2</li>
+</ol>
+</div>
+</details>
+</div>
+</section>
+</div><div class="col-en"><section class="self-check-questions">
+<h2 id="fs-idp20862960">Self-Check Questions</h2>
+<div class="exercise" id="fs-idm17332224" data-num="8">
+<p><strong>8.</strong> If you are out shopping for clothes and books, what is easiest and most convenient for you to spend: M1 or M2? Explain your answer.</p>
+<details class="solution" id="fs-idm48597312">
+<summary>Solution</summary>
+<div class="solution-body">
+<p>The currency and checks in M1 are easiest to spend. It is harder to spend M2 directly, although if there is an automatic teller machine in the shopping mall, you can turn M2 from your savings account into an M1 of currency quite quickly. If your answer is about “credit cards,” then you are really talking about spending M1—although it is M1 from the account of the credit card company, which you will repay later when you credit card bill comes due.</p>
+</div>
+</details>
+</div>
+<div class="exercise" id="fs-idm45514080" data-num="9">
+<p><strong>9.</strong> For the following list of items, indicate if they are in M1, M2, or neither:</p>
+<ol>
+<li><strong>(a)</strong> Your $5,000 line of credit on your Bank of America card</li>
+<li><strong>(b)</strong> $50 dollars’ worth of traveler’s checks you have not used yet</li>
+<li><strong>(c)</strong> $1 in quarters in your pocket</li>
+<li><strong>(d)</strong> $1200 in your checking account</li>
+<li><strong>(e)</strong> $2000 you have in a money market account</li>
+</ol>
+<details class="solution" id="fs-idm46004528">
+<summary>Solution</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> Neither in M1 or M2</li>
+<li><strong>(b)</strong> That is part of M1, and because M2 includes M1 it is also part of M2</li>
+<li><strong>(c)</strong> Currency out in the public hands is part of M1 and M2</li>
+<li><strong>(d)</strong> Checking deposits are in M1 and M2</li>
+<li><strong>(e)</strong> Money market accounts are in M2</li>
+</ol>
+</div>
+</details>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="review-questions">
+<h2 id="fs-idm23406688">复习题</h2>
+<div class="exercise" id="fs-idm21166624" data-num="10">
+<p><strong>10.</strong> 我们在统计 M1 时计入货币的哪些组成部分？</p>
+</div>
+<div class="exercise" id="fs-idm52283264" data-num="11">
+<p><strong>11.</strong> 我们在统计 M2 时计入货币的哪些组成部分？</p>
+</div>
+</section>
+</div><div class="col-en"><section class="review-questions">
+<h2 id="fs-idm23406688">Review Questions</h2>
+<div class="exercise" id="fs-idm21166624" data-num="10">
+<p><strong>10.</strong> What components of money do we count as part of M1?</p>
+</div>
+<div class="exercise" id="fs-idm52283264" data-num="11">
+<p><strong>11.</strong> What components of money do we count in M2?</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="critical-thinking">
+<h2 id="fs-idp41961648">批判性思考题</h2>
+<div class="exercise" id="fs-idp92287504" data-num="12">
+<p><strong>12.</strong> 请解释你认为联邦储备银行追踪 M1 与 M2 的原因。</p>
+</div>
+<div class="exercise" id="fs-idp105576176" data-num="13">
+<p><strong>13.</strong> 美国流通中通货总额除以美国总人口，人均约为 3,500 美元，这远超我们大多数人随身携带的现金量。那么这些现金都去哪儿了？</p>
+</div>
+</section>
+</div><div class="col-en"><section class="critical-thinking">
+<h2 id="fs-idp41961648">Critical Thinking Questions</h2>
+<div class="exercise" id="fs-idp92287504" data-num="12">
+<p><strong>12.</strong> Explain why you think the Federal Reserve Bank tracks M1 and M2.</p>
+</div>
+<div class="exercise" id="fs-idp105576176" data-num="13">
+<p><strong>13.</strong> The total amount of U.S. currency in circulation divided by the U.S. population comes out to about $3,500 per person. That is more than most of us carry. Where is all the cash?</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="problems">
+<p><span id="fs-idp35844064" class="anchor-target"></span></p>
+<div class="exercise" id="fs-idp65952272" data-num="14">
+<p><strong>14.</strong> 如果你从存钱罐里拿出 100 美元存入支票账户，M1 会如何变化？M2 又会如何变化？</p>
+</div>
+</section>
+</div><div class="col-en"><section class="problems">
+<p><span id="fs-idp35844064" class="anchor-target"></span></p>
+<div class="exercise" id="fs-idp65952272" data-num="14">
+<p><strong>14.</strong> If you take $100 out of your piggy bank and deposit it in your checking account, how did M1 change? Did M2 change?</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="references">
+<h2 id="fs-idm41218032">参考文献</h2>
+<p>Federal Reserve Statistical Release. November 23, 2013. http://www.federalreserve.gov/RELEASES/h6/current/default.htm#t2tg1link.</p>
+</section>
+</div><div class="col-en"><section class="references">
+<h2 id="fs-idm41218032">References</h2>
+<p>Federal Reserve Statistical Release. November 23, 2013. http://www.federalreserve.gov/RELEASES/h6/current/default.htm#t2tg1link.</p>
+</section>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="glossary">核心术语表</h2>
+</div><div class="col-en"><h2 id="glossary">Glossary</h2>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><dl>
+<dt data-en="coins and currency in circulation">流通中的硬币与纸币（coins and currency in circulation）</dt>
+<dd>在经济体中流通、未被美国财政部持有，也未存放在联邦储备银行或商业银行金库中的硬币和纸币。</dd>
+<dt data-en="credit card">信用卡（credit card）</dt>
+<dd>消费时立即从信用卡公司的支票账户向卖方划款、月末持卡人再向信用卡公司偿还欠款的支付工具；信用卡本质上是一种短期贷款。</dd>
+<dt data-en="debit card">借记卡（debit card）</dt>
+<dd>与支票类似，是持卡人向其开户银行发出的一项指令，要求银行直接、即时地从其银行账户向卖方划转资金。</dd>
+<dt data-en="demand deposit">活期存款（demand deposit）</dt>
+<dd>存放在银行中可通过提取现金或开具支票随时支取的支票存款。</dd>
+<dt data-en="m1 money supply">M1 货币供给（M1 money supply）</dt>
+<dd>一种狭义货币供给口径，包含流通中的通货、银行支票账户与储蓄账户存款，以及占比相对较小的旅行支票。</dd>
+<dt data-en="m2 money supply">M2 货币供给（M2 money supply）</dt>
+<dd>一种广义货币供给口径，不仅包含 M1 的全部内容，还包括货币市场基金和定期存单。</dd>
+<dt data-en="money market fund">货币市场基金（money market fund）</dt>
+<dd>将众多投资者的存款汇集起来并投向短期政府债券等安全金融工具的基金。</dd>
+<dt data-en="savings deposit">储蓄存款（savings deposit）</dt>
+<dd>无法通过开具支票直接提款、但可在银行网点支取或便捷转入支票账户的银行账户。</dd>
+<dt data-en="smart card">智能卡（smart card）</dt>
+<dd>在卡片上存储一定价值货币并可用于消费支付的电子卡片。</dd>
+<dt data-en="time deposit">定期存款（time deposit）</dt>
+<dd>存款人承诺将资金在银行存满一定期限以换取较高利率的账户，又称定期存单（CD）。</dd>
+</dl></div><div class="col-en"><dl>
+<dt data-en="coins and currency in circulation">coins and currency in circulation</dt>
+<dd>the coins and bills that circulate in an economy that are not held by the U.S Treasury, at the Federal Reserve Bank, or in bank vaults</dd>
+<dt data-en="credit card">credit card</dt>
+<dd>immediately transfers money from the credit card company’s checking account to the seller, and at the end of the month the user owes the money to the credit card company; a credit card is a short-term loan</dd>
+<dt data-en="debit card">debit card</dt>
+<dd>like a check, is an instruction to the user’s bank to transfer money directly and immediately from your bank account to the seller</dd>
+<dt data-en="demand deposit">demand deposit</dt>
+<dd>checkable deposit in banks that is available by making a cash withdrawal or writing a check</dd>
+<dt data-en="m1 money supply">M1 money supply</dt>
+<dd>a definition of the money supply that includes currency in circulation, checking and savings accounts in banks, and to a lesser degree, traveler’s checks.</dd>
+<dt data-en="m2 money supply">M2 money supply</dt>
+<dd>a broad definition of the money supply that includes everything in M1, but also adds money market funds and certificates of deposit</dd>
+<dt data-en="money market fund">money market fund</dt>
+<dd>the deposits of many investors are pooled together and invested in a safe way like short-term government bonds</dd>
+<dt data-en="savings deposit">savings deposit</dt>
+<dd>bank account where you cannot withdraw money by writing a check, but can withdraw the money at a bank—or can transfer it easily to a checking account</dd>
+<dt data-en="smart card">smart card</dt>
+<dd>stores a certain value of money on a card and then one can use the card to make purchases</dd>
+<dt data-en="time deposit">time deposit</dt>
+<dd>account that the depositor has committed to leaving in the bank for a certain period of time, in exchange for a higher rate of interest; also called certificate of deposit</dd>
+</dl></div></div></div><nav class="pager" aria-label="章节导航"><a class="pager-card pager-prev" href="m63711.html"><span class="pager-dir">← 上一节</span><span class="pager-title">27.1 根据职能定义货币</span></a><a class="pager-card pager-next" href="m63713.html"><span class="pager-dir">下一节 →</span><span class="pager-title">27.3 银行的作用</span></a></nav></article>
+        <footer class="site-footer">
+          <div>
+            <strong>经济学原理（第三版）</strong>（原著：<em>Principles of Economics 3e</em>，OpenStax / Rice University）。
+            原著由 <a href="https://openstax.org/details/books/principles-economics-3e" target="_blank" rel="noopener">OpenStax</a> 依据 CC BY 4.0 协议公开发布；本简体中文译本及重绘矢量图表采用
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 协议发布。
+            <a href="about.html">查看完整版权与致谢声明</a>。
+          </div>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <div id="search-backdrop" class="search-backdrop" role="dialog" aria-modal="true" aria-label="全书搜索">
+    <div class="search-dialog">
+      <div class="search-input-wrap">
+        <span>🔍</span>
+        <input id="search-modal-input" class="search-modal-input" type="search" placeholder="搜索中英文正文、章节标题或核心术语…" autocomplete="off" />
+        <span class="kbd-hint">ESC</span>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="assets/glossary_data.js"></script>
+  <script src="assets/search_index.js"></script>
+  <script src="assets/web.js"></script>
+</body>
+</html>

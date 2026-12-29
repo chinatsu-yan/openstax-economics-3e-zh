@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>16.2 保险与不完全信息 — 经济学原理（第三版）</title>
+  <link rel="stylesheet" href="assets/katex/katex.min.css" />
+  <link rel="stylesheet" href="assets/web.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button type="button" id="btn-sidebar" class="tool-btn tool-btn-icon" title="展开/收起目录" aria-label="切换目录">☰</button>
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark">经</span>
+        <span>经济学原理（第三版）</span>
+      </a>
+      <span class="breadcrumb-sep">/</span>
+      <span class="topbar-crumb">第 16 章 信息、风险与保险 / 保险与不完全信息</span>
+    </div>
+    <div class="topbar-right">
+      <button type="button" id="btn-bilingual" class="tool-btn" title="切换纯中文与中英双语对照视图">纯中文 / 对照</button>
+      <button type="button" id="btn-search" class="tool-btn" title="全文检索 (Ctrl+K 或 /)">🔍 搜索 <span class="kbd-hint">/</span></button>
+      <button type="button" id="btn-font-dec" class="tool-btn tool-btn-icon" title="缩小字号" aria-label="缩小字号">A-</button>
+      <button type="button" id="btn-font-inc" class="tool-btn tool-btn-icon" title="增大字号" aria-label="增大字号">A+</button>
+      <button type="button" id="btn-theme" class="tool-btn" title="切换深浅主题">☾ 深色</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="全书目录"><div class="sidebar-nav-links"><a class="sidebar-pill" href="index.html">首页</a><a class="sidebar-pill" href="glossary.html">术语表</a><a class="sidebar-pill" href="about.html">版权</a></div><div class="toc-part-label">前言与导读</div><details class="toc-chapter"><summary class="toc-chapter-summary">前言</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64268.html"><span>前言</span></a></li></ul></details><div class="toc-part-label">微观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 1 章 欢迎走进经济学！</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63579.html"><span class="toc-sec-num">1.0</span><span>导言</span></a></li><li><a class="toc-module-link" href="m63580.html"><span class="toc-sec-num">1.1</span><span>什么是经济学，它为何如此重要？</span></a></li><li><a class="toc-module-link" href="m63581.html"><span class="toc-sec-num">1.2</span><span>微观经济学与宏观经济学</span></a></li><li><a class="toc-module-link" href="m63582.html"><span class="toc-sec-num">1.3</span><span>经济学家如何运用理论与模型理解经济问题</span></a></li><li><a class="toc-module-link" href="m63584.html"><span class="toc-sec-num">1.4</span><span>如何组织经济体：经济体制概览</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 2 章 稀缺世界中的选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63593.html"><span class="toc-sec-num">2.0</span><span>稀缺世界中的选择简介</span></a></li><li><a class="toc-module-link" href="m63594.html"><span class="toc-sec-num">2.1</span><span>个人如何基于预算约束作出选择</span></a></li><li><a class="toc-module-link" href="m63610.html"><span class="toc-sec-num">2.2</span><span>生产可能性边界与社会选择</span></a></li><li><a class="toc-module-link" href="m63611.html"><span class="toc-sec-num">2.3</span><span>回应针对经济学思维方式的质疑</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 3 章 需求与供给</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63600.html"><span class="toc-sec-num">3.0</span><span>需求与供给简介</span></a></li><li><a class="toc-module-link" href="m63601.html"><span class="toc-sec-num">3.1</span><span>商品与服务市场中的需求、供给与均衡</span></a></li><li><a class="toc-module-link" href="m63602.html"><span class="toc-sec-num">3.2</span><span>商品与服务的需求移动与供给移动</span></a></li><li><a class="toc-module-link" href="m63603.html"><span class="toc-sec-num">3.3</span><span>均衡价格与均衡数量的变动：四步分析法</span></a></li><li><a class="toc-module-link" href="m63604.html"><span class="toc-sec-num">3.4</span><span>价格上限与价格下限</span></a></li><li><a class="toc-module-link" href="m63605.html"><span class="toc-sec-num">3.5</span><span>需求、供给与效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 4 章 劳动力市场与金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63595.html"><span class="toc-sec-num">4.0</span><span>劳动力市场与金融市场简介</span></a></li><li><a class="toc-module-link" href="m63596.html"><span class="toc-sec-num">4.1</span><span>劳动力市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63597.html"><span class="toc-sec-num">4.2</span><span>金融市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63599.html"><span class="toc-sec-num">4.3</span><span>作为高效信息传递机制的市场体系</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 5 章 弹性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63915.html"><span class="toc-sec-num">5.0</span><span>弹性简介</span></a></li><li><a class="toc-module-link" href="m63916.html"><span class="toc-sec-num">5.1</span><span>需求价格弹性与供给价格弹性</span></a></li><li><a class="toc-module-link" href="m63917.html"><span class="toc-sec-num">5.2</span><span>弹性的极端情形与恒定弹性</span></a></li><li><a class="toc-module-link" href="m63925.html"><span class="toc-sec-num">5.3</span><span>弹性与定价</span></a></li><li><a class="toc-module-link" href="m63929.html"><span class="toc-sec-num">5.4</span><span>价格以外领域的弹性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 6 章 消费者选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63895.html"><span class="toc-sec-num">6.0</span><span>消费者选择简介</span></a></li><li><a class="toc-module-link" href="m63893.html"><span class="toc-sec-num">6.1</span><span>消费选择</span></a></li><li><a class="toc-module-link" href="m63894.html"><span class="toc-sec-num">6.2</span><span>收入与价格变动如何影响消费选择</span></a></li><li><a class="toc-module-link" href="m63892.html"><span class="toc-sec-num">6.3</span><span>行为经济学：消费者选择的另一种分析框架</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 7 章 生产、成本与行业结构</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63680.html"><span class="toc-sec-num">7.0</span><span>生产、成本与行业结构简介</span></a></li><li><a class="toc-module-link" href="m63677.html"><span class="toc-sec-num">7.1</span><span>显性成本与隐性成本、会计利润与经济利润</span></a></li><li><a class="toc-module-link" href="m63678.html"><span class="toc-sec-num">7.2</span><span>短期生产</span></a></li><li><a class="toc-module-link" href="m63679.html"><span class="toc-sec-num">7.3</span><span>短期成本</span></a></li><li><a class="toc-module-link" href="m63681.html"><span class="toc-sec-num">7.4</span><span>长期生产</span></a></li><li><a class="toc-module-link" href="m63682.html"><span class="toc-sec-num">7.5</span><span>长期成本</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 8 章 完全竞争</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63797.html"><span class="toc-sec-num">8.0</span><span>完全竞争简介</span></a></li><li><a class="toc-module-link" href="m63837.html"><span class="toc-sec-num">8.1</span><span>完全竞争及其重要意义</span></a></li><li><a class="toc-module-link" href="m63906.html"><span class="toc-sec-num">8.2</span><span>完全竞争企业如何做出产出决策</span></a></li><li><a class="toc-module-link" href="m63836.html"><span class="toc-sec-num">8.3</span><span>长期内的进入与退出决策</span></a></li><li><a class="toc-module-link" href="m63896.html"><span class="toc-sec-num">8.4</span><span>完全竞争市场的效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 9 章 垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63911.html"><span class="toc-sec-num">9.0</span><span>垄断简介</span></a></li><li><a class="toc-module-link" href="m63913.html"><span class="toc-sec-num">9.1</span><span>垄断是如何形成的：进入壁垒</span></a></li><li><a class="toc-module-link" href="m63942.html"><span class="toc-sec-num">9.2</span><span>利润最大化的垄断企业如何选择产量和价格</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 10 章 垄断竞争与寡头垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63855.html"><span class="toc-sec-num">10.0</span><span>垄断竞争与寡头垄断简介</span></a></li><li><a class="toc-module-link" href="m63857.html"><span class="toc-sec-num">10.1</span><span>垄断竞争</span></a></li><li><a class="toc-module-link" href="m63856.html"><span class="toc-sec-num">10.2</span><span>寡头垄断</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 11 章 垄断与反垄断政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63886.html"><span class="toc-sec-num">11.0</span><span>垄断与反垄断政策简介</span></a></li><li><a class="toc-module-link" href="m63887.html"><span class="toc-sec-num">11.1</span><span>企业合并</span></a></li><li><a class="toc-module-link" href="m63888.html"><span class="toc-sec-num">11.2</span><span>管制反竞争行为</span></a></li><li><a class="toc-module-link" href="m63889.html"><span class="toc-sec-num">11.3</span><span>管制自然垄断</span></a></li><li><a class="toc-module-link" href="m63891.html"><span class="toc-sec-num">11.4</span><span>放松管制大实验</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 12 章 环境保护与负外部性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63688.html"><span class="toc-sec-num">12.0</span><span>环境保护与负外部性简介</span></a></li><li><a class="toc-module-link" href="m63689.html"><span class="toc-sec-num">12.1</span><span>污染的经济学分析</span></a></li><li><a class="toc-module-link" href="m63690.html"><span class="toc-sec-num">12.2</span><span>命令控制型管制</span></a></li><li><a class="toc-module-link" href="m63691.html"><span class="toc-sec-num">12.3</span><span>市场导向型环境政策工具</span></a></li><li><a class="toc-module-link" href="m63693.html"><span class="toc-sec-num">12.4</span><span>美国环境法的收益与成本</span></a></li><li><a class="toc-module-link" href="m63695.html"><span class="toc-sec-num">12.5</span><span>国际环境问题</span></a></li><li><a class="toc-module-link" href="m63696.html"><span class="toc-sec-num">12.6</span><span>经济产出与环境保护之间的权衡</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 13 章 正外部性与公共物品</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63697.html"><span class="toc-sec-num">13.0</span><span>正外部性与公共物品简介</span></a></li><li><a class="toc-module-link" href="m63698.html"><span class="toc-sec-num">13.1</span><span>创新投资</span></a></li><li><a class="toc-module-link" href="m63699.html"><span class="toc-sec-num">13.2</span><span>政府如何鼓励创新</span></a></li><li><a class="toc-module-link" href="m63700.html"><span class="toc-sec-num">13.3</span><span>公共物品</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 14 章 劳动力市场与收入</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63935.html"><span class="toc-sec-num">14.0</span><span>劳动力市场与收入简介</span></a></li><li><a class="toc-module-link" href="m63937.html"><span class="toc-sec-num">14.1</span><span>劳动力市场理论</span></a></li><li><a class="toc-module-link" href="m63938.html"><span class="toc-sec-num">14.2</span><span>不完全竞争劳动力市场中的工资与就业</span></a></li><li><a class="toc-module-link" href="m63939.html"><span class="toc-sec-num">14.3</span><span>劳动力市场供给方的市场势力：工会</span></a></li><li><a class="toc-module-link" href="m63940.html"><span class="toc-sec-num">14.4</span><span>双边垄断</span></a></li><li><a class="toc-module-link" href="m64067.html"><span class="toc-sec-num">14.5</span><span>就业歧视</span></a></li><li><a class="toc-module-link" href="m64068.html"><span class="toc-sec-num">14.6</span><span>移民</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 15 章 贫困与经济不平等</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63897.html"><span class="toc-sec-num">15.0</span><span>贫困与经济不平等简介</span></a></li><li><a class="toc-module-link" href="m63907.html"><span class="toc-sec-num">15.1</span><span>划定贫困线</span></a></li><li><a class="toc-module-link" href="m63909.html"><span class="toc-sec-num">15.2</span><span>贫困陷阱</span></a></li><li><a class="toc-module-link" href="m63910.html"><span class="toc-sec-num">15.3</span><span>社会安全网</span></a></li><li><a class="toc-module-link" href="m63904.html"><span class="toc-sec-num">15.4</span><span>收入不平等：衡量方法与成因</span></a></li><li><a class="toc-module-link" href="m63908.html"><span class="toc-sec-num">15.5</span><span>政府减少收入不平等的政策</span></a></li></ul></details><details class="toc-chapter" open="open"><summary class="toc-chapter-summary">第 16 章 信息、风险与保险</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63683.html"><span class="toc-sec-num">16.0</span><span>信息、风险与保险导论</span></a></li><li><a class="toc-module-link" href="m63684.html"><span class="toc-sec-num">16.1</span><span>不完全信息与信息不对称问题</span></a></li><li><a class="toc-module-link active" href="m63685.html"><span class="toc-sec-num">16.2</span><span>保险与不完全信息</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 17 章 金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63860.html"><span class="toc-sec-num">17.0</span><span>金融市场导论</span></a></li><li><a class="toc-module-link" href="m63861.html"><span class="toc-sec-num">17.1</span><span>企业如何筹集金融资本</span></a></li><li><a class="toc-module-link" href="m63862.html"><span class="toc-sec-num">17.2</span><span>家庭如何供给金融资本</span></a></li><li><a class="toc-module-link" href="m63863.html"><span class="toc-sec-num">17.3</span><span>如何积累个人财富</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 18 章 公共经济</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63901.html"><span class="toc-sec-num">18.0</span><span>公共经济导论</span></a></li><li><a class="toc-module-link" href="m63903.html"><span class="toc-sec-num">18.1</span><span>选民参与与选举成本</span></a></li><li><a class="toc-module-link" href="m63902.html"><span class="toc-sec-num">18.2</span><span>特殊利益政治</span></a></li><li><a class="toc-module-link" href="m63898.html"><span class="toc-sec-num">18.3</span><span>民主政体的缺陷</span></a></li></ul></details><div class="toc-part-label">宏观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 19 章 宏观经济学视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63717.html"><span class="toc-sec-num">19.0</span><span>宏观经济学视角导言</span></a></li><li><a class="toc-module-link" href="m63719.html"><span class="toc-sec-num">19.1</span><span>衡量经济规模：国内生产总值</span></a></li><li><a class="toc-module-link" href="m63724.html"><span class="toc-sec-num">19.2</span><span>将名义价值调整为实际价值</span></a></li><li><a class="toc-module-link" href="m63727.html"><span class="toc-sec-num">19.3</span><span>跨时期追踪实际 GDP</span></a></li><li><a class="toc-module-link" href="m63733.html"><span class="toc-sec-num">19.4</span><span>国别间的 GDP 比较</span></a></li><li><a class="toc-module-link" href="m63734.html"><span class="toc-sec-num">19.5</span><span>GDP 能在多大程度上衡量社会福祉</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 20 章 经济增长</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64104.html"><span class="toc-sec-num">20.0</span><span>经济增长导言</span></a></li><li><a class="toc-module-link" href="m64111.html"><span class="toc-sec-num">20.1</span><span>经济增长是相对晚近的历史现象</span></a></li><li><a class="toc-module-link" href="m64108.html"><span class="toc-sec-num">20.2</span><span>劳动生产率与经济增长</span></a></li><li><a class="toc-module-link" href="m64112.html"><span class="toc-sec-num">20.3</span><span>经济增长的构成要素</span></a></li><li><a class="toc-module-link" href="m64102.html"><span class="toc-sec-num">20.4</span><span>经济趋同</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 21 章 失业</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64096.html"><span class="toc-sec-num">21.0</span><span>失业导言</span></a></li><li><a class="toc-module-link" href="m64100.html"><span class="toc-sec-num">21.1</span><span>经济学家如何定义和计算失业率</span></a></li><li><a class="toc-module-link" href="m64092.html"><span class="toc-sec-num">21.2</span><span>失业的演变规律与分布特征</span></a></li><li><a class="toc-module-link" href="m64090.html"><span class="toc-sec-num">21.3</span><span>短期内引发失业变动的原因</span></a></li><li><a class="toc-module-link" href="m64098.html"><span class="toc-sec-num">21.4</span><span>长期内引发失业变动的原因</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 22 章 通货膨胀</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64150.html"><span class="toc-sec-num">22.0</span><span>通货膨胀简介</span></a></li><li><a class="toc-module-link" href="m64146.html"><span class="toc-sec-num">22.1</span><span>追踪通货膨胀</span></a></li><li><a class="toc-module-link" href="m64154.html"><span class="toc-sec-num">22.2</span><span>如何衡量生活成本的变化</span></a></li><li><a class="toc-module-link" href="m64156.html"><span class="toc-sec-num">22.3</span><span>美国及其他国家的通货膨胀经历</span></a></li><li><a class="toc-module-link" href="m64139.html"><span class="toc-sec-num">22.4</span><span>关于通货膨胀的困惑</span></a></li><li><a class="toc-module-link" href="m64138.html"><span class="toc-sec-num">22.5</span><span>指数化及其局限性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 23 章 国际贸易与资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64021.html"><span class="toc-sec-num">23.0</span><span>国际贸易与资本流动简介</span></a></li><li><a class="toc-module-link" href="m64147.html"><span class="toc-sec-num">23.1</span><span>衡量贸易余额</span></a></li><li><a class="toc-module-link" href="m64152.html"><span class="toc-sec-num">23.2</span><span>历史与国际视角下的贸易余额</span></a></li><li><a class="toc-module-link" href="m64155.html"><span class="toc-sec-num">23.3</span><span>贸易余额与金融资本流动</span></a></li><li><a class="toc-module-link" href="m64157.html"><span class="toc-sec-num">23.4</span><span>国民储蓄与投资恒等式</span></a></li><li><a class="toc-module-link" href="m64158.html"><span class="toc-sec-num">23.5</span><span>贸易逆差与顺差的利与弊</span></a></li><li><a class="toc-module-link" href="m64159.html"><span class="toc-sec-num">23.6</span><span>贸易水平与贸易余额的区别</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 24 章 总需求—总供给模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63805.html"><span class="toc-sec-num">24.0</span><span>总供给—总需求模型导言</span></a></li><li><a class="toc-module-link" href="m63812.html"><span class="toc-sec-num">24.1</span><span>需求与供给的宏观经济学视角</span></a></li><li><a class="toc-module-link" href="m63807.html"><span class="toc-sec-num">24.2</span><span>构建总需求与总供给模型</span></a></li><li><a class="toc-module-link" href="m63808.html"><span class="toc-sec-num">24.3</span><span>总供给的移动</span></a></li><li><a class="toc-module-link" href="m63809.html"><span class="toc-sec-num">24.4</span><span>总需求的移动</span></a></li><li><a class="toc-module-link" href="m63810.html"><span class="toc-sec-num">24.5</span><span>AD/AS 模型如何纳入经济增长、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63811.html"><span class="toc-sec-num">24.6</span><span>AD/AS 模型中的凯恩斯定律与萨伊定律</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 25 章 凯恩斯主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63849.html"><span class="toc-sec-num">25.0</span><span>凯恩斯主义视角导言</span></a></li><li><a class="toc-module-link" href="m63850.html"><span class="toc-sec-num">25.1</span><span>凯恩斯主义分析中的总需求</span></a></li><li><a class="toc-module-link" href="m63851.html"><span class="toc-sec-num">25.2</span><span>凯恩斯主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63852.html"><span class="toc-sec-num">25.3</span><span>菲利普斯曲线</span></a></li><li><a class="toc-module-link" href="m63853.html"><span class="toc-sec-num">25.4</span><span>凯恩斯主义关于市场力量的观点</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 26 章 新古典主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63798.html"><span class="toc-sec-num">26.0</span><span>新古典主义视角导言</span></a></li><li><a class="toc-module-link" href="m63802.html"><span class="toc-sec-num">26.1</span><span>新古典主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63803.html"><span class="toc-sec-num">26.2</span><span>新古典主义视角的政策含义</span></a></li><li><a class="toc-module-link" href="m63804.html"><span class="toc-sec-num">26.3</span><span>平衡凯恩斯主义模型与新古典主义模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 27 章 货币与银行</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63710.html"><span class="toc-sec-num">27.0</span><span>货币与银行导言</span></a></li><li><a class="toc-module-link" href="m63711.html"><span class="toc-sec-num">27.1</span><span>根据职能定义货币</span></a></li><li><a class="toc-module-link" href="m63712.html"><span class="toc-sec-num">27.2</span><span>货币的度量：通货、M1 与 M2</span></a></li><li><a class="toc-module-link" href="m63713.html"><span class="toc-sec-num">27.3</span><span>银行的作用</span></a></li><li><a class="toc-module-link" href="m63714.html"><span class="toc-sec-num">27.4</span><span>银行如何创造货币</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 28 章 货币政策与银行监管</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63716.html"><span class="toc-sec-num">28.0</span><span>货币政策与银行监管导言</span></a></li><li><a class="toc-module-link" href="m63726.html"><span class="toc-sec-num">28.1</span><span>联邦储备银行体系与中央银行</span></a></li><li><a class="toc-module-link" href="m63945.html"><span class="toc-sec-num">28.2</span><span>银行监管</span></a></li><li><a class="toc-module-link" href="m63944.html"><span class="toc-sec-num">28.3</span><span>中央银行如何执行货币政策</span></a></li><li><a class="toc-module-link" href="m63941.html"><span class="toc-sec-num">28.4</span><span>货币政策与经济结果</span></a></li><li><a class="toc-module-link" href="m63943.html"><span class="toc-sec-num">28.5</span><span>货币政策的陷阱</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 29 章 汇率与国际资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64190.html"><span class="toc-sec-num">29.0</span><span>汇率与国际资本流动导言</span></a></li><li><a class="toc-module-link" href="m64200.html"><span class="toc-sec-num">29.1</span><span>外汇市场的运作机制</span></a></li><li><a class="toc-module-link" href="m64192.html"><span class="toc-sec-num">29.2</span><span>外汇市场中的需求与供给变动</span></a></li><li><a class="toc-module-link" href="m64196.html"><span class="toc-sec-num">29.3</span><span>汇率的宏观经济效应</span></a></li><li><a class="toc-module-link" href="m64198.html"><span class="toc-sec-num">29.4</span><span>汇率政策</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 30 章 政府预算与财政政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63969.html"><span class="toc-sec-num">30.0</span><span>政府预算与财政政策导言</span></a></li><li><a class="toc-module-link" href="m63970.html"><span class="toc-sec-num">30.1</span><span>政府支出</span></a></li><li><a class="toc-module-link" href="m63971.html"><span class="toc-sec-num">30.2</span><span>税收</span></a></li><li><a class="toc-module-link" href="m63972.html"><span class="toc-sec-num">30.3</span><span>联邦赤字与国家债务</span></a></li><li><a class="toc-module-link" href="m63973.html"><span class="toc-sec-num">30.4</span><span>运用财政政策应对衰退、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63974.html"><span class="toc-sec-num">30.5</span><span>自动稳定器</span></a></li><li><a class="toc-module-link" href="m63975.html"><span class="toc-sec-num">30.6</span><span>相机抉择财政政策的现实难题</span></a></li><li><a class="toc-module-link" href="m63976.html"><span class="toc-sec-num">30.7</span><span>平衡预算之争</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 31 章 政府借贷的影响</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64113.html"><span class="toc-sec-num">31.0</span><span>政府借贷的影响导言</span></a></li><li><a class="toc-module-link" href="m64118.html"><span class="toc-sec-num">31.1</span><span>政府借贷如何影响投资与贸易余额</span></a></li><li><a class="toc-module-link" href="m64121.html"><span class="toc-sec-num">31.2</span><span>财政政策与贸易余额</span></a></li><li><a class="toc-module-link" href="m64114.html"><span class="toc-sec-num">31.3</span><span>政府借贷如何影响私人储蓄</span></a></li><li><a class="toc-module-link" href="m64137.html"><span class="toc-sec-num">31.4</span><span>财政政策、投资与经济增长</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 32 章 世界各国的宏观经济政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64022.html"><span class="toc-sec-num">32.0</span><span>世界各国的宏观经济政策导言</span></a></li><li><a class="toc-module-link" href="m64130.html"><span class="toc-sec-num">32.1</span><span>世界各国与经济体的多样性</span></a></li><li><a class="toc-module-link" href="m64133.html"><span class="toc-sec-num">32.2</span><span>提高各国的生活水平</span></a></li><li><a class="toc-module-link" href="m64135.html"><span class="toc-sec-num">32.3</span><span>世界各国失业的成因</span></a></li><li><a class="toc-module-link" href="m64124.html"><span class="toc-sec-num">32.4</span><span>不同国家和地区通货膨胀的成因</span></a></li><li><a class="toc-module-link" href="m64126.html"><span class="toc-sec-num">32.5</span><span>贸易余额问题</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 33 章 国际贸易</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63822.html"><span class="toc-sec-num">33.0</span><span>国际贸易简介</span></a></li><li><a class="toc-module-link" href="m63823.html"><span class="toc-sec-num">33.1</span><span>绝对优势与比较优势</span></a></li><li><a class="toc-module-link" href="m63824.html"><span class="toc-sec-num">33.2</span><span>当一国在所有商品上都拥有绝对优势时会发生什么</span></a></li><li><a class="toc-module-link" href="m63825.html"><span class="toc-sec-num">33.3</span><span>相似经济体之间的产业内贸易</span></a></li><li><a class="toc-module-link" href="m63826.html"><span class="toc-sec-num">33.4</span><span>削减国际贸易壁垒的益处</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 34 章 全球化与保护主义</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63827.html"><span class="toc-sec-num">34.0</span><span>全球化与保护主义简介</span></a></li><li><a class="toc-module-link" href="m63829.html"><span class="toc-sec-num">34.1</span><span>贸易保护主义：消费者对生产者的间接补贴</span></a></li><li><a class="toc-module-link" href="m63831.html"><span class="toc-sec-num">34.2</span><span>国际贸易对就业、工资和工作条件的影响</span></a></li><li><a class="toc-module-link" href="m63833.html"><span class="toc-sec-num">34.3</span><span>支持限制进口的论点</span></a></li><li><a class="toc-module-link" href="m63834.html"><span class="toc-sec-num">34.4</span><span>政府如何在全球、区域和国家层面制定贸易政策</span></a></li><li><a class="toc-module-link" href="m63835.html"><span class="toc-sec-num">34.5</span><span>贸易政策的权衡取舍</span></a></li></ul></details><div class="toc-part-label">附录</div><details class="toc-chapter"><summary class="toc-chapter-summary">附录 A：经济学原理中的数学应用</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63990.html"><span class="toc-sec-num">App A</span><span>经济学原理中的数学应用</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 B：无差异曲线</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63992.html"><span class="toc-sec-num">App B</span><span>无差异曲线</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 C：贴现现值</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63993.html"><span class="toc-sec-num">App C</span><span>贴现现值</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 D：支出—产出模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64270.html"><span class="toc-sec-num">App D</span><span>支出—产出模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 E：有限准备金环境下公开市场操作如何影响资产负债表</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m00001.html"><span class="toc-sec-num">App E</span><span>有限准备金环境下公开市场操作如何影响资产负债表</span></a></li></ul></details></aside>
+    <main class="main-content">
+      <div class="article-container">
+        <article><header class="module-header"><div class="module-kicker"><span>微观经济学 · 第 16 章 信息、风险与保险 · § 16.2</span> <span class="status-pill status-pill-zh">简体中文译本</span></div><h1 class="module-title">保险与不完全信息</h1><p class="module-subtitle-en">Insurance and Imperfect Information</p></header><div class="bilingual-header-bar"><div>简体中文译文</div><div>OpenStax English Original</div></div><div class="article-body"><div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>学习目标</span></div><div class="callout-body">
+<p>学完本节后，你将能够：</p>
+<ul>
+<li>解释保险的运作机制</li>
+<li>识别并评估各类政府保险与社会保险形式</li>
+<li>探讨道德风险和逆向选择引发的问题</li>
+<li>分析政府监管对保险业的影响</li>
+</ul>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>Learning Objectives</span></div><div class="callout-body">
+<p>By the end of this section, you will be able to:</p>
+<ul>
+<li>Explain how insurance works</li>
+<li>Identify and evaluate various forms of government and social insurance</li>
+<li>Discuss the problems caused by moral hazard and adverse selection</li>
+<li>Analyze the impact of government regulation of insurance</li>
+</ul>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p><span class="term" data-en="insurance">保险（insurance）</span>是家庭和企业用来防止单一事件造成重大财务损失的一种机制。一般而言，投保的家庭或企业需要定期缴纳称为<span class="term" data-en="premiums">保险费（premiums）</span>的费用。保险公司根据某一投保群体中特定事件发生的概率来厘定保险费；当群体中的成员遭遇保单承保的特定不利事件时，便可从这一资金池中获得赔付。</p>
+</div><div class="col-en"><p><span class="term" data-en="insurance">Insurance</span> is a method that households and firms use to prevent any single event from having a significant detrimental financial effect. Generally, households or firms with insurance make regular payments, called <span class="term" data-en="premiums">premiums</span>. The insurance company prices these premiums based on the probability of certain events occurring among a pool of people. Members of the group who then suffer a specified bad experience receive payments from this pool of money.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>许多人同时拥有多种保险：医疗保险在就医时支付医疗费用；汽车保险在发生交通事故时赔付损失；房屋保险或租客保险对财物失窃或火灾损毁予以赔偿；人寿保险则在被保险人去世时向其家属支付赔偿金。<a href="#Table_16_01">表 16.1</a> 列举了若干常见的保险市场。</p>
+</div><div class="col-en"><p>Many people have several kinds of insurance: health insurance that pays when they receive medical care; car insurance that pays if their car is in an automobile accident; house or renter’s insurance that pays for stolen possessions or items damaged by fire; and life insurance, which pays for the family if the insured individual dies. <a href="#Table_16_01">Table 16.1</a> lists a set of insurance markets.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><div class="table-scroll"><table id="Table_16_01">
+<caption><strong>表 16.1 部分保险市场</strong></caption>
+<thead>
+<tr><th>保险类型</th><th>由谁付费？</th><th>在何种情况下理赔？</th></tr>
+</thead>
+<tbody>
+<tr><td>医疗保险</td><td>雇主与个人</td><td>发生医疗费用时</td></tr>
+<tr><td>人寿保险</td><td>雇主与个人</td><td>投保人身故时</td></tr>
+<tr><td>汽车保险</td><td>个人</td><td>车辆受损、被盗或造成他人损害时</td></tr>
+<tr><td>财产与房主保险</td><td>房主与租客</td><td>住宅受损或遭入室盗窃时</td></tr>
+<tr><td>责任保险</td><td>企业与个人</td><td>发生你须承担部分责任的伤害事故时</td></tr>
+<tr><td>职业过失保险</td><td>医生、律师及其他专业人士</td><td>因服务质量欠佳而给他人造成损害时</td></tr>
+</tbody>
+</table></div>
+</div><div class="col-en"><div class="table-scroll"><table id="Table_16_01">
+<caption><strong>Table 16.1 Some Insurance Markets</strong></caption>
+<thead>
+<tr><th>Type of Insurance</th><th>Who Pays for It?</th><th>It Pays Out When . . .</th></tr>
+</thead>
+<tbody>
+<tr><td>Health insurance</td><td>Employers and individuals</td><td>Medical expenses are incurred</td></tr>
+<tr><td>Life insurance</td><td>Employers and individuals</td><td>Policyholder dies</td></tr>
+<tr><td>Automobile insurance</td><td>Individuals</td><td>Car is damaged, stolen, or causes damage to others</td></tr>
+<tr><td>Property and homeowner’s insurance</td><td>Homeowners and renters</td><td>Dwelling is damaged or burglarized</td></tr>
+<tr><td>Liability insurance</td><td>Firms and individuals</td><td>An injury occurs for which you are partly responsible</td></tr>
+<tr><td>Malpractice insurance</td><td>Doctors, lawyers, and other professionals</td><td>A poor quality of service is provided that causes harm to others</td></tr>
+</tbody>
+</table></div>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>所有保险都在显性层面和更深层次上涉及不完全信息。在显性层面上，我们无法确切预测未来事件。例如，我们不可能确切知道明年谁会遭遇车祸、生病、去世或家中失窃。在更深层次上，不完全信息还体现在难以评估特定个体遭遇风险的概率。保险公司很难准确估算某位来自纽约市的 20 岁男性驾驶人发生事故的风险，因为即便在这一群体内部，不同驾驶人的安全驾驶程度也各不相同。因此，不利事件的发生，既源于个人特征与行为选择所决定的风险高低，也取决于现实中好运或厄运的随机降临。</p>
+</div><div class="col-en"><p>All insurance involves imperfect information in both an obvious way and in a deeper way. At an obvious level, we cannot predict future events with certainty. For example, we cannot know with certainty who will have a car accident, become ill, die, or have his home robbed in the next year. Imperfect information also applies to estimating the risk that something will happen to any individual. It is difficult for an insurance company to estimate the risk that, say, a particular 20-year-old male driver from New York City will have an accident, because even within that group, some drivers will drive more safely than others. Thus, adverse events occur out of a combination of people’s characteristics and choices that make the risks higher or lower and then the good or bad luck of what actually happens.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idp66307904">保险如何运作</h2>
+</div><div class="col-en"><h2 id="fs-idp66307904">How Insurance Works</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>我们可以用一个简化的汽车保险例子来说明保险的运作原理。假设将 100 名驾驶人分为三组：在某一年中，有 60 人只遇到轻微的车门刮擦或漆面磕碰，每人损失 100 美元；另有 30 人发生中等程度的交通事故，平均每人损失 1,000 美元；还有 10 人发生严重交通事故，每人损失 15,000 美元。暂且假定在每年年初，保险公司无法区分哪些驾驶人属于低风险、中风险或高风险群体。这 100 名驾驶人因交通事故产生的总损失为 186,000 美元，计算如下：</p>
+</div><div class="col-en"><p>A simplified example of automobile insurance might work this way. Suppose we divide a group of 100 drivers into three groups. In a given year, 60 of those people have only a few door dings or chipped paint, which costs $100 each. Another 30 of the drivers have medium-sized accidents that cost an average of $1,000 in damages, and 10 of the drivers have large accidents that cost $15,000 in damages. For the moment, let’s imagine that at the beginning of any year, there is no way of identifying the drivers who are low-risk, medium-risk, or high-risk. The total damage incurred by car accidents in this group of 100 drivers will be $186,000, that is:</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p><span id="fs-idm39038160" class="anchor-target"></span></p>
+</div><div class="col-en"><p><span id="fs-idm39038160" class="anchor-target"></span></p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable rowspacing="0.25em" columnalign="right left" columnspacing="0em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mtext>总损失</mtext></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><mo stretchy="false">(</mo><mn>60</mn><mo>×</mo><mi mathvariant="normal">$</mi><mn>100</mn><mo stretchy="false">)</mo><mo>+</mo><mo stretchy="false">(</mo><mn>30</mn><mo>×</mo><mi mathvariant="normal">$</mi><mn>1,000</mn><mo stretchy="false">)</mo><mo>+</mo><mo stretchy="false">(</mo><mn>10</mn><mo>×</mo><mi mathvariant="normal">$</mi><mn>15,000</mn><mo stretchy="false">)</mo></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><mi mathvariant="normal">$</mi><mn>6,000</mn><mo>+</mo><mi mathvariant="normal">$</mi><mn>30,000</mn><mo>+</mo><mi mathvariant="normal">$</mi><mn>150,000</mn></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><mi mathvariant="normal">$</mi><mn>186,000</mn></mrow></mstyle></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}
+\text{总损失} &amp;= (60 \times \$100) + (30 \times \$1{,}000) + (10 \times \$15{,}000) \\
+&amp;= \$6{,}000 + \$30{,}000 + \$150{,}000 \\
+&amp;= \$186{,}000
+\end{aligned}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:4.2em;vertical-align:-1.85em;"></span><span class="mord"><span class="mtable"><span class="col-align-r"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.35em;"><span style="top:-4.51em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord cjk_fallback">总损失</span></span></span></span><span style="top:-3.01em;"><span class="pstrut" style="height:3em;"></span><span class="mord"></span></span><span style="top:-1.51em;"><span class="pstrut" style="height:3em;"></span><span class="mord"></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.85em;"><span></span></span></span></span></span><span class="col-align-l"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.35em;"><span style="top:-4.51em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mopen">(</span><span class="mord">60</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">$100</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mopen">(</span><span class="mord">30</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">$1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">000</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mopen">(</span><span class="mord">10</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">$15</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">000</span><span class="mclose">)</span></span></span><span style="top:-3.01em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">$6</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">000</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">$30</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">000</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">$150</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">000</span></span></span><span style="top:-1.51em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord">$186</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">000</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.85em;"><span></span></span></span></span></span></span></span></span></span></span></span></div>
+</div><div class="col-en"><div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable rowspacing="0.25em" columnalign="right left" columnspacing="0em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mtext>Total damage</mtext></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><mtext>(60 </mtext><mo>×</mo><mtext> $100) + (30 </mtext><mo>×</mo><mtext> $1,000) + (10 </mtext><mo>×</mo><mtext> $15,000)</mtext></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><mtext>$6,000 + $30,000 + $150,000</mtext></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><mtext>$186,000</mtext></mrow></mstyle></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{aligned}
+\text{Total damage} &amp;= \text{(60 } \times \text{ \$100) + (30 } \times \text{ \$1,000) + (10 } \times \text{ \$15,000)} \\
+&amp;= \text{\$6,000 + \$30,000 + \$150,000} \\
+&amp;= \text{\$186,000}
+\end{aligned}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:4.2em;vertical-align:-1.85em;"></span><span class="mord"><span class="mtable"><span class="col-align-r"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.35em;"><span style="top:-4.51em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">Total damage</span></span></span></span><span style="top:-3.01em;"><span class="pstrut" style="height:3em;"></span><span class="mord"></span></span><span style="top:-1.51em;"><span class="pstrut" style="height:3em;"></span><span class="mord"></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.85em;"><span></span></span></span></span></span><span class="col-align-l"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:2.35em;"><span style="top:-4.51em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord text"><span class="mord">(60 </span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord"> $100) + (30 </span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord"> $1,000) + (10 </span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord"> $15,000)</span></span></span></span><span style="top:-3.01em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord text"><span class="mord">$6,000 + $30,000 + $150,000</span></span></span></span><span style="top:-1.51em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mord text"><span class="mord">$186,000</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.85em;"><span></span></span></span></span></span></span></span></span></span></span></span></div>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>如果这 100 名驾驶人每人每年缴纳 1,860 美元的保险费，保险公司就能筹集到 186,000 美元，刚好足以覆盖当年发生的全部事故损失。</p>
+</div><div class="col-en"><p>If each of the 100 drivers pays a $1,860 premium each year, the insurance company will collect the $186,000 that is needed to cover the costs of the accidents that occur.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>由于保险公司拥有庞大的客户群体，它们能够与医疗机构和其他服务提供方协商获得低于个人议价水平的收费标准。这既提升了消费者参保所获得的福利，也为保险公司在理赔时节省了开支。</p>
+</div><div class="col-en"><p>Since insurance companies have such a large number of clients, they are able to negotiate with health care and other service providers for lower rates than the individual would be able to get, thus increasing the benefit to consumers of becoming insured and saving the insurance company itself money when it pays out claims.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>如<a href="#CNX_Econ_C16_001">图 16.2</a> 所示，保险公司的收入来源于保险费和投资收益。投资收益来自保险公司将过往收取但尚未用于理赔的资金（即准备金）进行投资所获得的回报。保险公司通常将这些资金投资于安全性较高、流动性较强（易于变现）的资产，以便在重大灾害来袭时能够迅速动用资金进行赔付。</p>
+</div><div class="col-en"><p>Insurance companies receive income, as <a href="#CNX_Econ_C16_001">Figure 16.2</a> shows, from insurance premiums and investment income. The companies derive income from investing the funds that insurance companies received in the past but did not pay out as insurance claims in prior years. The insurance company receives a rate of return from investing these funds or reserves. The companies typically invest in fairly safe, liquid (easy to convert into cash) investments, as the insurance companies need to be able to readily access these funds when a major disaster strikes.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><figure id="CNX_Econ_C16_001"><img src="media/CNX_Econ3e_C16_001.jpg" class="figure-img" loading="lazy" alt="示意图展示来自客户的保险费和投资收益流入保险公司，保险公司再将资金用于向客户理赔、支付运营费用以及形成利润或亏损。"><figcaption><strong>图 16.2 保险公司的资金流向：流入与流出</strong> 资金通过保险费和投资收益流入保险公司，并通过理赔支出和运营费用流出。</figcaption><div class="figure-legend"><strong>图内标注对照：</strong>左侧 Money In（资金流入）：Premiums from customers（来自客户的保险费）、Investment income（投资收益）；中间方框 Insurance company（保险公司）；右侧 Money Out（资金流出）：Payments to customers（向客户的赔付支出）、Expenses（运营费用）、Profits or losses（利润或亏损）。</div></figure>
+</div><div class="col-en"><figure id="CNX_Econ_C16_001"><img src="media/CNX_Econ3e_C16_001.jpg" class="figure-img" loading="lazy" alt="The illustration shows that premiums from customers and investment income goes to insurance companies, and insurance companies then produce payments to customers, expenses, profits or losses."><figcaption><strong>Figure 16.2 An Insurance Company: What Comes In, What Goes Out</strong> Money flows into an insurance company through premiums and investments and out through the payment of claims and operating expenses.</figcaption></figure>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idm61908000">政府保险与社会保险</h2>
+</div><div class="col-en"><h2 id="fs-idm61908000">Government and Social Insurance</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>美国联邦政府和各州政府运营着多项保险项目。其中一些项目在形式上非常类似<span class="term" data-en="private insurance">私人保险（private insurance）</span>，即群体成员持续向某一基金缴费，遭受不利事件的成员则从该基金领取赔付；另一些项目同样提供风险保障，但并未设立专门的独立基金。以下列举若干实例：</p>
+</div><div class="col-en"><p>Federal and state governments run a number of insurance programs. Some of the programs look much like <span class="term" data-en="private insurance">private insurance</span>, in the sense that the members of a group make steady payments into a fund, and those in the group who suffer an adverse experience receive payments. Other programs protect against risk, but without an explicit fund set up. Following are some examples.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><ul>
+<li><span class="term" data-en="unemployment insurance">失业保险（unemployment insurance）</span>：美国各州的雇主均须缴纳一笔小额失业保险费，汇入专项基金，用于向失业且尚未找到新工作的劳动者发放一段时期（通常最长为六个月）的救济金。</li>
+<li><span class="term" data-en="pension insurance">养老金保险（pension insurance）</span>：法律规定，向退休员工提供企业养老金的雇主必须将其计提的养老金中的一小部分缴纳给养老金福利担保公司（Pension Benefit Guarantee Corporation，PBGC）；若企业破产无力兑现所承诺的养老金，该机构将至少向员工支付部分养老金待遇。</li>
+<li><span class="term" data-en="deposit insurance">存款保险（deposit insurance）</span>：法律要求银行将其存款总额的一小部分缴纳给联邦存款保险公司（FDIC），汇入专项基金；一旦银行破产倒闭，该基金将向储户赔付最高 250,000 美元的银行存款（该上限于 2008 年从 100,000 美元提高至 250,000 美元）。</li>
+<li><span class="term" data-en="workman’s compensation insurance">工伤赔偿保险（workman’s compensation insurance）</span>：法律规定雇主须按其支付工资总额的一定小比例缴费，汇入通常由州级管理的基金，用于向因工受伤的劳动者发放赔偿金。</li>
+<li><span class="term" data-en="retirement insurance">养老保险（retirement insurance）</span>：所有劳动者均须按收入的一定比例缴纳社会保障计划（Social Security）和联邦医疗保险（Medicare）税费，从而为老年人提供收入保障和医疗保障。从严格字面意义上说，社会保障计划和联邦医疗保险并非传统“保险”，因为当前缴费者尚不符合领取待遇的条件。但它们在运作机制上与保险相似：个人在今天定期缴费，以换取未来发生特定事件（步入老年或年老生病）时的保障待遇。此类项目统称为“社会保险”（social insurance）。</li>
+</ul>
+</div><div class="col-en"><ul>
+<li><span class="term" data-en="unemployment insurance">Unemployment insurance</span>: Employers in every state pay a small amount for unemployment insurance, which goes into a fund to pay benefits to workers who lose their jobs and do not find new jobs, for a period of time, usually up to six months.</li>
+<li><span class="term" data-en="pension insurance">Pension insurance</span>: Employers that offer pensions to their retired employees are required by law to pay a small fraction of what they are setting aside for pensions to the Pension Benefit Guarantee Corporation, which pays at least some pension benefits to workers if a company goes bankrupt and cannot pay the pensions it has promised.</li>
+<li><span class="term" data-en="deposit insurance">Deposit insurance</span>: Banks are required by law to pay a small fraction of their deposits to the Federal Deposit Insurance Corporation, which goes into a fund that pays depositors the value of their bank deposits up to $250,000 (the amount was raised from $100,000 to $250,000 in 2008) if the bank should go bankrupt.</li>
+<li><span class="term" data-en="workman’s compensation insurance">Workman’s compensation insurance</span>: Employers are required by law to pay a small percentage of the salaries that they pay into funds, typically run at the state level, that pay benefits to workers who suffer an injury on the job.</li>
+<li><span class="term" data-en="retirement insurance">Retirement insurance</span>: All workers pay a percentage of their income into Social Security and into Medicare, which then provides income and health care benefits to the elderly. Social Security and Medicare are not literally “insurance” in the sense that those currently contributing to the fund are not eligible for benefits. They function like insurance, however, in the sense that individuals make regular payments into the programs today in exchange for benefits they will receive in the case of a later event—either becoming old or becoming sick when old. A name for such programs is “social insurance.”</li>
+</ul>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>除理赔支出外，保险公司的另一项主要成本是企业运营成本，包括雇佣员工、管理账户和处理理赔申请所产生的行政管理费用。对于大多数保险公司而言，流入的保险费和流出的理赔额远大于投资收益或行政管理费用。</p>
+</div><div class="col-en"><p>The major additional costs to insurance companies, other than the payment of claims, are the costs of running a business: the administrative costs of hiring workers, administering accounts, and processing insurance claims. For most insurance companies, the insurance premiums coming in and the claims payments going out are much larger than the amounts earned by investing money or the administrative costs.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>因此，尽管准备金投资收益、行政管理费用以及不同风险群体等因素使整体情况变得复杂，保险业的一条基本规律仍然必然成立：从长期来看，投保人平均缴纳的保险费必须能够覆盖：（1）投保人的平均理赔金额，（2）公司的运营成本，以及（3）为公司留出一定的利润空间。</p>
+</div><div class="col-en"><p>Thus, while factors like investment income earned on reserves, administrative costs, and groups with different risks complicate the overall picture, a fundamental law of insurance must hold true: The average person’s payments into insurance over time must cover 1) the average person’s claims, 2) the costs of running the company, and 3) leave room for the firm’s profits.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idp8235808">风险群体与精算公平</h2>
+</div><div class="col-en"><h2 id="fs-idp8235808">Risk Groups and Actuarial Fairness</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>并非所有购买保险的人都面临相同的风险。由于遗传因素或个人生活习惯，有些人更容易罹患某些疾病；有些人居住的区域，汽车失窃或入室盗窃的概率可能高于其他地区；有些驾驶人则比其他人驾驶得更安全。我们可以将<span class="term" data-en="risk group">风险群体（risk group）</span>定义为面临大致相同不利事件发生概率的一组人群。</p>
+</div><div class="col-en"><p>Not all of those who purchase insurance face the same risks. Some people may be more likely, because of genetics or personal habits, to fall sick with certain diseases. Some people may live in an area where car theft or home robbery is more likely than in other areas. Some drivers are safer than others. A <span class="term" data-en="risk group">risk group</span> can be defined as a group that shares roughly the same risks of an adverse event occurring.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>保险公司通常会将投保人划分为不同的风险群体，并向低风险群体收取较低的保险费。如果不划分风险群体，低风险人群就不得不为高风险人群买单。在前面简化的汽车保险例子中，60 名驾驶人的损失极低（每人 100 美元），30 名驾驶人遭遇中等事故（每人 1,000 美元），10 名驾驶人发生严重事故（每人 15,000 美元）。如果这 100 名驾驶人全都缴纳相同的 1,860 美元保费，那么低损失群体实际上就是在为高损失群体付费。</p>
+</div><div class="col-en"><p>Insurance companies often classify people into risk groups, and charge lower premiums to those with lower risks. If people are not separated into risk groups, then those with low risk must pay for those with high risks. In the simple example of how car insurance works, 60 drivers had very low damage of $100 each, 30 drivers had medium-sized accidents that cost $1,000 each, and 10 of the drivers had large accidents that cost $15,000. If all 100 of these drivers pay the same $1,860, then those with low damages are in effect paying for those with high damages.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>如果能够按风险群体对驾驶人进行分类，保险公司就可以依据每个群体的预期损失来定价。例如，保险公司可以向看起来最安全的 60 名驾驶人每人收取 100 美元（即他们造成损失的平均值），向中等风险组每人收取 1,000 美元，向高风险组每人收取 15,000 美元。当某人缴纳的保险费水平恰好等于其所属风险群体中投保人平均获得的理赔金额时，该保险水平就被称为“精算公平”（actuarially fair）。</p>
+</div><div class="col-en"><p>If it is possible to classify drivers according to risk group, then the insurance company can charge each group according to its expected losses. For example, the insurance company might charge the 60 drivers who seem safest of all $100 apiece, which is the average value of the damages they cause. Then the intermediate group could pay $1,000 apiece and the high-cost group $15,000 each. When the level of insurance premiums that someone pays is equal to the amount that an average person in that risk group would collect in insurance payments, the level of insurance is said to be “actuarially fair.”</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>将人群划分为不同风险群体往往会引发争议。例如，如果某人去年发生过一次重大交通事故，保险公司应该将其归类为未来很可能再次发生类似事故的高风险驾驶人，还是归类为仅仅是运气极差的低风险驾驶人？驾驶人很可能会声称自己是低风险群体，今后理应缴纳较低的保险费；而保险公司则往往认为，从平均规律来看，发生过重大事故是高风险驾驶人的信号，因此会试图向其收取更高的保险费。接下来的两节将探讨保险市场中不完全信息引发的两大核心问题——道德风险与逆向选择。这两个问题都源于将投保人划归不同风险群体的尝试。</p>
+</div><div class="col-en"><p>Classifying people into risk groups can be controversial. For example, if someone had a major automobile accident last year, should the insurance company classify that person as a high-risk driver who is likely to have similar accidents in the future, or as a low-risk driver who was just extremely unlucky? The driver is likely to claim to be low-risk, and thus someone who should be in a risk group with those who pay low insurance premiums in the future. The insurance company is likely to believe that, on average, having a major accident is a signal of being a high-risk driver, and thus try to charge this driver higher insurance premiums. The next two sections discuss the two major problems of imperfect information in insurance markets—called moral hazard and adverse selection. Both problems arise from attempts to categorize those purchasing insurance into risk groups.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idm86729888">道德风险问题</h2>
+</div><div class="col-en"><h2 id="fs-idm86729888">The Moral Hazard Problem</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p><span class="term" data-en="moral hazard">道德风险（moral hazard）</span>指的是人们在拥有保险后，会比未投保时从事更具风险的行为。例如，如果你拥有报销看病费用的医疗保险，你可能就不太会注意采取预防措施来避免生病就医；如果你买了汽车保险，开车或停车时你可能就不太担心车身被刮蹭磕碰。再举一例：一家没有投保的企业可能会安装最高级别的防盗安保系统和消防喷淋系统，以防范盗窃和火灾；但一旦买了财产保险，同一家企业可能就只会安装最低标准的安保和消防设备。</p>
+</div><div class="col-en"><p><span class="term" data-en="moral hazard">Moral hazard</span> refers to the case when people engage in riskier behavior with insurance than they would if they did not have insurance. For example, if you have health insurance that covers the cost of visiting the doctor, you may be less likely to take precautions against catching an illness that might require a doctor’s visit. If you have car insurance, you will worry less about driving or parking your car in ways that make it more likely to get dented. In another example, a business without insurance might install absolute top-level security and fire sprinkler systems to guard against theft and fire. If it is insured, that same business might only install a minimum level of security and fire sprinkler systems.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>我们无法彻底消除道德风险，但保险公司有若干减轻其影响的方法。开展调查以防范保险欺诈，是遏制极端道德风险的手段之一。保险公司还可以对某些特定行为进行监督。回到上面的企业案例：如果企业安装了顶级安保和消防喷淋系统并每年接受一次检查，保险公司就可能为其提供更低的财产保险费率。</p>
+</div><div class="col-en"><p>We cannot eliminate moral hazard, but insurance companies have some ways of reducing its effect. Investigations to prevent insurance fraud are one way of reducing the extreme cases of moral hazard. Insurance companies can also monitor certain kinds of behavior. To return to the example from above, they might offer a business a lower rate on property insurance if the business installs a top-level security and fire sprinkler system and has those systems inspected once a year.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>另一种降低道德风险的办法是要求受损方承担一部分费用。例如，保险单通常会设置<span class="term" data-en="deductibles">免赔额（deductibles）</span>，即在保险公司开始赔付之前，投保人必须先行自掏腰包支付的一定金额。比如，汽车保险可能只赔付超过 500 美元的那部分损失。医疗保险保单则往往设有<span class="term" data-en="copayment">定额自付（copayment）</span>，要求投保人在每次接受服务时支付一笔小额费用，例如每次看医生须自付 20 美元，其余费用由保险公司承担。还有一种费用分担方式是<span class="term" data-en="coinsurance">共同保险（coinsurance）</span>，即由保险公司按一定比例承担费用。例如，房屋发生火灾后，保险公司可能承担 80% 的维修费用，房主则自行承担其余 20%。</p>
+</div><div class="col-en"><p>Another method to reduce moral hazard is to require the injured party to pay a share of the costs. For example, insurance policies often have <span class="term" data-en="deductibles">deductibles</span>, which is an amount that the insurance policyholder must pay out of their own pocket before the insurance coverage starts paying. For example, auto insurance might pay for all losses greater than $500. Health insurance policies often have a <span class="term" data-en="copayment">copayment</span>, in which the policyholder must pay a small amount. For example, a person might have to pay $20 for each doctor visit, and the insurance company would cover the rest. Another method of cost sharing is <span class="term" data-en="coinsurance">coinsurance</span>, which means that the insurance company covers a certain percentage of the cost. For example, insurance might pay for 80% of the costs of repairing a home after a fire, but the homeowner would pay the other 20%.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>所有这些费用分担形式都能抑制道德风险，因为投保人清楚自己在申请理赔时也必须自掏一部分腰包。这种机制的效果可能非常显著。一项著名研究发现，当人们在医疗保险中面临适度的免赔额和定额自付时，其医疗服务消费量比拥有全额保障、无需任何自付支出的人群少约三分之一，这很可能是因为免赔额和定额自付降低了道德风险水平。然而，那些消耗较少医疗服务的人群，其健康状况似乎并未出现任何差异。</p>
+</div><div class="col-en"><p>All of these forms of cost sharing discourage moral hazard, because people know that they will have to pay something out of their own pocket when they make an insurance claim. The effect can be powerful. One prominent study found that when people face moderate deductibles and copayments for their health insurance, they consume about one-third less in medical care than people who have complete insurance and do not pay anything out of pocket, presumably because deductibles and copayments reduce the level of moral hazard. However, those who consumed less health care did not seem to have any difference in health status.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>最后一种降低道德风险的方法（尤其适用于医疗保健领域），是将重点放在医疗服务提供方而非消费者的激励机制上。传统上，美国绝大多数医疗服务都是按照<span class="term" data-en="fee-for-service">按服务项目付费（fee-for-service）</span>模式提供的，即医疗服务提供者根据其提供的服务项目获得报酬，提供的服务越多，获得的报酬就越高。但在近十余年来，美国医疗服务的供给结构逐渐转向重视健康维护组织（HMO）。<span class="term" data-en="health maintenance organization (hmo)">健康维护组织（HMO，health maintenance organization）</span>是指提供医疗服务并按参保人数收取固定金额报酬的机构，而不论实际提供了多少项医疗服务。在这种制度下，有保险的患者虽有动机要求更多医疗服务，但只领取固定报酬的医疗服务提供方却有动机限制医疗服务数量，从而缓解道德风险问题——只要这种限制不会导致日后更严重的健康问题和更高的医疗成本。如今，许多医生的薪酬采用管理式医疗与按服务项目付费相结合的模式：按每位患者领取固定费用，同时对特定病症的治疗给予额外报酬。</p>
+</div><div class="col-en"><p>A final way of reducing moral hazard, which is especially applicable to health care, is to focus on healthcare incentives of providers rather than consumers. Traditionally, most health care in the United States has been provided on a <span class="term" data-en="fee-for-service">fee-for-service</span> basis, which means that medical care providers are paid for the services they provide and are paid more if they provide additional services. However, in the last decade or so, the structure of healthcare provision has shifted to an emphasis on health maintenance organizations (HMOs). A <span class="term" data-en="health maintenance organization (hmo)">health maintenance organization (HMO)</span> provides healthcare that receives a fixed amount per person enrolled in the plan—regardless of how many services are provided. In this case, a patient with insurance has an incentive to demand more care, but the healthcare provider, which is receiving only a fixed payment, has an incentive to reduce the moral hazard problem by limiting the quantity of care provided—as long as it will not lead to worse health problems and higher costs later. Today, many doctors are paid with some combination of managed care and fee-for-service; that is, a flat amount per patient, but with additional payments for the treatment of certain health conditions.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>不完全信息正是道德风险问题的根源。如果保险公司掌握关于风险的完全信息，它只需在被保险人每次从事更高风险行为时相应提高保费即可。但保险公司不可能全天候监控投保人所冒的一切风险，因此即使有各类审查与费用分担机制，道德风险仍将是一个长期存在的问题。</p>
+
+</div><div class="col-en"><p>Imperfect information is the cause of the moral hazard problem. If an insurance company had perfect information on risk, it could simply raise its premiums every time an insured party engages in riskier behavior. However, an insurance company cannot monitor all the risks that people take all the time and so, even with various checks and cost sharing, moral hazard will remain a problem.</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-link-it-up" data-callout="link-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">↗</span>延伸阅读</span></div><div class="callout-body">
+<p>访问该<a href="https://openstax.org/l/healtheconomics">网站</a>，阅读有关医疗保健与行为经济学之间关系的文章。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-link-it-up" data-callout="link-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">↗</span>Link It Up</span></div><div class="callout-body">
+<p>Visit this <a href="https://openstax.org/l/healtheconomics">website</a> to read about the relationship between health care and behavioral economics.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idm86950320">逆向选择问题</h2>
+</div><div class="col-en"><h2 id="fs-idm86950320">The Adverse Selection Problem</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p><span class="term" data-en="adverse selection">逆向选择（adverse selection）</span>是指保险购买者比保险公司更清楚自己究竟属于高风险还是低风险群体的问题。这给保险公司带来了信息不对称难题，因为高风险的买方往往倾向于购买更多保险，同时却不让保险公司知晓自身的较高风险。例如，购买医疗保险或人寿保险的人，对其家族病史的了解很可能远超保险公司即使耗费巨资调查所能掌握的程度；购买汽车保险的人可能心知肚明自己是尚未发生重大事故的高风险驾驶人，但保险公司很难搜集人们日常实际驾驶习惯的信息。</p>
+</div><div class="col-en"><p><span class="term" data-en="adverse selection">Adverse selection</span> refers to the problem in which insurance buyers have more information about whether they are high-risk or low-risk than the insurance company does. This creates an asymmetric information problem for the insurance company because buyers who are high-risk tend to want to buy more insurance, without letting the insurance company know about their higher risk. For example, someone purchasing health insurance or life insurance probably knows more about their family’s health history than an insurer can reasonably find out even with a costly investigation. Someone purchasing car insurance may know that they are a high-risk driver who has not yet had a major accident—but it is hard for the insurance company to collect information about how people actually drive.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>为了理解逆向选择如何拖垮整个保险市场，不妨回顾前面 100 名驾驶人购买汽车保险的例子：其中 60 名驾驶人损失极低（每人 100 美元），30 名驾驶人遭遇中等事故（每人 1,000 美元），10 名驾驶人发生严重事故（每人 15,000 美元），保险公司的理赔总额合计为 186,000 美元。设想保险公司虽然知道总损失规模，却无法识别谁是高风险、中风险或低风险驾驶人，而驾驶人自己则清楚所属的风险群体。由于保险公司与驾驶人之间存在信息不对称，保险公司很可能会将保费定为每人每年 1,860 美元，以覆盖平均损失（暂不计运营管理成本和利润）。结果，那些损失风险仅为 100 美元的低风险驾驶人很可能决定不买保险——毕竟，在预期损失只有 100 美元的情况下每年支付 1,860 美元保费毫无道理；面临 1,000 美元事故风险的中风险驾驶人也不会购买保险。最终，保险公司只能以 1,860 美元的价格将保单卖给平均每人理赔高达 15,000 美元的高风险驾驶人，从而蒙受巨额亏损。如果保险公司试图提高保费来弥补高风险群体的赔付损失，低风险和中风险人群就会更加望而却步，不愿投保。</p>
+</div><div class="col-en"><p>To understand how adverse selection can strangle an insurance market, recall the situation of 100 drivers who are buying automobile insurance, where 60 drivers had very low damages of $100 each, 30 drivers had medium-sized accidents that cost $1,000 each, and 10 of the drivers had large accidents that cost $15,000. That would equal $186,000 in total payouts by the insurance company. Imagine that, while the insurance company knows the overall size of the losses, it cannot identify the high-risk, medium-risk, and low-risk drivers. However, the drivers themselves know their risk groups. Since there is asymmetric information between the insurance company and the drivers, the insurance company would likely set the price of insurance at $1,860 per year, to cover the average loss (not including the cost of overhead and profit). The result is that those with low risks of only $100 will likely decide not to buy insurance; after all, it makes no sense for them to pay $1,860 per year when they are likely only to experience losses of $100. Those with medium risks of a $1,000 accident will not buy insurance either. Therefore, the insurance company ends up only selling insurance for $1,860 to high-risk drivers who will average $15,000 in claims apiece, and as a consequence, the insurance company ends up losing considerable money. If the insurance company tries to raise its premiums to cover the losses of those with high risks, then those with low or medium risks will be even more discouraged from buying insurance.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>面对这种逆向选择局面，保险公司可能会决定干脆退出该<span class="term" data-en="market">市场（market）</span>，不再出售此类保险。要让潜在买家能够获得保险，以下两种情况必居其一：第一，保险公司设法以一定准确度将投保人划分为不同风险群体并区别定价——这在实践中往往意味着保险公司会尽量拒绝向高风险人群出售保单；第二，强制低风险群体也必须购买保险，即便他们缴纳的保费高于其所属风险群体的精算公平水平。而“强制人们购买保险”这一思路，自然引出了政府法律法规对保险业的影响问题。</p>
+</div><div class="col-en"><p>Rather than face such a situation of adverse selection, the insurance company may decide not to sell insurance in this <span class="term" data-en="market">market</span> at all. If potential buyers are to receive insurance, then one of two things must happen. First, the insurance company might find some way of separating insurance buyers into risk groups with some degree of accuracy and charging them accordingly, which in practice often means that the insurance company tries not to sell insurance to those who may pose high risks. Another scenario is that those with low risks must buy insurance, even if they have to pay more than the actuarially fair amount for their risk group. The notion that people can be required to purchase insurance raises the issue of government laws and regulations that influence the insurance industry.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idm120325248">国际视野下的美国医疗保健</h2>
+</div><div class="col-en"><h2 id="fs-idm120325248">U.S. Health Care in an International Context</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>美国是全球唯一一个主要由私营企业支付并提供大部分医疗保险的高收入国家。加大政府在医疗保险供给中的参与力度，是应对道德风险和逆向选择问题的一种可行路径。</p>
+</div><div class="col-en"><p>The United States is the only high-income country in the world where private firms pay and provide for most health insurance. Greater government involvement in the provision of health insurance is one possible way of addressing moral hazard and adverse selection problems.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>医疗保险中的道德风险在于，一旦人们拥有保险，他们对医疗保健服务的需求量就会上升。在美国，私人医疗保险往往助推医疗服务需求不断攀升，而医疗服务提供方也乐于满足这种需求。<a href="#Table_16_02">表 16.2</a> 显示，按人均计算，美国的医疗保健支出远远高于其他国家。值得注意的是，尽管美国的医疗支出遥遥领先于其他国家，但以预期寿命和更低的儿童死亡率来衡量，美国的健康结果往往反而更差。不过，健康结果未必主要受医疗支出水平的影响。许多研究表明，一个国家的国民健康水平与饮食习惯、体育锻炼和遗传因素的关系，比与医疗支出的关系更为密切。这一事实进一步凸显出：美国在医疗保健上投入了巨额资金，却并未换来明显的健康收益提升。</p>
+</div><div class="col-en"><p>The moral hazard problem with health insurance is that when people have insurance, they will demand higher quantities of health care. In the United States, private healthcare insurance tends to encourage an ever-greater demand for healthcare services, which healthcare providers are happy to fulfill. <a href="#Table_16_02">Table 16.2</a> shows that on a per-person basis, U.S. healthcare spending towers above healthcare spending of other countries. Note that while healthcare expenditures in the United States are far higher than healthcare expenditures in other countries, the health outcomes in the United States, as measured by life expectancy and lower rates of childhood mortality, tend to be lower. Health outcomes, however, may not be significantly affected by healthcare expenditures. Many studies have shown that a country’s health is more closely related to diet, exercise, and genetic factors than to healthcare expenditure. This fact further emphasizes that the United States is spending very large amounts on medical care with little obvious health gain.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>在美国医疗保险市场中，缓解逆向选择问题的主要做法是通过工作单位按团体销售医疗保险，或在《平价医疗法案》框架下通过州政府主办的健康保险交易所进行销售。从保险公司的角度看，通过雇主出售团体保险，可以将未来患病风险高低不一的员工混合在一起，从而减轻保险公司唯恐只吸引到高风险人群的担忧。然而，许多小型企业并不为员工提供医疗保险，许多低薪工作也不包含医保福利。即便将美国政府面向老年人和贫困人口的全部医保项目都计算在内，2020 年仍有约 3,100 万美国人没有医疗保险。由政府主导的体系可以通过向全民提供至少最基本的医疗保险来彻底避免逆向选择问题；另一种选择则是强制要求所有美国人从某种渠道购买医疗保险，同时禁止保险机构以既往病史为由拒保。《患者保护与平价医疗法案》采取的正是后一种做法，我们将在本章后文加以讨论。</p>
+</div><div class="col-en"><p>In the U.S. health insurance market, the main way of solving this adverse selection problem is that health insurance is often sold through groups based on place of employment, or, under The Affordable Care Act, from a state government sponsored health exchange market. From an insurance company’s point of view, selling insurance through an employer mixes together a group of people—some with high risks of future health problems and some with lower risks—and thus reduces the insurance firm’s fear of attracting only those who have high risks. However, many small companies do not provide health insurance to their employees, and many lower-paying jobs do not include health insurance. Even after we take into account all U.S. government programs that provide health insurance for the elderly and people experiencing poverty, approximately 31 million Americans were without health insurance in 2020. While a government-controlled system can avoid the adverse selection problem entirely by providing at least basic health insurance for all, another option is to mandate that all Americans buy health insurance from some provider by preventing providers from denying individuals based on preexisting conditions. The Patient Protection and Affordable Care Act adopted this approach, which we will discuss later on in this chapter.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><div class="table-scroll"><table id="Table_16_02">
+<caption><strong>表 16.2 2020 年各国人均医疗支出、出生时预期寿命与婴儿死亡率比较</strong>（数据来源：2020 年 OECD 研究与《世界概况》）</caption>
+<thead>
+<tr><th>国家</th><th>人均医疗支出</th><th>出生时预期寿命（男性）</th><th>出生时预期寿命（女性）</th><th>婴儿死亡率（男女合计，每千名活产儿）</th></tr>
+</thead>
+<tbody>
+<tr><td>美国</td><td>$10,948</td><td>75.5</td><td>80.2</td><td>5.7</td></tr>
+<tr><td>德国</td><td>$6,731</td><td>79.0</td><td>83.7</td><td>3.2</td></tr>
+<tr><td>法国</td><td>$5,564</td><td>79.2</td><td>85.3</td><td>3.5</td></tr>
+<tr><td>加拿大</td><td>$5,370</td><td>80.0</td><td>84.2</td><td>4.4</td></tr>
+<tr><td>英国</td><td>$5,268</td><td>78.4</td><td>82.4</td><td>3.7</td></tr>
+</tbody>
+</table></div>
+</div><div class="col-en"><div class="table-scroll"><table id="Table_16_02">
+<caption><strong>Table 16.2 A Comparison of Health Care Spending per Person, Life Expectancy at Birth, and Infant Mortality, 2020</strong> (Source: 2020 OECD study and World Fact Book)</caption>
+<thead>
+<tr><th>Country</th><th>Health Care Spending per Person</th><th>Life Expectancy at Birth (Male)</th><th>Life Expectancy at Birth (Female)</th><th>Infant Mortality Rate (Male &amp; Female), per 1,000</th></tr>
+</thead>
+<tbody>
+<tr><td>United States</td><td>$10,948</td><td>75.5</td><td>80.2</td><td>5.7</td></tr>
+<tr><td>Germany</td><td>$6,731</td><td>79.0</td><td>83.7</td><td>3.2</td></tr>
+<tr><td>France</td><td>$5,564</td><td>79.2</td><td>85.3</td><td>3.5</td></tr>
+<tr><td>Canada</td><td>$5,370</td><td>80.0</td><td>84.2</td><td>4.4</td></tr>
+<tr><td>United Kingdom</td><td>$5,268</td><td>78.4</td><td>82.4</td><td>3.7</td></tr>
+</tbody>
+</table></div>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>在运行良好时，以私营部门为主导的美国医疗保险与医疗服务体系能够提供极高水准的诊疗服务，并源源不断地催生挽救生命的医学创新。然而，该体系在控制高昂成本以及为所有人提供基本医疗服务方面也步履维艰。与美国相比，其他国家的医疗成本更低、就医机会更公平且死亡率指标更优，但它们在提供快速就医渠道以及最前沿的尖端医疗技术方面往往面临挑战。真正的难题在于，如何构建一个在医疗质量、可及性与成本之间取得恰当平衡的医疗体系。</p>
+</div><div class="col-en"><p>At its best, the largely private U.S. system of health insurance and healthcare delivery provides an extraordinarily high quality of care, along with generating a seemingly endless parade of life-saving innovations. However, the system also struggles to control its high costs and to provide basic medical care to all. Compared to the United States, other countries have lower costs, more equal access, and better mortality outcomes, but they often struggle to provide rapid access to health care and to offer the near-miracles of the most up-to-date medical care. The challenge is a healthcare system that strikes the right balance between quality, access, and cost.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idp45613536">政府对保险业的监管</h2>
+</div><div class="col-en"><h2 id="fs-idp45613536">Government Regulation of Insurance</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>美国保险业主要在州级层面接受监管。自 1871 年起，便设有<span class="term" data-en="national association of insurance commissioners">美国全国保险监督官协会（National Association of Insurance Commissioners）</span>，汇聚各州监管机构交流信息与监管策略。州保险监管机构通常力图实现两大目标：压低保险价格，并确保人人享有保险。然而，这两个目标之间可能相互冲突，而且很容易卷入政治博弈。</p>
+</div><div class="col-en"><p>The U.S. insurance industry is primarily regulated at the state level. Since 1871 there has been a <span class="term" data-en="national association of insurance commissioners">National Association of Insurance Commissioners</span> that brings together these state regulators to exchange information and strategies. The state insurance regulators typically attempt to accomplish two things: to keep the price of insurance low and to ensure that everyone has insurance. These goals, however, can conflict with each other and also become easily entangled in politics.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>如果保险费按精算公平水平厘定，使每个人支付的费用准确反映其所属风险群体，那么某些人群将不得不支付极为高昂的保费。例如，如果医疗保险公司承保已经患有艾滋病等慢性疾病的人群或老年人，由于他们的预期医疗费用极高，保险公司就会向这些群体收取非常高昂的保费。18—44 岁年龄段女性的平均医疗保健支出比男性高出约 65%；年轻男性驾驶人发生交通事故的频率高于年轻女性驾驶人。因此，精算公平的汽车保险往往会向年轻男性收取远高于年轻女性的保费。正因为高风险群体面临如此沉重的保费负担，他们可能会干脆选择不买保险。</p>
+</div><div class="col-en"><p>If insurance premiums are set at actuarially fair levels, so that people end up paying an amount that accurately reflects their risk group, certain people will end up paying considerable amounts. For example, if health insurance companies were trying to cover people who already have a chronic disease like AIDS, or who were elderly, they would charge these groups very high premiums for health insurance, because their expected health care costs are quite high. Women in the age bracket 18–44 consume, on average, about 65% more in health care spending than men. Young male drivers have more car accidents than young female drivers. Thus, actuarially fair insurance would tend to charge young men much more for car insurance than young women. Because people in high-risk groups would find themselves charged so heavily for insurance, they might choose not to buy insurance at all.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>面对这种情况，州保险监管机构有时会出台规定，试图人为压低保险费率。但从长期来看，保险业的基本规律必然发挥作用：投保人平均获得的赔付金额不可能超过其平均缴纳的保费金额。当监管规定压低保费时，保险公司就会竭力避免承保任何高风险甚至中风险客户。如果某州立法机构通过严格法规，强制要求保险公司以低价向所有人出售保险，保险公司始终还有一种选择——退出该州市场。例如，新泽西州的保险监管机构以极力压低汽车保险费率而闻名，结果在 20 世纪 90 年代末至 21 世纪初，有超过 20 家不同的保险公司停止了在该州的业务。同样，在 2009 年，美国州立农业保险公司（State Farm）宣布退出佛罗里达州的财产保险市场。</p>
+</div><div class="col-en"><p>State insurance regulators have sometimes reacted by passing rules that attempt to set low premiums for insurance. Over time, however, the fundamental law of insurance must hold: the average amount individuals receive cannot exceed the average amount paid in premiums. When rules are passed to keep premiums low, insurance companies try to avoid insuring any high-risk or even medium-risk parties. If a state legislature passes strict rules requiring insurance companies to sell to everyone at low prices, the insurance companies always have the option of withdrawing from doing business in that state. For example, the insurance regulators in New Jersey are well-known for attempting to keep auto insurance premiums low, and more than 20 different insurance companies stopped doing business in the state in the late 1990s and early 2000s. Similarly, in 2009, State Farm announced that it was withdrawing from selling property insurance in Florida.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>简而言之，政府监管机构不可能长期强迫保险公司既收取低价又提供高水平保障——进而持续亏损。如果为某一群体设定的保费低于精算公平水平，就必须由其他群体来填补差额。能够填补这一差额的只有两类群体：纳税人，或者其他保险购买者。</p>
+</div><div class="col-en"><p>In short, government regulators cannot force companies to charge low prices and provide high levels of insurance coverage—and thus take losses—for a sustained period of time. If insurance premiums are set below the actuarially fair level for a certain group, some other group will have to make up the difference. There are two other groups who can make up the difference: taxpayers or other insurance buyers.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>在某些领域，美国政府认定自由市场无法以可负担的价格提供保险，因而选择由政府直接出资。例如，对于许多收入过低的群体而言，私人医疗保险过于昂贵。为解决这一问题，美国联邦政府与各州联合推行医疗补助计划（Medicaid），为低收入人群提供医疗保障。私人医疗保险对老年人同样运作不佳，因为他们的平均医疗费用可能极高；于是美国政府设立了联邦医疗保险（Medicare），为所有 65 岁以上的老年人提供医疗保险。此外，政府资助的其他医疗保健项目还面向退伍军人（作为额外福利）以及相对低收入家庭的儿童。</p>
+</div><div class="col-en"><p>In some industries, the U.S. government has decided free markets will not provide insurance at an affordable price, and so the government pays for it directly. For example, private health insurance is too expensive for many people whose incomes are too low. To combat this, the U.S. government, together with the states, runs the Medicaid program, which provides health care to those with low incomes. Private health insurance also does not work well for the elderly, because their average health care costs can be very high. Thus, the U.S. government started the Medicare program, which provides health insurance to all those over age 65. Other government-funded health-care programs are aimed at military veterans, as an added benefit, and children in families with relatively low incomes.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>政府干预保险市场的另一种常见方式是强制要求所有人购买特定类型的保险。例如，美国大多数州都在法律上要求车主购买汽车保险。同样，当银行向个人发放住房抵押贷款时，借款人通常会被要求购买房主保险，以防范火灾及其他物理灾害（如冰雹）对房屋造成的损毁。从法律上要求人人参保，意味着保险公司不必担心低风险群体逃避投保。既然无需惧怕逆向选择，保险公司就可以依据市场平均风险来定价，低风险群体在一定程度上会补贴高风险群体。不过，即便法律强制人们购买保险，也不能强迫保险公司向每一位申请者出售保单——至少无法强迫其低价出售。因此，只要条件允许，保险公司仍会设法避免向高风险人群承保。</p>
+</div><div class="col-en"><p>Another common government intervention in insurance markets is to require that everyone buy certain kinds of insurance. For example, most states legally require car owners to buy auto insurance. Likewise, when a bank loans someone money to buy a home, the person is typically required to have homeowner’s insurance, which protects against fire and other physical damage (like hailstorms) to the home. A legal requirement that everyone must buy insurance means that insurance companies do not need to worry that those with low risks will avoid buying insurance. Since insurance companies do not need to fear adverse selection, they can set their prices based on an average for the market, and those with lower risks will, to some extent, end up subsidizing those with higher risks. However, even when laws are passed requiring people to purchase insurance, insurance companies cannot be compelled to sell insurance to everyone who asks—at least not at low cost. Thus, insurance companies will still try to avoid selling insurance to those with high risks whenever possible.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>政府无法通过立法让道德风险和逆向选择问题凭空消失，但政府可以作出政治决策，让某些在私人市场上原本买不到保险的群体获得保障，同时将这一决策的成本转嫁给纳税人或其他投保人。</p>
+</div><div class="col-en"><p>The government cannot pass laws that make the problems of moral hazard and adverse selection disappear, but the government can make political decisions that certain groups should have insurance, even though the private market would not otherwise provide that insurance. Also, the government can impose the costs of that decision on taxpayers or on other buyers of insurance.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idp140674094579664">《患者保护与平价医疗法案》</h2>
+</div><div class="col-en"><h2 id="fs-idp140674094579664">The Patient Protection and Affordable Care Act</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>2010 年 3 月，奥巴马总统签署了<span class="term" data-en="patient protection and affordable care act (ppaca)">《患者保护与平价医疗法案》（PPACA，Patient Protection and Affordable Care Act）</span>使其正式成为法律。政府自 2013 年 10 月起逐步分阶段实施这项极具争议的法律。该法案旨在推动美国迈向全民医保覆盖，其部分核心内容包括：</p>
+</div><div class="col-en"><p>In March of 2010, President Obama signed into law the <span class="term" data-en="patient protection and affordable care act (ppaca)">Patient Protection and Affordable Care Act (PPACA)</span>. The government started to phase in this highly contentious law over time starting in October of 2013. The goal of the act is to bring the United States closer to universal coverage. Some of the key features of the plan include:</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><ul>
+<li>个人强制参保条款（Individual mandate）：所有未通过雇主或政府项目（如联邦医疗保险）获得医疗保障的个人，均须购买医疗保险，否则须缴纳罚款。个人强制参保的目标在于要求所有消费者——包括最健康的人群——都参加医疗保险，从而缓解逆向选择问题并压低保费。无需通过涨价来防范逆向选择（即只有最高风险的消费者才会投保）之后，医疗保险公司便能向客户提供更加合理的保单方案。不过，自 2019 年初起，未参保的罚款已被取消。</li>
+<li>各州必须设立医疗保险交易所，或使用联邦交易所，让各大保险公司在其中展开业务竞争。设立交易所的目的是增强医疗保险市场的竞争性。</li>
+<li>雇主强制供保条款（Employer mandate）：所有雇员超过 50 人的雇主都必须向员工提供医疗保险。</li>
+</ul>
+</div><div class="col-en"><ul>
+<li>Individual mandate: All individuals, who do not receive health care through their employer or through a government program (for example, Medicare), were required to have health insurance or pay a fine. The individual mandate's goal was to reduce the adverse selection problem and keep prices down by requiring all consumers—even the healthiest ones—to have health insurance. Without the need to guard against adverse selection (whereby only the riskiest consumers buy insurance) by raising prices, health insurance companies could provide more reasonable plans to their customers. At the beginning of 2019, the fine for not having health insurance was eliminated.</li>
+<li>Each state is required to have health insurance exchanges, or utilize the federal exchange, whereby insurance companies compete for business. The goal of the exchanges is to improve competition in the market for health insurance.</li>
+<li>Employer mandate: All employers with more than 50 employees must offer health insurance to their employees.</li>
+</ul>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p><span class="term" data-en="affordable care act (aca)">《平价医疗法案》（ACA，Affordable Care Act）</span>的资金来源依靠新增税收，其中包括：</p>
+</div><div class="col-en"><p>The <span class="term" data-en="affordable care act (aca)">Affordable Care Act (ACA)</span> is funded through additional taxes that include:</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><ul>
+<li>将高收入纳税人的联邦医疗保险税税率提高 0.9 个百分点，并对其非劳动收入加征 3.8% 的税收。</li>
+<li>向医疗保险机构征收年度费用。</li>
+<li>开征其他税种，例如对特定医疗器械的制造商和进口商征收 2.3% 的税收。</li>
+</ul>
+</div><div class="col-en"><ul>
+<li>Increasing the Medicare tax by 0.9 percent and adding a 3.8 percent tax on unearned income for high income taxpayers.</li>
+<li>Charging an annual fee on health insurance providers.</li>
+<li>Imposing other taxes such as a 2.3% tax on manufacturers and importers of certain medical devices.</li>
+</ul>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>包括唐纳德·特朗普（Donald Trump）在内的许多民众和政治人物曾试图推翻该法案。反对者认为该法案侵犯了个人自主决定是否参保的权利。2012 年，美国多个州以个人强制参保条款违宪为由提起诉讼。2012 年 6 月，美国最高法院以 5 比 4 的投票结果裁定，个人强制参保实质上属于一种税收，而联邦政府有权向国民征税，因此该条款合宪。与此同时，作为《平价医疗法案》组成部分而实施的部分税项后来已被取消。</p>
+
+</div><div class="col-en"><p>Many people and politicians, including Donald Trump, have sought to overturn the bill. Those who oppose the bill believe it violates an individual’s right to choose whether to have insurance or not. In 2012, a number of states challenged the law on the basis that the individual mandate provision is unconstitutional. In June 2012, the U.S. Supreme Court ruled in a 5–4 decision that the individual mandate is actually a tax, so it is constitutional as the federal government has the right to tax the populace. At the same time, some of the taxes that were implemented as part of the ACA have been eliminated.</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-bring-it-home" data-callout="bring-it-home"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◆</span>回归现实</span><span class="callout-title">奥巴马医改何以引发如此争议？</span></div><div class="callout-body">
+<p>《平价医疗法案》（ACA）究竟会产生怎样的实际作用？首先应当指出，这是一部极其庞大复杂的法律，包含众多条款，其中一部分由奥巴马政府立即推行，另一部分则原定在 2013 年至 2020 年间逐年分阶段落实。其中三大核心部分分别是：覆盖无保险人群、保障有既往病史的个人，以及所谓的雇主强制供保条款与个人强制参保条款（要求雇主提供并要求个人购买医疗保险）。在特朗普政府执政期间，《平价医疗法案》的若干条款遭到废除或大幅修改；而在拜登政府执政期间（并在多数民众的支持下），该法案继续作为美国医疗保健供给体系的重要支柱发挥作用。</p>
+<p>正如本章前文所述，美国民众面临着不断攀升的医疗成本。多年来，随着价格上涨将部分雇主和个人挤出市场，美国无医疗保险人群的规模持续扩大。保险公司越来越倾向于利用既往病史来判定某人是否属于高风险人群，进而向他们收取更高保费，或干脆拒绝承保。无论原因何在，本章开篇便提到，在《平价医疗法案》出台之前，有超过 3,200 万美国人没有医疗保险。没有医保的人往往在患病时前往医院急诊室就诊——而急诊室是最昂贵的医疗形式，这极大地推高了整体医疗成本。</p>
+<p>《平价医疗法案》出台了旨在控制医疗成本上涨的监管措施。例如，对医疗机构可用于行政管理费用的支出设定上限；又如，要求医疗服务提供方改用电子病历（EMR），以降低行政管理成本。</p>
+<p>《平价医疗法案》还要求各州设立医疗保险交易所（即医保市场），让没有医疗保险的个人以及未为员工提供医保的企业能够在其中比较选购不同的保险方案。设立这些交易所的目的在于增强保险市场竞争，从而降低保单价格。</p>
+<p>最后，《平价医疗法案》明文规定，保险公司不得再拒绝为有既往病史的人群承保。美国卫生与公众服务部（HHS）估计，美国无医疗保险人口的比例已从 2012 年的 20.3% 降至 2016 年的 11.5%。相应地，有 2,000 万美国人在《平价医疗法案》下获得了医疗保障。根据美国人口普查局的数据，截至 2020 年，无医疗保险人口占总人口的比例已进一步降至 8.6%。这意味着《平价医疗法案》使美国无医疗保险人口的比例下降了近 60%。</p>
+<p>扩大覆盖面的成本有多高？这些费用又从何而来？保单的运作机制在于防范可能需要医疗服务的风险。如果保险池中纳入了高风险个体，就必须扩大保险池，吸纳足够多的低风险个体，才能使平均保费维持在可负担的水平。为此，《平价医疗法案》推行了个人强制参保条款，要求所有个人无论风险高低都必须购买保险（否则缴纳罚款）。许多年轻人原本会选择不买医疗保险，因为他们需要重大医疗服务的可能性很小。个人强制参保条款为《平价医疗法案》筹集了可观的资金。不过，即便在未参保罚款取消之后，《平价医疗法案》的参保人数仍持续增长。除此之外，法案还有另外三项资金来源：《平价医疗法案》削减并调剂了原本拟用于联邦医疗保险（Medicare）支出的 7,160 亿美元资金；同时将富裕美国人缴纳的联邦医疗保险税税率额外提高了 0.9 个百分点（+0.9%）。尽管有这些资金来源，美国国会预算办公室（CBO）仍估计，《平价医疗法案》将在未来十年使联邦政府债务增加 1,370 亿美元。</p>
+<p>《患者保护与平价医疗法案》带来的显著结果是美国拥有医疗保险的人数大幅增加。然而，由于为支付法案开支而增加的税收以及赤字支出的扩大，该法案持续面临强烈反对。特朗普政府曾在竞选期间誓言将其废除，但始终未有替代法案提交国会审议。唯有时间能检验《平价医疗法案》究竟是会留下长远遗产，还是会被迅速弃置一旁，使那 2,000 万新参保的美国人重新陷入失去保障的境地。</p>
+<p>截至本书撰写之时，《患者保护与平价医疗法案》的最终影响尚不明朗。数以百万计原本没有保险的美国人如今获得了保障，但为资助法案而增税以及扩大的赤字支出也引发了巨大的政治阻力。这种反对力量最终能否成功推翻《平价医疗法案》，仍有待观察。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-bring-it-home" data-callout="bring-it-home"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◆</span>Bring It Home</span><span class="callout-title">What’s the Big Deal with Obamacare?</span></div><div class="callout-body">
+<p>What is it that the Affordable Care Act (ACA) will actually do? To begin with, we should note that it is a massively complex law, with a large number of parts, some of which the Obama administration implemented immediately, and others that the government is supposed to phase in every year from 2013 through 2020. Three of these parts are coverage for the uninsured—those without health insurance, coverage for individuals with preexisting conditions, and the so-called employer and individual mandates, which require employers to offer and people to purchase health insurance. Under the Trump administration, several components of the ACA were repealed or overhauled, while under the Biden administration (and with the support of a majority of the population) the ACA has continued as a major element in provision of health care in the United States.</p>
+<p>As we noted in the chapter, people face ever-increasing healthcare costs in the United States. Over the years, the ranks of the uninsured in the United States have grown as rising prices have pushed employers and individuals out of the market. Insurance companies have increasingly used pre-existing medical conditions to determine if someone is high risk, for whom insurance companies either charge higher prices, or they choose to deny insurance coverage to these individuals. Whatever the cause, we noted at the beginning of the chapter that prior to the ACA, more than 32 million Americans were uninsured. People who are uninsured tend to use emergency rooms for treatment—the most expensive form of healthcare, which has contributed significantly to rising costs.</p>
+<p>The ACA introduced regulations designed to control increases in healthcare costs. One example is a cap on the amount healthcare providers can spend on administrative costs. Another is a requirement that healthcare providers switch to electronic medical records (EMRs), which will reduce administrative costs.</p>
+<p>The ACA required that states establish health insurance exchanges, or markets, where people without health insurance, and businesses that do not provide it for their employees, can shop for different insurance plans. The purpose of these exchanges was to increase competition in insurance markets and thus reduce prices of policies.</p>
+<p>Finally, the ACA mandated that people with preexisting conditions could no longer be denied health insurance. The U.S. Department of Health and Human Services estimates that the those without insurance in the US has fallen from 20.3% in 2012 to 11.5% in 2016. Accordingly, 20 million Americans gained coverage under the ACA. According to the Census, as of 2020, the share of the population without health insurance had fallen to 8.6%. So the ACA has resulted in a decline in the percentage of Americans without health insurance by almost 60%.</p>
+<p>What was the cost of this increased coverage and how was it paid? An insurance policy works by insuring against the possibility of needing healthcare. If there are high risk individuals in the insurance pool, the pool must be expanded to include enough low risk individuals to keep average premiums affordable. To that end, the ACA imposed the individual mandate, requiring all individuals to purchase insurance (or pay a penalty) whether they were high risk or not. Many young adults would choose to skip health insurance since the likelihood of their needing significant healthcare is small. The individual mandate brought in a significant amount of money to pay for the ACA. However, despite the elimination of the penalty for not having insurance, ACA coverage has continued to increase. In addition, there were three other funding sources. The ACA took $716 billion which otherwise would have gone to Medicare spending. The ACA also increased the Medicare tax that wealthy Americans paid by an additional 0.9%. Despite these funding sources, the Congressional Budget Office estimates that the ACA will increase the federal debt by $137 billion over the next decade.</p>
+<p>The impact of the Patient Protection and Affordable Care Act has been a rise in Americans with health insurance. However, due to the increased taxes to pay for the ACA and the increased deficit spending, the ACA faces continued opposition. The Trump administration vowed to repeal it on the campaign trail but no alternative bill has made its way before congress. Only time will tell if the Affordable Care Act will leave a legacy or will quickly be swept by the wayside, jeopardizing the 20 million newly insured Americans.</p>
+<p>At the time of this writing, the final impact of the Patient Protection and Affordable Care Act is not clear. Millions of previously uninsured Americans now have coverage, but the increased taxes to pay for ACA and increased deficit spending have created significant political opposition. Whether or not that opposition eventually succeeds in overturning the ACA remains to be seen.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="summary">
+<h2 id="fs-idm92615824">核心概念与小结</h2>
+<p>保险是一种分担风险的机制。群体中的成员针对某种不利事件缴纳保险费，实际遭遇该不利事件的成员则从中获得一定的经济补偿。保险业的基本规律是，从长期来看，投保人平均缴纳的保费不能低于平均获得的赔付。在精算公平的保险单中，投保人向保险公司缴纳的保险费与其所属风险群体中平均获得的理赔金额相等。保险市场中之所以产生道德风险，是因为已就某种风险投保的人缺乏足够动机采取措施去规避该风险带来的损失。</p>
+<p>许多保单都包含免赔额、定额自付或共同保险条款。免赔额是指在保险公司支付剩余账单之前，投保人必须自行承担的最高自付金额；定额自付是指投保人在接受服务前必须支付的一笔固定费用；共同保险则要求投保人按一定比例分担费用。免赔额、定额自付和共同保险通过要求被保险人在领取保险赔付前先自行承担部分费用，从而有效降低道德风险。</p>
+<p>在按服务项目付费的医疗筹资体系中，医疗服务提供方根据其提供的服务成本获得报酬。另一种医疗保健组织方式是健康维护组织（HMO），医疗服务提供方按其负责管理的患者人数领取报酬，并自行决定在需要较多或较少医疗服务的患者之间如何配置资源。当保险购买者比保险公司更清楚自身面临的风险时，保险市场就会产生逆向选择。其结果是，保险公司面临如下风险：低风险人群因觉得保费太贵而回避投保，高风险人群则因觉得划算而踊跃投保。</p>
+</section>
+</div><div class="col-en"><section class="summary">
+<h2 id="fs-idm92615824">Key Concepts and Summary</h2>
+<p>Insurance is a way of sharing risk. People in a group pay premiums for insurance against some unpleasant event, and those in the group who actually experience the unpleasant event then receive some compensation. The fundamental law of insurance is that what the average person pays in over time cannot be less than what the average person gets out. In an actuarially fair insurance policy, the premiums that a person pays to the insurance company are the same as the average amount of benefits for a person in that risk group. Moral hazard arises in insurance markets because those who are insured against a risk will have less reason to take steps to avoid the costs from that risk.</p>
+<p>Many insurance policies have deductibles, copayments, or coinsurance. A deductible is the maximum amount that the policyholder must pay out-of-pocket before the insurance company pays the rest of the bill. A copayment is a flat fee that an insurance policy-holder must pay before receiving services. Coinsurance requires the policyholder to pay a certain percentage of costs. Deductibles, copayments, and coinsurance reduce moral hazard by requiring the insured party to bear some of the costs before collecting insurance benefits.</p>
+<p>In a fee-for-service health financing system, medical care providers receive reimbursement according to the cost of services they provide. An alternative method of organizing health care is through health maintenance organizations (HMOs), where medical care providers receive reimbursement according to the number of patients they handle, and it is up to the providers to allocate resources between patients who receive more or fewer health care services. Adverse selection arises in insurance markets when insurance buyers know more about the risks they face than does the insurance company. As a result, the insurance company runs the risk that low-risk parties will avoid its insurance because it is too costly for them, while high-risk parties will embrace it because it looks like a good deal to them.</p>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="self-check-questions">
+<h2 id="fs-idm112363360">自测题</h2>
+<div class="exercise" id="fs-idm1604784" data-num="11">
+<p><strong>11.</strong> 为什么衡量健康结果非常困难？</p>
+<details class="solution" id="fs-idm97651328">
+<summary>参考答案</summary>
+<div class="solution-body">
+<p>几乎不可能区分诸如预期寿命之类的健康结果，究竟是由会影响健康与长寿的个人偏好（例如饮食、锻炼、某些高风险行为以及消费烟草等特定物品）造成的，还是由医疗保健支出（例如年度体检）所带来的。</p>
+</div>
+</details>
+</div>
+</section>
+</div><div class="col-en"><section class="self-check-questions">
+<h2 id="fs-idm112363360">Self-Check Question</h2>
+<div class="exercise" id="fs-idm1604784" data-num="11">
+<p><strong>11.</strong> Why is it difficult to measure health outcomes?</p>
+<details class="solution" id="fs-idm97651328">
+<summary>Solution</summary>
+<div class="solution-body">
+<p>It is almost impossible to distinguish whether a health outcome such as life expectancy was the result of personal preferences that might affect health and longevity, such as diet, exercise, certain risky behavior, and consumption of certain items like tobacco, or the result of expenditures on health care (for example, annual check-ups).</p>
+</div>
+</details>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="review-questions">
+<h2 id="fs-idp7592848">复习题</h2>
+<div class="exercise" id="fs-idp161685616" data-num="12">
+<p><strong>12.</strong> 什么是保险费？</p>
+</div>
+<div class="exercise" id="fs-idp39178032" data-num="13">
+<p><strong>13.</strong> 在一个保险体系中，你会预期每个人获得的理赔金额都与他所缴纳的保险费大致相等，还是仅仅平均理赔金额等于平均缴纳的保险费？</p>
+</div>
+<div class="exercise" id="fs-idm90908688" data-num="14">
+<p><strong>14.</strong> 什么是精算公平的保险单？</p>
+</div>
+<div class="exercise" id="fs-idp53937632" data-num="15">
+<p><strong>15.</strong> 什么是道德风险问题？</p>
+</div>
+<div class="exercise" id="fs-idp13055120" data-num="16">
+<p><strong>16.</strong> 道德风险如何导致保险费高于人们的预期？</p>
+</div>
+<div class="exercise" id="fs-idm70884688" data-num="17">
+<p><strong>17.</strong> 请定义免赔额、定额自付和共同保险。</p>
+</div>
+<div class="exercise" id="fs-idp7885696" data-num="18">
+<p><strong>18.</strong> 免赔额、定额自付和共同保险如何降低道德风险？</p>
+</div>
+<div class="exercise" id="fs-idp96387856" data-num="19">
+<p><strong>19.</strong> 按服务项目付费的医疗体系与基于健康维护组织的医疗体系之间最核心的区别是什么？</p>
+</div>
+<div class="exercise" id="fs-idp68342240" data-num="20">
+<p><strong>20.</strong> 逆向选择为何可能使保险市场难以正常运转？</p>
+</div>
+<div class="exercise" id="fs-idp94467776" data-num="21">
+<p><strong>21.</strong> 经济学家用来衡量健康结果的指标有哪些？</p>
+</div>
+</section>
+</div><div class="col-en"><section class="review-questions">
+<h2 id="fs-idp7592848">Review Questions</h2>
+<div class="exercise" id="fs-idp161685616" data-num="12">
+<p><strong>12.</strong> What is an insurance premium?</p>
+</div>
+<div class="exercise" id="fs-idp39178032" data-num="13">
+<p><strong>13.</strong> In an insurance system, would you expect each person to receive in benefits pretty much what they pay in premiums or is it just that the average benefits paid will equal the average premiums paid?</p>
+</div>
+<div class="exercise" id="fs-idm90908688" data-num="14">
+<p><strong>14.</strong> What is an actuarially fair insurance policy?</p>
+</div>
+<div class="exercise" id="fs-idp53937632" data-num="15">
+<p><strong>15.</strong> What is the problem of moral hazard?</p>
+</div>
+<div class="exercise" id="fs-idp13055120" data-num="16">
+<p><strong>16.</strong> How can moral hazard lead to more costly insurance premiums than one was expected?</p>
+</div>
+<div class="exercise" id="fs-idm70884688" data-num="17">
+<p><strong>17.</strong> Define deductibles, copayments, and coinsurance.</p>
+</div>
+<div class="exercise" id="fs-idp7885696" data-num="18">
+<p><strong>18.</strong> How can deductibles, copayments, and coinsurance reduce moral hazard?</p>
+</div>
+<div class="exercise" id="fs-idp96387856" data-num="19">
+<p><strong>19.</strong> What is the key difference between a fee-for-service healthcare system and a system based on health maintenance organizations?</p>
+</div>
+<div class="exercise" id="fs-idp68342240" data-num="20">
+<p><strong>20.</strong> How might adverse selection make it difficult for an insurance market to operate?</p>
+</div>
+<div class="exercise" id="fs-idp94467776" data-num="21">
+<p><strong>21.</strong> What are some of the metrics economists use to measure health outcomes?</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="critical-thinking">
+<h2 id="fs-idm9488960">批判性思考题</h2>
+<div class="exercise" id="fs-idp82982752" data-num="22">
+<p><strong>22.</strong> 当安全规定开始要求美式橄榄球和拳击运动员穿戴更多护具时，你认为道德风险问题可能会如何影响这些运动项目的安全性？</p>
+</div>
+<div class="exercise" id="fs-idp131725296" data-num="23">
+<p><strong>23.</strong> 保险公司会向哪类客户提供高定额自付的保单？又会向哪类客户提供高保险费但低定额自付的保单？</p>
+</div>
+</section>
+</div><div class="col-en"><section class="critical-thinking">
+<h2 id="fs-idm9488960">Critical Thinking Questions</h2>
+<div class="exercise" id="fs-idp82982752" data-num="22">
+<p><strong>22.</strong> How do you think the problem of moral hazard might have affected the safety of sports such as football and boxing when safety regulations started requiring that players wear more padding?</p>
+</div>
+<div class="exercise" id="fs-idp131725296" data-num="23">
+<p><strong>23.</strong> To what sorts of customers would an insurance company offer a policy with a high copay? What about a high premium with a lower copay?</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="problems">
+<h2 id="fs-idm122472096">计算与应用题</h2>
+<div class="exercise" id="fs-idp206640" data-num="24">
+<p><strong>24.</strong> 设想你可以将 50 岁男性分为两组：有癌症家族史的人和没有癌症家族史的人。为便于分析，假定在 1,000 名男性组成的群体中，有 20% 存在癌症家族史，这部分人在未来一年内去世的概率为 1/50；其余 80% 的男性在未来一年内去世的概率为 1/200。保险公司出售一份人寿保险单，若被保险人在未来一年内去世，将作为其遗产赔付 100,000 美元。</p>
+<ol>
+<li><strong>(a)</strong> 如果保险公司分别向这两组人群单独出售人寿保险，每组的精算公平保险费分别是多少？</li>
+<li><strong>(b)</strong> 如果保险公司向整个群体提供人寿保险，但无法得知谁有癌症家族史，整个群体的精算公平保险费是多少？</li>
+<li><strong>(c)</strong> 如果保险公司试图按整个群体的精算公平保险费统一收费，而不是按不同群体分别定价，保险公司将会遭遇什么后果？</li>
+</ol>
+</div>
+</section>
+</div><div class="col-en"><section class="problems">
+<h2 id="fs-idm122472096">Problems</h2>
+<div class="exercise" id="fs-idp206640" data-num="24">
+<p><strong>24.</strong> Imagine that you can divide 50-year-old men into two groups: those who have a family history of cancer and those who do not. For the purposes of this example, say that 20% of a group of 1,000 men have a family history of cancer, and these men have one chance in 50 of dying in the next year, while the other 80% of men have one chance in 200 of dying in the next year. The insurance company is selling a policy that will pay $100,000 to the estate of anyone who dies in the next year.</p>
+<ol>
+<li><strong>(a)</strong> If the insurance company were selling life insurance separately to each group, what would be the actuarially fair premium for each group?</li>
+<li><strong>(b)</strong> If an insurance company were offering life insurance to the entire group, but could not find out about family cancer histories, what would be the actuarially fair premium for the group as a whole?</li>
+<li><strong>(c)</strong> What will happen to the insurance company if it tries to charge the actuarially fair premium to the group as a whole rather than to each group separately?</li>
+</ol>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="references">
+<h2 id="fs-idp47547056">参考文献</h2>
+<p>Central Intelligence Agency. “The World Factbook.” https://www.cia.gov/library/publications/the-world-factbook/index.html.</p>
+<p>National Association of Insurance Commissioners. “National Association of Insurance Commissioners &amp; The Center for Insurance Policy and Research.” http://www.naic.org/.</p>
+<p>OECD. “The Organisation for Economic Co-operation and Development (OECD).” http://www.oecd.org/about/.</p>
+<p>USA Today. 2015. “Uninsured Rates Drop Dramatically under Obamacare.” Accessed April 1, 2015. http://www.usatoday.com/story/news/nation/2015/03/16/uninsured-rates-drop-sharply-under-obamacare/24852325/.</p>
+<p>Thaler, Richard H., and Sendhil Mullainathan. “The Concise Encyclopedia of Economics: Behavioral Economics.” <em>Library of Economics and Liberty</em>. http://www.econlib.org/library/Enc/BehavioralEconomics.html.</p>
+<p>Henry J. Kaiser Family Foundation, The. “Health Reform: Summary of the Affordable care Act.” Last modified April 25, 2013. http://kff.org/health-reform/fact-sheet/summary-of-new-health-reform-law/.</p>
+</section>
+</div><div class="col-en"><section class="references">
+<h2 id="fs-idp47547056">References</h2>
+<p>Central Intelligence Agency. “The World Factbook.” https://www.cia.gov/library/publications/the-world-factbook/index.html.</p>
+<p>National Association of Insurance Commissioners. “National Association of Insurance Commissioners &amp; The Center for Insurance Policy and Research.” http://www.naic.org/.</p>
+<p>OECD. “The Organisation for Economic Co-operation and Development (OECD).” http://www.oecd.org/about/.</p>
+<p>USA Today. 2015. “Uninsured Rates Drop Dramatically under Obamacare.” Accessed April 1, 2015. http://www.usatoday.com/story/news/nation/2015/03/16/uninsured-rates-drop-sharply-under-obamacare/24852325/.</p>
+<p>Thaler, Richard H., and Sendhil Mullainathan. “The Concise Encyclopedia of Economics: Behavioral Economics.” <em>Library of Economics and Liberty</em>. http://www.econlib.org/library/Enc/BehavioralEconomics.html.</p>
+<p>Henry J. Kaiser Family Foundation, The. “Health Reform: Summary of the Affordable care Act.” Last modified April 25, 2013. http://kff.org/health-reform/fact-sheet/summary-of-new-health-reform-law/.</p>
+</section>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="glossary">核心术语表</h2>
+</div><div class="col-en"><h2 id="glossary">Glossary</h2>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><dl>
+<dt data-en="adverse selection">逆向选择（adverse selection）</dt>
+<dd>固有风险高于平均水平的群体更倾向于投保，从而给保险体系带来财务压力的信息不对称现象。</dd>
+<dt data-en="coinsurance">共同保险（coinsurance）</dt>
+<dd>投保人按一定比例承担损失费用，剩余部分由保险公司赔付的风险分担机制。</dd>
+<dt data-en="copayment">定额自付（copayment）</dt>
+<dd>投保人在每次接受服务时须先行支付一笔小额费用，剩余费用再由保险承担的机制。</dd>
+<dt data-en="deductible">免赔额（deductible）</dt>
+<dd>在保险公司开始赔付任何费用之前，投保人须先自行掏腰包承担的一定金额。</dd>
+<dt data-en="fee-for-service">按服务项目付费（fee-for-service）</dt>
+<dd>医疗服务提供者按照其所提供的服务项目获得报酬的付费模式。</dd>
+<dt data-en="health maintenance organization (hmo)">健康维护组织（HMO，health maintenance organization）</dt>
+<dd>一种提供医疗服务的机构，按参保人数收取固定金额的报酬，而不论实际提供了多少项医疗服务。</dd>
+<dt data-en="insurance">保险（insurance）</dt>
+<dd>保护个人免受财务损失的风险分担机制：投保人定期向保险机构缴费，当群体中某位成员因保单承保事件遭受重大财务损失时，由保险公司予以赔付。</dd>
+<dt data-en="moral hazard">道德风险（moral hazard）</dt>
+<dd>当人们针对某一风险事件购买了保险后，防范该事件发生的谨慎程度下降的现象。</dd>
+<dt data-en="premium">保险费（premium）</dt>
+<dd>投保人向保险公司支付的费用。</dd>
+<dt data-en="risk group">风险群体（risk group）</dt>
+<dd>面临大致相同不利事件发生概率的一组人群。</dd>
+</dl></div><div class="col-en"><dl>
+<dt data-en="adverse selection">adverse selection</dt>
+<dd>when groups with inherently higher risks than the average person seek out insurance, thus straining the insurance system</dd>
+<dt data-en="coinsurance">coinsurance</dt>
+<dd>when an insurance policyholder pays a percentage of a loss, and the insurance company pays the remaining cost</dd>
+<dt data-en="copayment">copayment</dt>
+<dd>when an insurance policyholder must pay a small amount for each service, before insurance covers the rest</dd>
+<dt data-en="deductible">deductible</dt>
+<dd>an amount that the insurance policyholders must pay out of their own pocket before the insurance coverage pays anything</dd>
+<dt data-en="fee-for-service">fee-for-service</dt>
+<dd>when medical care providers are paid according to the services they provide</dd>
+<dt data-en="health maintenance organization (hmo)">health maintenance organization (HMO)</dt>
+<dd>an organization that provides health care and is paid a fixed amount per person enrolled in the plan—regardless of how many services are provided</dd>
+<dt data-en="insurance">insurance</dt>
+<dd>method of protecting a person from financial loss, whereby policy holders make regular payments to an insurance entity; the insurance firm then remunerates a group member who suffers significant financial damage from an event covered by the policy</dd>
+<dt data-en="moral hazard">moral hazard</dt>
+<dd>when people have insurance against a certain event, they are less likely to guard against that event occurring</dd>
+<dt data-en="premium">premium</dt>
+<dd>payment made to an insurance company</dd>
+<dt data-en="risk group">risk group</dt>
+<dd>a group that shares roughly the same risks of an adverse event occurring</dd>
+</dl></div></div></div><nav class="pager" aria-label="章节导航"><a class="pager-card pager-prev" href="m63684.html"><span class="pager-dir">← 上一节</span><span class="pager-title">16.1 不完全信息与信息不对称问题</span></a><a class="pager-card pager-next" href="m63860.html"><span class="pager-dir">下一节 →</span><span class="pager-title">17.0 金融市场导论</span></a></nav></article>
+        <footer class="site-footer">
+          <div>
+            <strong>经济学原理（第三版）</strong>（原著：<em>Principles of Economics 3e</em>，OpenStax / Rice University）。
+            原著由 <a href="https://openstax.org/details/books/principles-economics-3e" target="_blank" rel="noopener">OpenStax</a> 依据 CC BY 4.0 协议公开发布；本简体中文译本及重绘矢量图表采用
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 协议发布。
+            <a href="about.html">查看完整版权与致谢声明</a>。
+          </div>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <div id="search-backdrop" class="search-backdrop" role="dialog" aria-modal="true" aria-label="全书搜索">
+    <div class="search-dialog">
+      <div class="search-input-wrap">
+        <span>🔍</span>
+        <input id="search-modal-input" class="search-modal-input" type="search" placeholder="搜索中英文正文、章节标题或核心术语…" autocomplete="off" />
+        <span class="kbd-hint">ESC</span>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="assets/glossary_data.js"></script>
+  <script src="assets/search_index.js"></script>
+  <script src="assets/web.js"></script>
+</body>
+</html>

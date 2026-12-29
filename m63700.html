@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>13.3 公共物品 — 经济学原理（第三版）</title>
+  <link rel="stylesheet" href="assets/katex/katex.min.css" />
+  <link rel="stylesheet" href="assets/web.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button type="button" id="btn-sidebar" class="tool-btn tool-btn-icon" title="展开/收起目录" aria-label="切换目录">☰</button>
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark">经</span>
+        <span>经济学原理（第三版）</span>
+      </a>
+      <span class="breadcrumb-sep">/</span>
+      <span class="topbar-crumb">第 13 章 正外部性与公共物品 / 公共物品</span>
+    </div>
+    <div class="topbar-right">
+      <button type="button" id="btn-bilingual" class="tool-btn" title="切换纯中文与中英双语对照视图">纯中文 / 对照</button>
+      <button type="button" id="btn-search" class="tool-btn" title="全文检索 (Ctrl+K 或 /)">🔍 搜索 <span class="kbd-hint">/</span></button>
+      <button type="button" id="btn-font-dec" class="tool-btn tool-btn-icon" title="缩小字号" aria-label="缩小字号">A-</button>
+      <button type="button" id="btn-font-inc" class="tool-btn tool-btn-icon" title="增大字号" aria-label="增大字号">A+</button>
+      <button type="button" id="btn-theme" class="tool-btn" title="切换深浅主题">☾ 深色</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="全书目录"><div class="sidebar-nav-links"><a class="sidebar-pill" href="index.html">首页</a><a class="sidebar-pill" href="glossary.html">术语表</a><a class="sidebar-pill" href="about.html">版权</a></div><div class="toc-part-label">前言与导读</div><details class="toc-chapter"><summary class="toc-chapter-summary">前言</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64268.html"><span>前言</span></a></li></ul></details><div class="toc-part-label">微观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 1 章 欢迎走进经济学！</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63579.html"><span class="toc-sec-num">1.0</span><span>导言</span></a></li><li><a class="toc-module-link" href="m63580.html"><span class="toc-sec-num">1.1</span><span>什么是经济学，它为何如此重要？</span></a></li><li><a class="toc-module-link" href="m63581.html"><span class="toc-sec-num">1.2</span><span>微观经济学与宏观经济学</span></a></li><li><a class="toc-module-link" href="m63582.html"><span class="toc-sec-num">1.3</span><span>经济学家如何运用理论与模型理解经济问题</span></a></li><li><a class="toc-module-link" href="m63584.html"><span class="toc-sec-num">1.4</span><span>如何组织经济体：经济体制概览</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 2 章 稀缺世界中的选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63593.html"><span class="toc-sec-num">2.0</span><span>稀缺世界中的选择简介</span></a></li><li><a class="toc-module-link" href="m63594.html"><span class="toc-sec-num">2.1</span><span>个人如何基于预算约束作出选择</span></a></li><li><a class="toc-module-link" href="m63610.html"><span class="toc-sec-num">2.2</span><span>生产可能性边界与社会选择</span></a></li><li><a class="toc-module-link" href="m63611.html"><span class="toc-sec-num">2.3</span><span>回应针对经济学思维方式的质疑</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 3 章 需求与供给</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63600.html"><span class="toc-sec-num">3.0</span><span>需求与供给简介</span></a></li><li><a class="toc-module-link" href="m63601.html"><span class="toc-sec-num">3.1</span><span>商品与服务市场中的需求、供给与均衡</span></a></li><li><a class="toc-module-link" href="m63602.html"><span class="toc-sec-num">3.2</span><span>商品与服务的需求移动与供给移动</span></a></li><li><a class="toc-module-link" href="m63603.html"><span class="toc-sec-num">3.3</span><span>均衡价格与均衡数量的变动：四步分析法</span></a></li><li><a class="toc-module-link" href="m63604.html"><span class="toc-sec-num">3.4</span><span>价格上限与价格下限</span></a></li><li><a class="toc-module-link" href="m63605.html"><span class="toc-sec-num">3.5</span><span>需求、供给与效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 4 章 劳动力市场与金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63595.html"><span class="toc-sec-num">4.0</span><span>劳动力市场与金融市场简介</span></a></li><li><a class="toc-module-link" href="m63596.html"><span class="toc-sec-num">4.1</span><span>劳动力市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63597.html"><span class="toc-sec-num">4.2</span><span>金融市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63599.html"><span class="toc-sec-num">4.3</span><span>作为高效信息传递机制的市场体系</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 5 章 弹性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63915.html"><span class="toc-sec-num">5.0</span><span>弹性简介</span></a></li><li><a class="toc-module-link" href="m63916.html"><span class="toc-sec-num">5.1</span><span>需求价格弹性与供给价格弹性</span></a></li><li><a class="toc-module-link" href="m63917.html"><span class="toc-sec-num">5.2</span><span>弹性的极端情形与恒定弹性</span></a></li><li><a class="toc-module-link" href="m63925.html"><span class="toc-sec-num">5.3</span><span>弹性与定价</span></a></li><li><a class="toc-module-link" href="m63929.html"><span class="toc-sec-num">5.4</span><span>价格以外领域的弹性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 6 章 消费者选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63895.html"><span class="toc-sec-num">6.0</span><span>消费者选择简介</span></a></li><li><a class="toc-module-link" href="m63893.html"><span class="toc-sec-num">6.1</span><span>消费选择</span></a></li><li><a class="toc-module-link" href="m63894.html"><span class="toc-sec-num">6.2</span><span>收入与价格变动如何影响消费选择</span></a></li><li><a class="toc-module-link" href="m63892.html"><span class="toc-sec-num">6.3</span><span>行为经济学：消费者选择的另一种分析框架</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 7 章 生产、成本与行业结构</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63680.html"><span class="toc-sec-num">7.0</span><span>生产、成本与行业结构简介</span></a></li><li><a class="toc-module-link" href="m63677.html"><span class="toc-sec-num">7.1</span><span>显性成本与隐性成本、会计利润与经济利润</span></a></li><li><a class="toc-module-link" href="m63678.html"><span class="toc-sec-num">7.2</span><span>短期生产</span></a></li><li><a class="toc-module-link" href="m63679.html"><span class="toc-sec-num">7.3</span><span>短期成本</span></a></li><li><a class="toc-module-link" href="m63681.html"><span class="toc-sec-num">7.4</span><span>长期生产</span></a></li><li><a class="toc-module-link" href="m63682.html"><span class="toc-sec-num">7.5</span><span>长期成本</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 8 章 完全竞争</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63797.html"><span class="toc-sec-num">8.0</span><span>完全竞争简介</span></a></li><li><a class="toc-module-link" href="m63837.html"><span class="toc-sec-num">8.1</span><span>完全竞争及其重要意义</span></a></li><li><a class="toc-module-link" href="m63906.html"><span class="toc-sec-num">8.2</span><span>完全竞争企业如何做出产出决策</span></a></li><li><a class="toc-module-link" href="m63836.html"><span class="toc-sec-num">8.3</span><span>长期内的进入与退出决策</span></a></li><li><a class="toc-module-link" href="m63896.html"><span class="toc-sec-num">8.4</span><span>完全竞争市场的效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 9 章 垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63911.html"><span class="toc-sec-num">9.0</span><span>垄断简介</span></a></li><li><a class="toc-module-link" href="m63913.html"><span class="toc-sec-num">9.1</span><span>垄断是如何形成的：进入壁垒</span></a></li><li><a class="toc-module-link" href="m63942.html"><span class="toc-sec-num">9.2</span><span>利润最大化的垄断企业如何选择产量和价格</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 10 章 垄断竞争与寡头垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63855.html"><span class="toc-sec-num">10.0</span><span>垄断竞争与寡头垄断简介</span></a></li><li><a class="toc-module-link" href="m63857.html"><span class="toc-sec-num">10.1</span><span>垄断竞争</span></a></li><li><a class="toc-module-link" href="m63856.html"><span class="toc-sec-num">10.2</span><span>寡头垄断</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 11 章 垄断与反垄断政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63886.html"><span class="toc-sec-num">11.0</span><span>垄断与反垄断政策简介</span></a></li><li><a class="toc-module-link" href="m63887.html"><span class="toc-sec-num">11.1</span><span>企业合并</span></a></li><li><a class="toc-module-link" href="m63888.html"><span class="toc-sec-num">11.2</span><span>管制反竞争行为</span></a></li><li><a class="toc-module-link" href="m63889.html"><span class="toc-sec-num">11.3</span><span>管制自然垄断</span></a></li><li><a class="toc-module-link" href="m63891.html"><span class="toc-sec-num">11.4</span><span>放松管制大实验</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 12 章 环境保护与负外部性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63688.html"><span class="toc-sec-num">12.0</span><span>环境保护与负外部性简介</span></a></li><li><a class="toc-module-link" href="m63689.html"><span class="toc-sec-num">12.1</span><span>污染的经济学分析</span></a></li><li><a class="toc-module-link" href="m63690.html"><span class="toc-sec-num">12.2</span><span>命令控制型管制</span></a></li><li><a class="toc-module-link" href="m63691.html"><span class="toc-sec-num">12.3</span><span>市场导向型环境政策工具</span></a></li><li><a class="toc-module-link" href="m63693.html"><span class="toc-sec-num">12.4</span><span>美国环境法的收益与成本</span></a></li><li><a class="toc-module-link" href="m63695.html"><span class="toc-sec-num">12.5</span><span>国际环境问题</span></a></li><li><a class="toc-module-link" href="m63696.html"><span class="toc-sec-num">12.6</span><span>经济产出与环境保护之间的权衡</span></a></li></ul></details><details class="toc-chapter" open="open"><summary class="toc-chapter-summary">第 13 章 正外部性与公共物品</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63697.html"><span class="toc-sec-num">13.0</span><span>正外部性与公共物品简介</span></a></li><li><a class="toc-module-link" href="m63698.html"><span class="toc-sec-num">13.1</span><span>创新投资</span></a></li><li><a class="toc-module-link" href="m63699.html"><span class="toc-sec-num">13.2</span><span>政府如何鼓励创新</span></a></li><li><a class="toc-module-link active" href="m63700.html"><span class="toc-sec-num">13.3</span><span>公共物品</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 14 章 劳动力市场与收入</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63935.html"><span class="toc-sec-num">14.0</span><span>劳动力市场与收入简介</span></a></li><li><a class="toc-module-link" href="m63937.html"><span class="toc-sec-num">14.1</span><span>劳动力市场理论</span></a></li><li><a class="toc-module-link" href="m63938.html"><span class="toc-sec-num">14.2</span><span>不完全竞争劳动力市场中的工资与就业</span></a></li><li><a class="toc-module-link" href="m63939.html"><span class="toc-sec-num">14.3</span><span>劳动力市场供给方的市场势力：工会</span></a></li><li><a class="toc-module-link" href="m63940.html"><span class="toc-sec-num">14.4</span><span>双边垄断</span></a></li><li><a class="toc-module-link" href="m64067.html"><span class="toc-sec-num">14.5</span><span>就业歧视</span></a></li><li><a class="toc-module-link" href="m64068.html"><span class="toc-sec-num">14.6</span><span>移民</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 15 章 贫困与经济不平等</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63897.html"><span class="toc-sec-num">15.0</span><span>贫困与经济不平等简介</span></a></li><li><a class="toc-module-link" href="m63907.html"><span class="toc-sec-num">15.1</span><span>划定贫困线</span></a></li><li><a class="toc-module-link" href="m63909.html"><span class="toc-sec-num">15.2</span><span>贫困陷阱</span></a></li><li><a class="toc-module-link" href="m63910.html"><span class="toc-sec-num">15.3</span><span>社会安全网</span></a></li><li><a class="toc-module-link" href="m63904.html"><span class="toc-sec-num">15.4</span><span>收入不平等：衡量方法与成因</span></a></li><li><a class="toc-module-link" href="m63908.html"><span class="toc-sec-num">15.5</span><span>政府减少收入不平等的政策</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 16 章 信息、风险与保险</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63683.html"><span class="toc-sec-num">16.0</span><span>信息、风险与保险导论</span></a></li><li><a class="toc-module-link" href="m63684.html"><span class="toc-sec-num">16.1</span><span>不完全信息与信息不对称问题</span></a></li><li><a class="toc-module-link" href="m63685.html"><span class="toc-sec-num">16.2</span><span>保险与不完全信息</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 17 章 金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63860.html"><span class="toc-sec-num">17.0</span><span>金融市场导论</span></a></li><li><a class="toc-module-link" href="m63861.html"><span class="toc-sec-num">17.1</span><span>企业如何筹集金融资本</span></a></li><li><a class="toc-module-link" href="m63862.html"><span class="toc-sec-num">17.2</span><span>家庭如何供给金融资本</span></a></li><li><a class="toc-module-link" href="m63863.html"><span class="toc-sec-num">17.3</span><span>如何积累个人财富</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 18 章 公共经济</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63901.html"><span class="toc-sec-num">18.0</span><span>公共经济导论</span></a></li><li><a class="toc-module-link" href="m63903.html"><span class="toc-sec-num">18.1</span><span>选民参与与选举成本</span></a></li><li><a class="toc-module-link" href="m63902.html"><span class="toc-sec-num">18.2</span><span>特殊利益政治</span></a></li><li><a class="toc-module-link" href="m63898.html"><span class="toc-sec-num">18.3</span><span>民主政体的缺陷</span></a></li></ul></details><div class="toc-part-label">宏观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 19 章 宏观经济学视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63717.html"><span class="toc-sec-num">19.0</span><span>宏观经济学视角导言</span></a></li><li><a class="toc-module-link" href="m63719.html"><span class="toc-sec-num">19.1</span><span>衡量经济规模：国内生产总值</span></a></li><li><a class="toc-module-link" href="m63724.html"><span class="toc-sec-num">19.2</span><span>将名义价值调整为实际价值</span></a></li><li><a class="toc-module-link" href="m63727.html"><span class="toc-sec-num">19.3</span><span>跨时期追踪实际 GDP</span></a></li><li><a class="toc-module-link" href="m63733.html"><span class="toc-sec-num">19.4</span><span>国别间的 GDP 比较</span></a></li><li><a class="toc-module-link" href="m63734.html"><span class="toc-sec-num">19.5</span><span>GDP 能在多大程度上衡量社会福祉</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 20 章 经济增长</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64104.html"><span class="toc-sec-num">20.0</span><span>经济增长导言</span></a></li><li><a class="toc-module-link" href="m64111.html"><span class="toc-sec-num">20.1</span><span>经济增长是相对晚近的历史现象</span></a></li><li><a class="toc-module-link" href="m64108.html"><span class="toc-sec-num">20.2</span><span>劳动生产率与经济增长</span></a></li><li><a class="toc-module-link" href="m64112.html"><span class="toc-sec-num">20.3</span><span>经济增长的构成要素</span></a></li><li><a class="toc-module-link" href="m64102.html"><span class="toc-sec-num">20.4</span><span>经济趋同</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 21 章 失业</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64096.html"><span class="toc-sec-num">21.0</span><span>失业导言</span></a></li><li><a class="toc-module-link" href="m64100.html"><span class="toc-sec-num">21.1</span><span>经济学家如何定义和计算失业率</span></a></li><li><a class="toc-module-link" href="m64092.html"><span class="toc-sec-num">21.2</span><span>失业的演变规律与分布特征</span></a></li><li><a class="toc-module-link" href="m64090.html"><span class="toc-sec-num">21.3</span><span>短期内引发失业变动的原因</span></a></li><li><a class="toc-module-link" href="m64098.html"><span class="toc-sec-num">21.4</span><span>长期内引发失业变动的原因</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 22 章 通货膨胀</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64150.html"><span class="toc-sec-num">22.0</span><span>通货膨胀简介</span></a></li><li><a class="toc-module-link" href="m64146.html"><span class="toc-sec-num">22.1</span><span>追踪通货膨胀</span></a></li><li><a class="toc-module-link" href="m64154.html"><span class="toc-sec-num">22.2</span><span>如何衡量生活成本的变化</span></a></li><li><a class="toc-module-link" href="m64156.html"><span class="toc-sec-num">22.3</span><span>美国及其他国家的通货膨胀经历</span></a></li><li><a class="toc-module-link" href="m64139.html"><span class="toc-sec-num">22.4</span><span>关于通货膨胀的困惑</span></a></li><li><a class="toc-module-link" href="m64138.html"><span class="toc-sec-num">22.5</span><span>指数化及其局限性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 23 章 国际贸易与资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64021.html"><span class="toc-sec-num">23.0</span><span>国际贸易与资本流动简介</span></a></li><li><a class="toc-module-link" href="m64147.html"><span class="toc-sec-num">23.1</span><span>衡量贸易余额</span></a></li><li><a class="toc-module-link" href="m64152.html"><span class="toc-sec-num">23.2</span><span>历史与国际视角下的贸易余额</span></a></li><li><a class="toc-module-link" href="m64155.html"><span class="toc-sec-num">23.3</span><span>贸易余额与金融资本流动</span></a></li><li><a class="toc-module-link" href="m64157.html"><span class="toc-sec-num">23.4</span><span>国民储蓄与投资恒等式</span></a></li><li><a class="toc-module-link" href="m64158.html"><span class="toc-sec-num">23.5</span><span>贸易逆差与顺差的利与弊</span></a></li><li><a class="toc-module-link" href="m64159.html"><span class="toc-sec-num">23.6</span><span>贸易水平与贸易余额的区别</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 24 章 总需求—总供给模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63805.html"><span class="toc-sec-num">24.0</span><span>总供给—总需求模型导言</span></a></li><li><a class="toc-module-link" href="m63812.html"><span class="toc-sec-num">24.1</span><span>需求与供给的宏观经济学视角</span></a></li><li><a class="toc-module-link" href="m63807.html"><span class="toc-sec-num">24.2</span><span>构建总需求与总供给模型</span></a></li><li><a class="toc-module-link" href="m63808.html"><span class="toc-sec-num">24.3</span><span>总供给的移动</span></a></li><li><a class="toc-module-link" href="m63809.html"><span class="toc-sec-num">24.4</span><span>总需求的移动</span></a></li><li><a class="toc-module-link" href="m63810.html"><span class="toc-sec-num">24.5</span><span>AD/AS 模型如何纳入经济增长、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63811.html"><span class="toc-sec-num">24.6</span><span>AD/AS 模型中的凯恩斯定律与萨伊定律</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 25 章 凯恩斯主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63849.html"><span class="toc-sec-num">25.0</span><span>凯恩斯主义视角导言</span></a></li><li><a class="toc-module-link" href="m63850.html"><span class="toc-sec-num">25.1</span><span>凯恩斯主义分析中的总需求</span></a></li><li><a class="toc-module-link" href="m63851.html"><span class="toc-sec-num">25.2</span><span>凯恩斯主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63852.html"><span class="toc-sec-num">25.3</span><span>菲利普斯曲线</span></a></li><li><a class="toc-module-link" href="m63853.html"><span class="toc-sec-num">25.4</span><span>凯恩斯主义关于市场力量的观点</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 26 章 新古典主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63798.html"><span class="toc-sec-num">26.0</span><span>新古典主义视角导言</span></a></li><li><a class="toc-module-link" href="m63802.html"><span class="toc-sec-num">26.1</span><span>新古典主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63803.html"><span class="toc-sec-num">26.2</span><span>新古典主义视角的政策含义</span></a></li><li><a class="toc-module-link" href="m63804.html"><span class="toc-sec-num">26.3</span><span>平衡凯恩斯主义模型与新古典主义模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 27 章 货币与银行</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63710.html"><span class="toc-sec-num">27.0</span><span>货币与银行导言</span></a></li><li><a class="toc-module-link" href="m63711.html"><span class="toc-sec-num">27.1</span><span>根据职能定义货币</span></a></li><li><a class="toc-module-link" href="m63712.html"><span class="toc-sec-num">27.2</span><span>货币的度量：通货、M1 与 M2</span></a></li><li><a class="toc-module-link" href="m63713.html"><span class="toc-sec-num">27.3</span><span>银行的作用</span></a></li><li><a class="toc-module-link" href="m63714.html"><span class="toc-sec-num">27.4</span><span>银行如何创造货币</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 28 章 货币政策与银行监管</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63716.html"><span class="toc-sec-num">28.0</span><span>货币政策与银行监管导言</span></a></li><li><a class="toc-module-link" href="m63726.html"><span class="toc-sec-num">28.1</span><span>联邦储备银行体系与中央银行</span></a></li><li><a class="toc-module-link" href="m63945.html"><span class="toc-sec-num">28.2</span><span>银行监管</span></a></li><li><a class="toc-module-link" href="m63944.html"><span class="toc-sec-num">28.3</span><span>中央银行如何执行货币政策</span></a></li><li><a class="toc-module-link" href="m63941.html"><span class="toc-sec-num">28.4</span><span>货币政策与经济结果</span></a></li><li><a class="toc-module-link" href="m63943.html"><span class="toc-sec-num">28.5</span><span>货币政策的陷阱</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 29 章 汇率与国际资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64190.html"><span class="toc-sec-num">29.0</span><span>汇率与国际资本流动导言</span></a></li><li><a class="toc-module-link" href="m64200.html"><span class="toc-sec-num">29.1</span><span>外汇市场的运作机制</span></a></li><li><a class="toc-module-link" href="m64192.html"><span class="toc-sec-num">29.2</span><span>外汇市场中的需求与供给变动</span></a></li><li><a class="toc-module-link" href="m64196.html"><span class="toc-sec-num">29.3</span><span>汇率的宏观经济效应</span></a></li><li><a class="toc-module-link" href="m64198.html"><span class="toc-sec-num">29.4</span><span>汇率政策</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 30 章 政府预算与财政政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63969.html"><span class="toc-sec-num">30.0</span><span>政府预算与财政政策导言</span></a></li><li><a class="toc-module-link" href="m63970.html"><span class="toc-sec-num">30.1</span><span>政府支出</span></a></li><li><a class="toc-module-link" href="m63971.html"><span class="toc-sec-num">30.2</span><span>税收</span></a></li><li><a class="toc-module-link" href="m63972.html"><span class="toc-sec-num">30.3</span><span>联邦赤字与国家债务</span></a></li><li><a class="toc-module-link" href="m63973.html"><span class="toc-sec-num">30.4</span><span>运用财政政策应对衰退、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63974.html"><span class="toc-sec-num">30.5</span><span>自动稳定器</span></a></li><li><a class="toc-module-link" href="m63975.html"><span class="toc-sec-num">30.6</span><span>相机抉择财政政策的现实难题</span></a></li><li><a class="toc-module-link" href="m63976.html"><span class="toc-sec-num">30.7</span><span>平衡预算之争</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 31 章 政府借贷的影响</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64113.html"><span class="toc-sec-num">31.0</span><span>政府借贷的影响导言</span></a></li><li><a class="toc-module-link" href="m64118.html"><span class="toc-sec-num">31.1</span><span>政府借贷如何影响投资与贸易余额</span></a></li><li><a class="toc-module-link" href="m64121.html"><span class="toc-sec-num">31.2</span><span>财政政策与贸易余额</span></a></li><li><a class="toc-module-link" href="m64114.html"><span class="toc-sec-num">31.3</span><span>政府借贷如何影响私人储蓄</span></a></li><li><a class="toc-module-link" href="m64137.html"><span class="toc-sec-num">31.4</span><span>财政政策、投资与经济增长</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 32 章 世界各国的宏观经济政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64022.html"><span class="toc-sec-num">32.0</span><span>世界各国的宏观经济政策导言</span></a></li><li><a class="toc-module-link" href="m64130.html"><span class="toc-sec-num">32.1</span><span>世界各国与经济体的多样性</span></a></li><li><a class="toc-module-link" href="m64133.html"><span class="toc-sec-num">32.2</span><span>提高各国的生活水平</span></a></li><li><a class="toc-module-link" href="m64135.html"><span class="toc-sec-num">32.3</span><span>世界各国失业的成因</span></a></li><li><a class="toc-module-link" href="m64124.html"><span class="toc-sec-num">32.4</span><span>不同国家和地区通货膨胀的成因</span></a></li><li><a class="toc-module-link" href="m64126.html"><span class="toc-sec-num">32.5</span><span>贸易余额问题</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 33 章 国际贸易</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63822.html"><span class="toc-sec-num">33.0</span><span>国际贸易简介</span></a></li><li><a class="toc-module-link" href="m63823.html"><span class="toc-sec-num">33.1</span><span>绝对优势与比较优势</span></a></li><li><a class="toc-module-link" href="m63824.html"><span class="toc-sec-num">33.2</span><span>当一国在所有商品上都拥有绝对优势时会发生什么</span></a></li><li><a class="toc-module-link" href="m63825.html"><span class="toc-sec-num">33.3</span><span>相似经济体之间的产业内贸易</span></a></li><li><a class="toc-module-link" href="m63826.html"><span class="toc-sec-num">33.4</span><span>削减国际贸易壁垒的益处</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 34 章 全球化与保护主义</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63827.html"><span class="toc-sec-num">34.0</span><span>全球化与保护主义简介</span></a></li><li><a class="toc-module-link" href="m63829.html"><span class="toc-sec-num">34.1</span><span>贸易保护主义：消费者对生产者的间接补贴</span></a></li><li><a class="toc-module-link" href="m63831.html"><span class="toc-sec-num">34.2</span><span>国际贸易对就业、工资和工作条件的影响</span></a></li><li><a class="toc-module-link" href="m63833.html"><span class="toc-sec-num">34.3</span><span>支持限制进口的论点</span></a></li><li><a class="toc-module-link" href="m63834.html"><span class="toc-sec-num">34.4</span><span>政府如何在全球、区域和国家层面制定贸易政策</span></a></li><li><a class="toc-module-link" href="m63835.html"><span class="toc-sec-num">34.5</span><span>贸易政策的权衡取舍</span></a></li></ul></details><div class="toc-part-label">附录</div><details class="toc-chapter"><summary class="toc-chapter-summary">附录 A：经济学原理中的数学应用</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63990.html"><span class="toc-sec-num">App A</span><span>经济学原理中的数学应用</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 B：无差异曲线</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63992.html"><span class="toc-sec-num">App B</span><span>无差异曲线</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 C：贴现现值</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63993.html"><span class="toc-sec-num">App C</span><span>贴现现值</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 D：支出—产出模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64270.html"><span class="toc-sec-num">App D</span><span>支出—产出模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 E：有限准备金环境下公开市场操作如何影响资产负债表</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m00001.html"><span class="toc-sec-num">App E</span><span>有限准备金环境下公开市场操作如何影响资产负债表</span></a></li></ul></details></aside>
+    <main class="main-content">
+      <div class="article-container">
+        <article><header class="module-header"><div class="module-kicker"><span>微观经济学 · 第 13 章 正外部性与公共物品 · § 13.3</span> <span class="status-pill status-pill-zh">简体中文译本</span></div><h1 class="module-title">公共物品</h1><p class="module-subtitle-en">Public Goods</p></header><div class="bilingual-header-bar"><div>简体中文译文</div><div>OpenStax English Original</div></div><div class="article-body"><div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>学习目标</span></div><div class="callout-body">
+<p>学完本节后，你将能够：</p>
+<ul>
+<li>以非排他性和非竞争性为标准识别公共物品</li>
+<li>解释搭便车者问题</li>
+<li>列举公共物品的若干供给来源</li>
+</ul>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>Learning Objectives</span></div><div class="callout-body">
+<p>By the end of this section, you will be able to:</p>
+<ul>
+<li>Identify a public good using nonexcludable and non-rival as criteria</li>
+<li>Explain the free rider problem</li>
+<li>Identify several sources of public goods</li>
+</ul>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>尽管新技术会产生正外部性，使新发明所带来社会收益的一半甚至三分之二溢出到他人手中，但发明者仍然能够获得一部分私人回报。然而，如果正外部性如此广泛，以至于私营企业根本无法指望从中获取任何社会收益，情况又会如何？我们将这类物品称为<span class="term" data-en="public good">公共物品（public good）</span>。国防支出便是公共物品的一个典型范例。让我们先界定公共物品的特征，探讨这些特征为何使私营企业难以供给公共物品，随后再考察政府如何介入以解决这一问题。</p>
+</div><div class="col-en"><p>Even though new technology creates positive externalities so that perhaps one-half or two-thirds of the social benefit of new inventions spills over to others, the inventor still receives some private return. What about a situation where the positive externalities are so extensive that private firms could not expect to receive any of the social benefit? We call this kind of good a <span class="term" data-en="public good">public good</span>. Spending on national defense is a good example of a public good. Let’s begin by defining the characteristics of a public good and discussing why these characteristics make it difficult for private firms to supply public goods. Then we will see how government may step in to address the issue.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="ch13mod03_01">公共物品的定义</h2>
+</div><div class="col-en"><h2 id="ch13mod03_01">The Definition of a Public Good</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>经济学家对公共物品有着严格定义，它未必涵盖所有由税收出资提供的物品。为了理解公共物品的界定特征，我们先考虑一种普通的私人物品，例如一块披萨。我们可以相当轻松地买卖一块披萨，因为它是独立且可明确界定归属的物品。然而，公共物品并不具备这种独立可分、界限分明的属性。</p>
+</div><div class="col-en"><p>Economists have a strict definition of a public good, and it does not necessarily include all goods financed through taxes. To understand the defining characteristics of a public good, first consider an ordinary private good, like a piece of pizza. We can buy and sell a piece of pizza fairly easily because it is a separate and identifiable item. However, public goods are not separate and identifiable in this way.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>相反，公共物品具有两大核心特征：非排他性与非竞争性。第一个特征是公共物品具有<span class="term" data-en="nonexcludable">非排他性（nonexcludable）</span>，意指排除某人使用该物品的成本极其高昂甚至在技术上无法实现。如果拉里（Larry）买了一块披萨这样的私人物品，他就可以阻止洛娜（Lorna）等其他人享用这块披萨。然而，一旦国防得以提供，它就会覆盖所有人：即便你强烈反对美国的国防政策或国防开支规模，国防依然保护着你。你无法选择不受保护，国防也无法在保护其他所有人的同时唯独将你排除在外。</p>
+</div><div class="col-en"><p>Instead, public goods have two defining characteristics: they are nonexcludable and non-rival. The first characteristic, that a public good is <span class="term" data-en="nonexcludable">nonexcludable</span>, means that it is costly or impossible to exclude someone from using the good. If Larry buys a private good like a piece of pizza, then he can exclude others, like Lorna, from eating that pizza. However, if national defense is provided, then it includes everyone. Even if you strongly disagree with America’s defense policies or with the level of defense spending, the national defense still protects you. You cannot choose to be unprotected, and national defense cannot protect everyone else and exclude you.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>公共物品的第二个主要特征是它具有<span class="term" data-en="non-rival">非竞争性（non-rival）</span>，意指当一个人消费该公共物品时，另一个人仍然可以同时消费它。对于披萨这样的私人物品，如果马克斯（Max）吃掉了这块披萨，米歇尔（Michelle）就无法再吃它——也就是说，两人在消费上存在竞争性。而对于国防这样的公共物品，马克斯享有国防保护并不会减少留给米歇尔的保护量，因此两人在这一领域是非竞争性的。</p>
+</div><div class="col-en"><p>The second main characteristic of a public good, that it is <span class="term" data-en="non-rival">non-rival</span>, means that when one person uses the public good, another can also use it. With a private good like pizza, if Max is eating the pizza then Michelle cannot also eat it; that is, the two people are rivals in consumption. With a public good like national defense, Max’s consumption of national defense does not reduce the amount left for Michelle, so they are non-rival in this area.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>许多政府服务都是公共物品的例证。例如，消防和警务服务很难做到只保护社区里部分居民的财产免遭火灾与盗窃，却让另一些居民完全处于无保护状态。保护一部分人必然意味着同时保护了其他人。</p>
+</div><div class="col-en"><p>A number of government services are examples of public goods. For instance, it would not be easy to provide fire and police service so that some people in a neighborhood would be protected from the burning and burglary of their property, while others would not be protected at all. Protecting some necessarily means protecting others, too.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>正外部性与公共物品是紧密相连的概念。公共物品具有正外部性，例如警务保护或公共卫生经费投入。不过，并非所有具有正外部性的商品和服务都是公共物品。教育投资具有巨大的正溢出效应，但仍可由私营公司提供；私营企业也可以投资开发苹果 iPad 等新发明，并在未能囊括全部社会收益的情况下依然获取利润。我们还可以将专利视为一种把新发明转化为具有排他性和竞争性的私人物品的尝试，从而在专利有效期内除发明者外无人能够擅自使用该发明。</p>
+</div><div class="col-en"><p>Positive externalities and public goods are closely related concepts. Public goods have positive externalities, like police protection or public health funding. Not all goods and services with positive externalities, however, are public goods. Investments in education have huge positive spillovers but can be provided by a private company. Private companies can invest in new inventions such as the Apple iPad and reap profits that may not capture all of the social benefits. We can also describe patents as an attempt to make new inventions into private goods, which are excludable and rivalrous, so that no one but the inventor can use them during the length of the patent.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="ch13mod03_02">公共物品的搭便车者问题</h2>
+</div><div class="col-en"><h2 id="ch13mod03_02">The Free Rider Problem of Public Goods</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>私营公司很难生产公共物品。如果像国防这样的商品或服务具有非排他性，以至于排除人们使用它的成本极高或根本做不到，企业又怎么能向人们收费呢？</p>
+
+</div><div class="col-en"><p>Private companies find it difficult to produce public goods. If a good or service is nonexcludable, like national defense, so that it is impossible or very costly to exclude people from using this good or service, then how can a firm charge people for it?</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-link-it-up" data-callout="link-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">↗</span>延伸阅读</span></div><div class="callout-body">
+<p>访问此<a href="https://openstax.org/l/freerider">网站</a>，阅读一篇探讨搭便车者与“糟糕音乐”之间联系的文章。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-link-it-up" data-callout="link-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">↗</span>Link It Up</span></div><div class="callout-body">
+<p>Visit this <a href="https://openstax.org/l/freerider">website</a> to read about a connection between free riders and “bad music.”</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>当个人就购买公共物品作出决策时，便可能出现<span class="term" data-en="free rider">搭便车者（free rider）</span>问题：人们有激励让他人为公共物品买单，自己则“搭便车”免费享用他人出资购买的成果。我们可以借用我们在<a href="m63855.html">垄断竞争与寡头垄断</a>一章中用来刻画寡头行为的囚徒困境博弈来表述搭便车者问题。</p>
+</div><div class="col-en"><p>When individuals make decisions about buying a public good, a <span class="term" data-en="free rider">free rider</span> problem can arise, in which people have an incentive to let others pay for the public good and then to “free ride” on the purchases of others. We can express the free rider problem in terms of the prisoner’s dilemma game, which we discussed as a representation of oligopoly in <a href="m63855.html">Monopolistic Competition and Oligopoly</a>.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>不过，囚徒困境本身就暗藏两难。请看下面的「实战演练」。</p>
+
+</div><div class="col-en"><p>There is a dilemma with the Prisoner’s Dilemma, though. See the Work It Out feature.</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-work-it-out" data-callout="work-it-out"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">▸</span>实战演练</span><span class="callout-title">囚徒困境的难题</span></div><div class="callout-body">
+<p>假设蕾切尔（Rachel）和塞缪尔（Samuel）两人正在考虑购买一项公共物品。当两人都从策略角度反复权衡各自选择时，囚徒困境的难题便浮现出来。</p>
+<p>步骤 1：蕾切尔会这样推理：如果塞缪尔不出钱，那我出钱就是傻瓜；而如果塞缪尔出钱，那我不出钱反而能占便宜。</p>
+<p>步骤 2：无论哪种情况，我都应当选择不出钱，而是指望当一个搭便车者，免费享用由塞缪尔买单的公共物品。</p>
+<p>步骤 3：塞缪尔对蕾切尔也会作出完全相同的推理。</p>
+<p>步骤 4：当双方都这样推理时，这项公共物品永远无法建成，双方也不会走向对所有人都最为有利的合作方案。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-work-it-out" data-callout="work-it-out"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">▸</span>Work It Out</span><span class="callout-title">The Problem with the Prisoner’s Dilemma</span></div><div class="callout-body">
+<p>Suppose two people, Rachel and Samuel, are considering purchasing a public good. The difficulty with the prisoner’s dilemma arises as each person thinks through their strategic choices.</p>
+<p>Step 1. Rachel reasons in this way: If Samuel does not contribute, then I would be a fool to contribute. However, if Samuel does contribute, then I can come out ahead by not contributing.</p>
+<p>Step 2. Either way, I should choose not to contribute, and instead hope that I can be a free rider who uses the public good paid for by Samuel.</p>
+<p>Step 3. Samuel reasons the same way about Rachel.</p>
+<p>Step 4. When both people reason in that way, the public good never gets built, and there is no movement to the option where everyone cooperates—which is actually best for all parties.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="ch13mod03_03">政府在为公共物品付费中的作用</h2>
+</div><div class="col-en"><h2 id="ch13mod03_03">The Role of Government in Paying for Public Goods</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>解决公共物品付费难题的关键在于找到一种机制，确保每个人都作出贡献并防范搭便车者。例如，如果人们通过政治程序达成一致，同意缴纳税款并就公共物品的供给数量作出集体决策，他们便能借助法律强制要求每个人出资，从而破解搭便车者问题。</p>
+</div><div class="col-en"><p>The key insight in paying for public goods is to find a way of assuring that everyone will make a contribution and to prevent free riders. For example, if people come together through the political process and agree to pay taxes and make group decisions about the quantity of public goods, they can defeat the free rider problem by requiring, through the law, that everyone contributes.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>然而，政府支出和税收并非供给公共物品的唯一方式。在某些情形下，市场同样能够生产公共物品。例如，不妨想想广播电台：无线电信号一旦播发出去，便极难阻止任何人接收，因此它具有非排他性；同时，一个人收听广播信号并不会妨碍其他人一起收听，因此它具有非竞争性。基于这些特点，传统无线广播几乎不可能直接向听众收费。</p>
+</div><div class="col-en"><p>However, government spending and taxes are not the only way to provide public goods. In some cases, markets can produce public goods. For example, think about radio. It is nonexcludable, since once the radio signal is broadcast, it would be very difficult to stop someone from receiving it. It is non-rival, since one person listening to the signal does not prevent others from listening as well. Because of these features, it is practically impossible to charge listeners directly for listening to conventional radio broadcasts.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>广播电台由此找到了一种通过出售广告获取收入的商业模式——这相当于通过占用听众的部分时间，以间接方式向听众“收费”。归根结底，购买广告所宣传商品的消费者也在为广播服务买单，因为商家会将广告费用计入产品成本之中。而在较近的发展中，天狼星 XM（SiriusXM）等卫星广播公司则通过定期收取订阅费来提供无广告流媒体音乐服务。不过在这种模式下，产品变成了具有排他性的——只有缴纳订阅费的用户才能接收广播内容。</p>
+</div><div class="col-en"><p>Radio has found a way to collect revenue by selling advertising, which is an indirect way of “charging” listeners by taking up some of their time. Ultimately, consumers who purchase the goods advertised are also paying for the radio service, since the station builds in the cost of advertising into the product cost. In a more recent development, satellite radio companies, such as SiriusXM, charge a regular subscription fee for streaming music without commercials. In this case, however, the product is excludable—only those who pay for the subscription will receive the broadcast.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>还有一些公共物品将免费公共供给与特定用途收费结合起来：例如，免费向公众开放的城市公园，政府可能会对停车、预订特定野餐场地以及小吃摊出售的食品收取费用。</p>
+
+</div><div class="col-en"><p>Some public goods will also have a mixture of public provision at no charge along with fees for some purposes, like a public city park that is free to use, but the government charges a fee for parking your car, for reserving certain picnic grounds, and for food sold at a refreshment stand.</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-link-it-up" data-callout="link-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">↗</span>延伸阅读</span></div><div class="callout-body">
+<p>阅读这篇<a href="https://openstax.org/l/governmentpay">文章</a>，了解经济学家认为政府应当为哪些项目买单。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-link-it-up" data-callout="link-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">↗</span>Link It Up</span></div><div class="callout-body">
+<p>Read this <a href="https://openstax.org/l/governmentpay">article</a> to find out what economists say the government should pay for.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>在其他一些情形下，我们可以借助社会压力和个人呼吁，而非法律强制力，来减少搭便车者的数量并为公共物品筹集资源。例如，邻里居民有时会自发组建协会，开展社区美化项目或在入夜后组织巡逻以遏制犯罪。在低收入国家，当社会压力强烈敦促所有农户共同参与时，同一地区的农民可能会齐心协力兴修惠及众人的大型灌溉工程。许多筹款活动——包括为地方慈善机构募集善款以及为高等院校筹集捐赠基金——都可以被视为运用社会压力来抑制搭便车行为，并促成能够带来公共福祉的结果。</p>
+</div><div class="col-en"><p>In other cases, we can use social pressures and personal appeals, rather than the force of law, to reduce the number of free riders and to collect resources for the public good. For example, neighbors sometimes form an association to carry out beautification projects or to patrol their area after dark to discourage crime. In low-income countries, where social pressure strongly encourages all farmers to participate, farmers in a region may come together to work on a large irrigation project that will benefit all. We can view many fundraising efforts, including raising money for local charities and for the endowments of colleges and universities, as an attempt to use social pressure to discourage free riding and to generate the outcome that will produce a public benefit.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="ch13mod03_04">公共资源与“公地悲剧”</h2>
+</div><div class="col-en"><h2 id="ch13mod03_04">Common Resources and the “Tragedy of the Commons”</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>有些物品并不能简单划归为私人物品或公共物品。虽然披萨很容易归类为私人物品，城市公园也容易归类为公共物品，但对于那些既具有非排他性又具有竞争性的物品——例如女王凤凰螺（queen conch）——又该如何看待呢？</p>
+</div><div class="col-en"><p>There are some goods that do not fall neatly into the categories of private good or public good. While it is easy to classify a pizza as a private good and a city park as a public good, what about an item that is nonexcludable and rivalrous, such as the queen conch?</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>在加勒比海，女王凤凰螺是一种栖息在浅水海草区的大型海洋软体动物。那里的海水极浅且清澈见底，一名潜水员一天之内就能捕捞到许多凤凰螺。凤凰螺肉不仅是当地美味佳肴和日常饮食的重要组成部分，其硕大华丽的螺壳也深受艺术家青睐，并由工匠加工成各类工艺品。由于几乎任何拥有一艘小船、一根呼吸管和一副潜水镜的人都能参与捕捞，凤凰螺本质上具有非排他性；但与此同时，捕捞凤凰螺又具有竞争性——一旦某位潜水员捕走了一只凤凰螺，其他潜水员就无法再捕到它。</p>
+</div><div class="col-en"><p>In the Caribbean, the queen conch is a large marine mollusk that lives in shallow waters of sea grass. These waters are so shallow, and so clear, that a single diver may harvest many conch in a single day. Not only is conch meat a local delicacy and an important part of the local diet, but artists use the large ornate shells and craftsmen transform them. Because almost anyone with a small boat, snorkel, and mask, can participate in the conch harvest, it is essentially nonexcludable. At the same time, fishing for conch is rivalrous. Once a diver catches one conch another diver cannot catch it.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>我们将具有非排他性和竞争性的物品称为<span class="term" data-en="common resources">公共资源（common resources）</span>。由于加勒比海的水域向所有捕螺渔民敞开，而且<em>你</em>捕走的每一只凤凰螺都是<em>我</em>再也捕不到的凤凰螺，渔民们往往会过度捕捞像凤凰螺这样的公共资源。</p>
+</div><div class="col-en"><p>We call goods that are nonexcludable and rivalrous <span class="term" data-en="common resources">common resources</span>. Because the waters of the Caribbean are open to all conch fishermen, and because any conch that <em>you</em> catch is a conch that <em>I</em> cannot catch, fishermen tend to overharvest common resources like the conch.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>公共资源遭过度开采并非新鲜事，但生态学家加勒特·哈丁（Garret Hardin）于 1968 年在《科学》（<em>Science</em>）杂志发表的一篇文章中，为这一问题贴上了“公地悲剧”（tragedy of the commons）的标签。经济学家将其视为产权问题：既然没有人拥有海洋，也没有人拥有在海底沙地上爬行的凤凰螺，便没有任何个人有激励去保护这项资源并负责任地捕捞。为了解决凤凰螺及其他海洋渔业过度捕捞的问题，经济学家提倡采取捕捞许可证、捕捞限额和缩短捕捞季等简便措施。近年来更常采用的一种做法是推行捕捞配额份额（catch shares），即由监管机构设定总允许捕捞量，再将该总量的相应份额分配给各渔民；捕捞配额份额似乎有助于放缓“竞相捕捞”的势头。当某一物种的种群数量跌至危急低点时，政府甚至会全面禁止捕捞，直到生物学家认定其种群恢复到可持续水平为止。事实上，女王凤凰螺正是如此——自 1986 年以来，美国政府事实上已全面禁止捕捞女王凤凰螺。</p>
+</div><div class="col-en"><p>The problem of overharvesting common resources is not a new one, but ecologist Garret Hardin put the tag “tragedy of the commons” to the problem in a 1968 article in the magazine <em>Science</em>. Economists view this as a problem of property rights. Since nobody owns the ocean, or the conch that crawl on the sand beneath it, no one individual has an incentive to protect that resource and responsibly harvest it. To address the issue of overharvesting conch and other marine fisheries, economists have advocated simple devices like fishing licenses, harvest limits, and shorter fishing seasons. One approach that has been turned to more recently is the implementation of catch shares, whereby regulators establish a total allowable catch, and then fishermen are allocated a portion of that total allowable catch. Catch shares appear to slow the race to fish. When the population of a species drops to critically low numbers, governments have even banned the harvest until biologists determine that the population has returned to sustainable levels. In fact, such is the case with the conch, the harvesting of which the government has effectively banned in the United States since 1986.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>“公地悲剧”已成为讨论各类公共资源时频繁运用的经济与社会分析框架，甚至延伸至开放媒体资源库和在线图书馆等数字资源领域。著名经济学家、首位获得诺贝尔经济学奖的女性埃莉诺·奥斯特罗姆（Elinor Ostrom）则提出了一种截然不同的视角，有时被称为“非公地悲剧”（non-tragedy of the commons）。在印度尼西亚、肯尼亚、美国缅因州和尼泊尔等迥异地区开展大量实地调研后，她质疑了这样一种观点，即人们唯有在监管法律和产权制度的强制约束下才不会耗竭公共资源。她指出，共同耕作共享土地的农民完全能够通过沟通与协作，在长期内实现农田效益最大化并加以保护。她认为，当从某项资源中获益最多的人就近生活在该资源周边时（例如直接服务于某座城镇的农田），在没有外部干预的情况下，这项资源反而能得到更好的管理。</p>
+
+</div><div class="col-en"><p>The tragedy of the commons is a frequent economic and social framework for discussions about a range of common resources, even extending into digital resources such as open media repositories and online libraries. Prominent economist Elinor Ostrom, the first woman to receive the Nobel Prize in Economics, proposed an alternate version, sometimes referred to as the "non-tragedy of the commons." After extensive fieldwork in areas as diverse as Indonesia, Kenya, Maine (U.S.), and Nepal, she challenged the notion that people would only avoid depletion of common resources if they were forced to by regulatory laws and property rights. She noted that farmers working shared land could communicate and cooperate in order to maximize and preserve the fields over time. She argued that when those who benefit most from a resource are in close proximity to it (like a farm field that directly serves a town), the resource is better managed without external influence.</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-link-it-up" data-callout="link-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">↗</span>延伸阅读</span></div><div class="callout-body">
+<p>访问此<a href="https://openstax.org/l/queenconch">网站</a>，了解关于女王凤凰螺产业的更多信息。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-link-it-up" data-callout="link-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">↗</span>Link It Up</span></div><div class="callout-body">
+<p>Visit this <a href="https://openstax.org/l/queenconch">website</a> for more on the queen conch industry.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="ch13mod03_05">公共卫生项目中的正外部性</h2>
+</div><div class="col-en"><h2 id="ch13mod03_05">Positive Externalities in Public Health Programs</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>过去几个世纪里，人类生活水平最令人瞩目的变化之一便是预期寿命的大幅延长。科学家认为，数千年前人类的预期寿命仅有 20 至 30 岁。到 1900 年，美国人的平均预期寿命为 47 岁；到 2015 年，预期寿命达到 79 岁；受新冠疫情（COVID-19）影响，2020 年预期寿命略微回落至 77 岁。人类历史上绝大多数预期寿命的增长都发生在 20 世纪。</p>
+</div><div class="col-en"><p>One of the most remarkable changes in the standard of living in the last several centuries is that people are living longer. Scientists believe that, thousands of years ago, human life expectancy ranged between 20 to 30 years. By 1900, average life expectancy in the United States was 47 years. By 2015, life expectancy was 79 years; due to COVID-19, life expectancy declined slightly to 77 years in 2020. Most of the gains in life expectancy in the history of the human race happened in the twentieth century.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>预期寿命的跃升似乎源于三大主要因素。首先，清洁饮用水供应系统与人类排泄物处理系统的建成，有效阻断了许多疾病的传播。其次，公众日常行为习惯的改变增进了健康：例如，20 世纪初，人们逐渐认识到在用瓶子盛放食物和婴儿牛奶前先将其煮沸、勤洗手以及防止苍蝇接触食物的重要性；较近期的行为改变则包括吸烟人数的减少以及防控性传播疾病的预防措施。第三，医学进步发挥了巨大作用：1890 年至 1930 年间，科学家相继研制出白喉、霍乱、百日咳、肺结核、破伤风和黄热病疫苗；1941 年发现的青霉素[译注：英国细菌学家弗莱明实于 1928 年发现青霉素，1941 年为青霉素首次开展人体临床试验并推动大规模医学应用之年。]催生了一系列抗生素药物，使传染病得以有效控制；近几十年来，降低高血压风险的药物也在延长人类寿命方面产生了显著成效。</p>
+</div><div class="col-en"><p>The rise in life expectancy seems to stem from three primary factors. First, systems for providing clean water and disposing of human waste helped to prevent the transmission of many diseases. Second, changes in public behavior have advanced health. Early in the twentieth century, for example, people learned the importance of boiling bottles before using them for food storage and baby’s milk, washing their hands, and protecting food from flies. More recent behavioral changes include reducing the number of people who smoke tobacco and precautions to limit sexually transmitted diseases. Third, medicine has played a large role. Scientists developed immunizations for diphtheria, cholera, pertussis, tuberculosis, tetanus, and yellow fever between 1890 and 1930. Penicillin, discovered in 1941, led to a series of other antibiotic drugs for bringing infectious diseases under control. In recent decades, drugs that reduce the risks of high blood pressure have had a dramatic effect in extending lives.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>这些公共卫生领域的进步无一不与正外部性和公共物品密切相关。公共卫生官员在 20 世纪初（1900 年代初）向母亲们普及卫生习惯，并在 20 世纪末（1900 年代末）倡导减少吸烟；政府出资兴建了许多公共环卫系统和雨水排污管道，因为它们具备公共物品的核心特征；在 20 世纪，许多重大医学发现源自政府或大学资助的科学研究，而专利与知识产权则为私人发明者提供了额外激励。从经济学角度而言，强制要求接种疫苗的理由在于：它不仅惠及接种者本人，更防止了疾病向他人溢出传播。</p>
+
+</div><div class="col-en"><p>These advances in public health have all been closely linked to positive externalities and public goods. Public health officials taught hygienic practices to mothers in the early 1900s and encouraged less smoking in the late 1900s. Government funded many public sanitation systems and storm sewers because they have the key traits of public goods. In the twentieth century, many medical discoveries emerged from government or university-funded research. Patents and intellectual property rights provided an additional incentive for private inventors. The reason for requiring immunizations, phrased in economic terms, is that it prevents spillovers of illness to others—as well as helping the person immunized.</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-bring-it-home" data-callout="bring-it-home"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◆</span>回归现实</span><span class="callout-title">“旅行者一号”的深远惠益</span></div><div class="callout-body">
+<p>在我们赞叹 NASA 太空项目所带来的技术溢出效应的同时，也应当承认这些收益并未被所有人平等分享。乔治梅森大学（George Mason University）教授<span class="term" data-en="tyler cowen">泰勒·考恩（Tyler Cowen）</span>等经济学家观察到越来越多证据表明，能够接触到飞速发展的技术的人群与无法接触这些技术的人群之间的鸿沟正在不断拉大。正如考恩在其 2013 年出版的著作《平庸时代终结：推动美国超越大停滞时代》（<em>Average Is Over: Powering America Beyond the Age of the Great Stagnation</em>）中所指出的，获取技术与信息方面的不平等将进一步加剧技能不平等，并最终扩大工资收入与全球生活水平的差距。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-bring-it-home" data-callout="bring-it-home"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◆</span>Bring It Home</span><span class="callout-title">The Benefits of Voyager I Endure</span></div><div class="callout-body">
+<p>While we applaud the technology spillovers of NASA’s space projects, we should also acknowledge that those benefits are not shared equally. Economists like <span class="term" data-en="tyler cowen">Tyler Cowen</span>, a professor at George Mason University, are seeing increasing evidence of a widening gap between those who have access to rapidly improving technology, and those who do not. According to Cowen, author of the 2013 book, <em>Average Is Over: Powering America Beyond the Age of the Great Stagnation</em>, this inequality in access to technology and information is going to deepen the inequality in skills, and ultimately, in wages and global standards of living.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="summary">
+<h2 id="ch13mod03_summ">核心概念与小结</h2>
+<p>公共物品具有两大关键特征：非排他性与非竞争性。非排他性指一名使用者要排除他人使用该物品成本极高或根本不可能；非竞争性指当一个人使用该物品时，并不会妨碍他人同时使用。由于搭便车者会试图在不付费的情况下享用公共物品，市场往往难以有效生产公共物品。我们可以通过采取措施确保公共物品的使用者为其付费来克服搭便车者问题，这类措施包括政府干预、社会压力，以及市场在特定情境下探索出的收费模式。</p>
+</section>
+</div><div class="col-en"><section class="summary">
+<h2 id="ch13mod03_summ">Key Concepts and Summary</h2>
+<p>A public good has two key characteristics: it is nonexcludable and non-rival. Nonexcludable means that it is costly or impossible for one user to exclude others from using the good. Non-rival means that when one person uses the good, it does not prevent others from using it. Markets often have a difficult time producing public goods because free riders will attempt to use the public good without paying for it. One can overcome the free rider problem through measures to assure that users of the public good pay for it. Such measures include government actions, social pressures, and specific situations where markets have discovered a way to collect payments.</p>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="self-check-questions">
+<h2 id="ch13mod03_sques">自测题</h2>
+<div class="exercise" id="ch13mod03_sques01" data-num="15">
+<p><strong>15.</strong> 下列哪些商品或服务具有非排他性？</p>
+<ol>
+<li><strong>(a)</strong> 警务保护</li>
+<li><strong>(b)</strong> 卫星传输节目的流媒体音乐</li>
+<li><strong>(c)</strong> 道路</li>
+<li><strong>(d)</strong> 初等教育</li>
+<li><strong>(e)</strong> 移动电话服务</li>
+</ol>
+<details class="solution" id="ch13mod03_sques01s">
+<summary>参考答案</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> 一旦公民受到免遭犯罪侵害的保护，就很难将某个人排除在这种保护之外，因此它具有非排他性。</li>
+<li><strong>(b)</strong> 天狼星 XM（SiriusXM）等部分卫星广播服务按订阅费出售，因此具有排他性。</li>
+<li><strong>(c)</strong> 道路建成后很难将人排除在外，不过收费公路可以排除未付费者。</li>
+<li><strong>(d)</strong> 初等教育可由私营机构提供，因此具有排他性。</li>
+<li><strong>(e)</strong> 运营商出售移动电话服务，并将未付费者排除在外。</li>
+</ol>
+</div>
+</details>
+</div>
+<div class="exercise" id="ch13mod03_sques02" data-num="16">
+<p><strong>16.</strong> 下列物品在消费上是否具有非竞争性？</p>
+<ol>
+<li><strong>(a)</strong> 一块披萨</li>
+<li><strong>(b)</strong> 笔记本电脑</li>
+<li><strong>(c)</strong> 公共广播电台</li>
+<li><strong>(d)</strong> 蛋筒冰淇淋</li>
+</ol>
+<details class="solution" id="ch13mod03_sques02s">
+<summary>参考答案</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> 两个人无法同时享用同一块披萨，因此像披萨这样的私人物品具有竞争性。</li>
+<li><strong>(b)</strong> 两个人无法同时使用一台笔记本电脑，因此它在消费上具有竞争性。</li>
+<li><strong>(c)</strong> 任何拥有收音机的人都能收听公共广播，许多人可以同时收听——该物品具有非竞争性。</li>
+<li><strong>(d)</strong> 两个人很难同时吃同一个蛋筒冰淇淋，因此它在消费上具有竞争性。</li>
+</ol>
+</div>
+</details>
+</div>
+</section>
+</div><div class="col-en"><section class="self-check-questions">
+<h2 id="ch13mod03_sques">Self-Check Questions</h2>
+<div class="exercise" id="ch13mod03_sques01" data-num="15">
+<p><strong>15.</strong> Which of the following goods or services are nonexcludable?</p>
+<ol>
+<li><strong>(a)</strong> police protection</li>
+<li><strong>(b)</strong> streaming music from satellite transmission programs</li>
+<li><strong>(c)</strong> roads</li>
+<li><strong>(d)</strong> primary education</li>
+<li><strong>(e)</strong> cell phone service</li>
+</ol>
+<details class="solution" id="ch13mod03_sques01s">
+<summary>Solution</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> Once citizens are protected from crime, it is difficult to exclude someone from this protection, so it is nonexcludable.</li>
+<li><strong>(b)</strong> Some satellite radio services, such as SiriusXM, are sold by subscription fee, so it is excludable.</li>
+<li><strong>(c)</strong> Once a road is built it is difficult to exclude people, although toll roads can exclude non-payers.</li>
+<li><strong>(d)</strong> Primary education can be provided by private companies and so it is excludable.</li>
+<li><strong>(e)</strong> Companies sell cell phone service and exclude those who do not pay.</li>
+</ol>
+</div>
+</details>
+</div>
+<div class="exercise" id="ch13mod03_sques02" data-num="16">
+<p><strong>16.</strong> Are the following goods non-rival in consumption?</p>
+<ol>
+<li><strong>(a)</strong> slice of pizza</li>
+<li><strong>(b)</strong> laptop computer</li>
+<li><strong>(c)</strong> public radio</li>
+<li><strong>(d)</strong> ice cream cone</li>
+</ol>
+<details class="solution" id="ch13mod03_sques02s">
+<summary>Solution</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> Two people cannot enjoy the same slice of pizza at the same time, so private goods, such as a slice of pizza, are rivalrous.</li>
+<li><strong>(b)</strong> Two people cannot use one laptop at the same time, so they are rivalrous in consumption.</li>
+<li><strong>(c)</strong> Public radio can be heard by anyone with a radio, so many people can listen at the same time—the good is nonrivalrous.</li>
+<li><strong>(d)</strong> It is difficult for two people to simultaneously eat an ice cream cone, so it is rivalrous in consumption.</li>
+</ol>
+</div>
+</details>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="review-questions">
+<h2 id="ch13mod03_rques">复习题</h2>
+<div class="exercise" id="ch13mod03_rques01" data-num="17">
+<p><strong>17.</strong> 公共物品的两大核心特征是什么？</p>
+</div>
+<div class="exercise" id="ch13mod03_rques02" data-num="18">
+<p><strong>18.</strong> 请列举两种公共物品，并解释它们为何属于公共物品。</p>
+</div>
+<div class="exercise" id="ch13mod03_rques03" data-num="19">
+<p><strong>19.</strong> 什么是搭便车者问题？</p>
+</div>
+<div class="exercise" id="ch13mod03_rques04" data-num="20">
+<p><strong>20.</strong> 请解释为什么由联邦政府出资提供国防。</p>
+</div>
+</section>
+</div><div class="col-en"><section class="review-questions">
+<h2 id="ch13mod03_rques">Review Questions</h2>
+<div class="exercise" id="ch13mod03_rques01" data-num="17">
+<p><strong>17.</strong> What are the two key characteristics of public goods?</p>
+</div>
+<div class="exercise" id="ch13mod03_rques02" data-num="18">
+<p><strong>18.</strong> Name two public goods and explain why they are public goods.</p>
+</div>
+<div class="exercise" id="ch13mod03_rques03" data-num="19">
+<p><strong>19.</strong> What is the free rider problem?</p>
+</div>
+<div class="exercise" id="ch13mod03_rques04" data-num="20">
+<p><strong>20.</strong> Explain why the federal government funds national defense.</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="critical-thinking">
+<h2 id="ch13mod03_ctques">批判性思考题</h2>
+<div class="exercise" id="ch13mod03_ctques01" data-num="21">
+<p><strong>21.</strong> 美国公共广播电视公司（PBS）等公共电视台是如何试图克服搭便车者问题的？</p>
+</div>
+<div class="exercise" id="ch13mod03_ctques02" data-num="22">
+<p><strong>22.</strong> 为什么在 ESPN 上播出的一场橄榄球赛属于准公共物品，而在 NBC、CBS 或 ABC 上播出的比赛则属于公共物品？</p>
+</div>
+<div class="exercise" id="ch13mod03_ctques03" data-num="23">
+<p><strong>23.</strong> 请举出两个由联邦政府提供、但在经济学分类上属于私人物品或服务的例子。</p>
+</div>
+<div class="exercise" id="ch13mod03_ctques04" data-num="24">
+<p><strong>24.</strong> 广播电台、龙卷风警报器、灯塔和路灯都具有非竞争性和非排他性，因此均属于公共物品。那么，为什么政府负责提供龙卷风警报器、路灯和灯塔，却不提供广播电台（PBS 旗下台站除外）？</p>
+</div>
+</section>
+</div><div class="col-en"><section class="critical-thinking">
+<h2 id="ch13mod03_ctques">Critical Thinking Questions</h2>
+<div class="exercise" id="ch13mod03_ctques01" data-num="21">
+<p><strong>21.</strong> How do public television stations, like PBS, try to overcome the free rider problem?</p>
+</div>
+<div class="exercise" id="ch13mod03_ctques02" data-num="22">
+<p><strong>22.</strong> Why is a football game on ESPN a quasi-public good but a game on the NBC, CBS, or ABC is a public good?</p>
+</div>
+<div class="exercise" id="ch13mod03_ctques03" data-num="23">
+<p><strong>23.</strong> Provide two examples of goods/services that are classified as private goods/services even though they are provided by a federal government.</p>
+</div>
+<div class="exercise" id="ch13mod03_ctques04" data-num="24">
+<p><strong>24.</strong> Radio stations, tornado sirens, light houses, and street lights are all public goods in that all are nonrivalrous and nonexclusionary. Therefore why does the government provide tornado sirens, street lights and light houses but not radio stations (other than PBS stations)?</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="problems">
+<h2 id="ch13mod03_prob">计算与应用题</h2>
+<div class="exercise" id="ch13mod03_prob01" data-num="25">
+<p><strong>25.</strong> 贝基（Becky）和萨拉（Sarah）是一对合住一间卧室的姐妹。她们的房间很容易变得乱糟糟，父母总叮嘱她们整理房间。以下列出了贝基和萨拉花时间打扫房间的成本与收益：如果贝基和萨拉一起打扫，两人各花 2 小时就能拥有一间整洁的房间；如果贝基决定不打扫而由萨拉独自包揽全部清扫工作，萨拉就要花 10 小时打扫（贝基花 0 小时），但萨拉会筋疲力尽；反之，如果萨拉决定不打扫，贝基同样会面临如此境况——贝基花 10 小时且精疲力竭；如果两个女孩都决定不打扫，她们就都只能住在一间脏乱的房间里。</p>
+<ol>
+<li><strong>(a)</strong> 对贝基和萨拉而言，最好的结果是什么？最坏的结果又是什么？（绘制一张囚徒困境博弈表会对你的分析有所帮助。）</li>
+<li><strong>(b)</strong> 遗憾的是，我们知道最优结果很可能不会发生，这对姐妹反而很可能会选择最坏的结果。请解释贝基和萨拉的推理逻辑何以导致两人都走向最坏的结果。</li>
+</ol>
+</div>
+</section>
+</div><div class="col-en"><section class="problems">
+<h2 id="ch13mod03_prob">Problems</h2>
+<div class="exercise" id="ch13mod03_prob01" data-num="25">
+<p><strong>25.</strong> Becky and Sarah are sisters who share a room. Their room can easily get messy, and their parents are always telling them to tidy it. Here are the costs and benefits to both Becky and Sarah, of taking the time to clean their room: If both Becky and Sarah clean, they each spend two hours and get a clean room. If Becky decides not to clean and Sarah does all the cleaning, then Sarah spends 10 hours cleaning (Becky spends 0) but Sarah is exhausted. The same would occur for Becky if Sarah decided not to clean—Becky spends 10 hours and becomes exhausted. If both girls decide not to clean, they both have a dirty room.</p>
+<ol>
+<li><strong>(a)</strong> What is the best outcome for Becky and Sarah? What is the worst outcome? (It would help you to construct a prisoner’s dilemma table.)</li>
+<li><strong>(b)</strong> Unfortunately, we know that the optimal outcome will most likely not happen, and that the sisters probably will choose the worst one instead. Explain what it is about Becky’s and Sarah’s reasoning that will lead them both to choose the worst outcome.</li>
+</ol>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="references">
+<h2 id="ch13mod03_ref">参考文献</h2>
+<p>Cowen, Tyler. <em>Average Is Over: Powering America Beyond the Age of the Great Stagnation</em>. Dutton Adult, 2013.</p>
+<p>Hardin, Garret. “The Tragedy of the Commons.” <em>Science</em> 162 (3859): 1243–48 (1968).</p>
+</section>
+</div><div class="col-en"><section class="references">
+<h2 id="ch13mod03_ref">References</h2>
+<p>Cowen, Tyler. <em>Average Is Over: Powering America Beyond the Age of the Great Stagnation</em>. Dutton Adult, 2013.</p>
+<p>Hardin, Garret. “The Tragedy of the Commons.” <em>Science</em> 162 (3859): 1243–48 (1968).</p>
+</section>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="glossary">核心术语表</h2>
+</div><div class="col-en"><h2 id="glossary">Glossary</h2>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><dl>
+<dt data-en="free rider">搭便车者（free rider）</dt>
+<dd>希望由他人为公共物品付费、自己却打算免费享用该物品的人；如果许多人都充当搭便车者，公共物品可能根本无法得到供给。</dd>
+<dt data-en="nonexcludable">非排他性（nonexcludable）</dt>
+<dd>排除某人使用某一物品的成本极高或根本不可能，因而难以对其收费的属性。</dd>
+<dt data-en="nonrivalrous">非竞争性（nonrivalrous）</dt>
+<dd>即使一个人正在使用某一物品，其他人依然可以同时使用的属性。</dd>
+<dt data-en="public good">公共物品（public good）</dt>
+<dd>同时具有非排他性和非竞争性、因而市场生产者很难将其单独出售给个别消费者的物品。</dd>
+</dl></div><div class="col-en"><dl>
+<dt data-en="free rider">free rider</dt>
+<dd>those who want others to pay for the public good and then plan to use the good themselves; if many people act as free riders, the public good may never be provided</dd>
+<dt data-en="nonexcludable">nonexcludable</dt>
+<dd>when it is costly or impossible to exclude someone from using the good, and thus hard to charge for it</dd>
+<dt data-en="nonrivalrous">nonrivalrous</dt>
+<dd>even when one person uses the good, others can also use it</dd>
+<dt data-en="public good">public good</dt>
+<dd>good that is nonexcludable and non-rival, and thus is difficult for market producers to sell to individual consumers</dd>
+</dl></div></div></div><nav class="pager" aria-label="章节导航"><a class="pager-card pager-prev" href="m63699.html"><span class="pager-dir">← 上一节</span><span class="pager-title">13.2 政府如何鼓励创新</span></a><a class="pager-card pager-next" href="m63935.html"><span class="pager-dir">下一节 →</span><span class="pager-title">14.0 劳动力市场与收入简介</span></a></nav></article>
+        <footer class="site-footer">
+          <div>
+            <strong>经济学原理（第三版）</strong>（原著：<em>Principles of Economics 3e</em>，OpenStax / Rice University）。
+            原著由 <a href="https://openstax.org/details/books/principles-economics-3e" target="_blank" rel="noopener">OpenStax</a> 依据 CC BY 4.0 协议公开发布；本简体中文译本及重绘矢量图表采用
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 协议发布。
+            <a href="about.html">查看完整版权与致谢声明</a>。
+          </div>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <div id="search-backdrop" class="search-backdrop" role="dialog" aria-modal="true" aria-label="全书搜索">
+    <div class="search-dialog">
+      <div class="search-input-wrap">
+        <span>🔍</span>
+        <input id="search-modal-input" class="search-modal-input" type="search" placeholder="搜索中英文正文、章节标题或核心术语…" autocomplete="off" />
+        <span class="kbd-hint">ESC</span>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="assets/glossary_data.js"></script>
+  <script src="assets/search_index.js"></script>
+  <script src="assets/web.js"></script>
+</body>
+</html>

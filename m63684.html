@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>16.1 不完全信息与信息不对称问题 — 经济学原理（第三版）</title>
+  <link rel="stylesheet" href="assets/katex/katex.min.css" />
+  <link rel="stylesheet" href="assets/web.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button type="button" id="btn-sidebar" class="tool-btn tool-btn-icon" title="展开/收起目录" aria-label="切换目录">☰</button>
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark">经</span>
+        <span>经济学原理（第三版）</span>
+      </a>
+      <span class="breadcrumb-sep">/</span>
+      <span class="topbar-crumb">第 16 章 信息、风险与保险 / 不完全信息与信息不对称问题</span>
+    </div>
+    <div class="topbar-right">
+      <button type="button" id="btn-bilingual" class="tool-btn" title="切换纯中文与中英双语对照视图">纯中文 / 对照</button>
+      <button type="button" id="btn-search" class="tool-btn" title="全文检索 (Ctrl+K 或 /)">🔍 搜索 <span class="kbd-hint">/</span></button>
+      <button type="button" id="btn-font-dec" class="tool-btn tool-btn-icon" title="缩小字号" aria-label="缩小字号">A-</button>
+      <button type="button" id="btn-font-inc" class="tool-btn tool-btn-icon" title="增大字号" aria-label="增大字号">A+</button>
+      <button type="button" id="btn-theme" class="tool-btn" title="切换深浅主题">☾ 深色</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="全书目录"><div class="sidebar-nav-links"><a class="sidebar-pill" href="index.html">首页</a><a class="sidebar-pill" href="glossary.html">术语表</a><a class="sidebar-pill" href="about.html">版权</a></div><div class="toc-part-label">前言与导读</div><details class="toc-chapter"><summary class="toc-chapter-summary">前言</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64268.html"><span>前言</span></a></li></ul></details><div class="toc-part-label">微观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 1 章 欢迎走进经济学！</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63579.html"><span class="toc-sec-num">1.0</span><span>导言</span></a></li><li><a class="toc-module-link" href="m63580.html"><span class="toc-sec-num">1.1</span><span>什么是经济学，它为何如此重要？</span></a></li><li><a class="toc-module-link" href="m63581.html"><span class="toc-sec-num">1.2</span><span>微观经济学与宏观经济学</span></a></li><li><a class="toc-module-link" href="m63582.html"><span class="toc-sec-num">1.3</span><span>经济学家如何运用理论与模型理解经济问题</span></a></li><li><a class="toc-module-link" href="m63584.html"><span class="toc-sec-num">1.4</span><span>如何组织经济体：经济体制概览</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 2 章 稀缺世界中的选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63593.html"><span class="toc-sec-num">2.0</span><span>稀缺世界中的选择简介</span></a></li><li><a class="toc-module-link" href="m63594.html"><span class="toc-sec-num">2.1</span><span>个人如何基于预算约束作出选择</span></a></li><li><a class="toc-module-link" href="m63610.html"><span class="toc-sec-num">2.2</span><span>生产可能性边界与社会选择</span></a></li><li><a class="toc-module-link" href="m63611.html"><span class="toc-sec-num">2.3</span><span>回应针对经济学思维方式的质疑</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 3 章 需求与供给</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63600.html"><span class="toc-sec-num">3.0</span><span>需求与供给简介</span></a></li><li><a class="toc-module-link" href="m63601.html"><span class="toc-sec-num">3.1</span><span>商品与服务市场中的需求、供给与均衡</span></a></li><li><a class="toc-module-link" href="m63602.html"><span class="toc-sec-num">3.2</span><span>商品与服务的需求移动与供给移动</span></a></li><li><a class="toc-module-link" href="m63603.html"><span class="toc-sec-num">3.3</span><span>均衡价格与均衡数量的变动：四步分析法</span></a></li><li><a class="toc-module-link" href="m63604.html"><span class="toc-sec-num">3.4</span><span>价格上限与价格下限</span></a></li><li><a class="toc-module-link" href="m63605.html"><span class="toc-sec-num">3.5</span><span>需求、供给与效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 4 章 劳动力市场与金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63595.html"><span class="toc-sec-num">4.0</span><span>劳动力市场与金融市场简介</span></a></li><li><a class="toc-module-link" href="m63596.html"><span class="toc-sec-num">4.1</span><span>劳动力市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63597.html"><span class="toc-sec-num">4.2</span><span>金融市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63599.html"><span class="toc-sec-num">4.3</span><span>作为高效信息传递机制的市场体系</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 5 章 弹性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63915.html"><span class="toc-sec-num">5.0</span><span>弹性简介</span></a></li><li><a class="toc-module-link" href="m63916.html"><span class="toc-sec-num">5.1</span><span>需求价格弹性与供给价格弹性</span></a></li><li><a class="toc-module-link" href="m63917.html"><span class="toc-sec-num">5.2</span><span>弹性的极端情形与恒定弹性</span></a></li><li><a class="toc-module-link" href="m63925.html"><span class="toc-sec-num">5.3</span><span>弹性与定价</span></a></li><li><a class="toc-module-link" href="m63929.html"><span class="toc-sec-num">5.4</span><span>价格以外领域的弹性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 6 章 消费者选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63895.html"><span class="toc-sec-num">6.0</span><span>消费者选择简介</span></a></li><li><a class="toc-module-link" href="m63893.html"><span class="toc-sec-num">6.1</span><span>消费选择</span></a></li><li><a class="toc-module-link" href="m63894.html"><span class="toc-sec-num">6.2</span><span>收入与价格变动如何影响消费选择</span></a></li><li><a class="toc-module-link" href="m63892.html"><span class="toc-sec-num">6.3</span><span>行为经济学：消费者选择的另一种分析框架</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 7 章 生产、成本与行业结构</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63680.html"><span class="toc-sec-num">7.0</span><span>生产、成本与行业结构简介</span></a></li><li><a class="toc-module-link" href="m63677.html"><span class="toc-sec-num">7.1</span><span>显性成本与隐性成本、会计利润与经济利润</span></a></li><li><a class="toc-module-link" href="m63678.html"><span class="toc-sec-num">7.2</span><span>短期生产</span></a></li><li><a class="toc-module-link" href="m63679.html"><span class="toc-sec-num">7.3</span><span>短期成本</span></a></li><li><a class="toc-module-link" href="m63681.html"><span class="toc-sec-num">7.4</span><span>长期生产</span></a></li><li><a class="toc-module-link" href="m63682.html"><span class="toc-sec-num">7.5</span><span>长期成本</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 8 章 完全竞争</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63797.html"><span class="toc-sec-num">8.0</span><span>完全竞争简介</span></a></li><li><a class="toc-module-link" href="m63837.html"><span class="toc-sec-num">8.1</span><span>完全竞争及其重要意义</span></a></li><li><a class="toc-module-link" href="m63906.html"><span class="toc-sec-num">8.2</span><span>完全竞争企业如何做出产出决策</span></a></li><li><a class="toc-module-link" href="m63836.html"><span class="toc-sec-num">8.3</span><span>长期内的进入与退出决策</span></a></li><li><a class="toc-module-link" href="m63896.html"><span class="toc-sec-num">8.4</span><span>完全竞争市场的效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 9 章 垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63911.html"><span class="toc-sec-num">9.0</span><span>垄断简介</span></a></li><li><a class="toc-module-link" href="m63913.html"><span class="toc-sec-num">9.1</span><span>垄断是如何形成的：进入壁垒</span></a></li><li><a class="toc-module-link" href="m63942.html"><span class="toc-sec-num">9.2</span><span>利润最大化的垄断企业如何选择产量和价格</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 10 章 垄断竞争与寡头垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63855.html"><span class="toc-sec-num">10.0</span><span>垄断竞争与寡头垄断简介</span></a></li><li><a class="toc-module-link" href="m63857.html"><span class="toc-sec-num">10.1</span><span>垄断竞争</span></a></li><li><a class="toc-module-link" href="m63856.html"><span class="toc-sec-num">10.2</span><span>寡头垄断</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 11 章 垄断与反垄断政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63886.html"><span class="toc-sec-num">11.0</span><span>垄断与反垄断政策简介</span></a></li><li><a class="toc-module-link" href="m63887.html"><span class="toc-sec-num">11.1</span><span>企业合并</span></a></li><li><a class="toc-module-link" href="m63888.html"><span class="toc-sec-num">11.2</span><span>管制反竞争行为</span></a></li><li><a class="toc-module-link" href="m63889.html"><span class="toc-sec-num">11.3</span><span>管制自然垄断</span></a></li><li><a class="toc-module-link" href="m63891.html"><span class="toc-sec-num">11.4</span><span>放松管制大实验</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 12 章 环境保护与负外部性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63688.html"><span class="toc-sec-num">12.0</span><span>环境保护与负外部性简介</span></a></li><li><a class="toc-module-link" href="m63689.html"><span class="toc-sec-num">12.1</span><span>污染的经济学分析</span></a></li><li><a class="toc-module-link" href="m63690.html"><span class="toc-sec-num">12.2</span><span>命令控制型管制</span></a></li><li><a class="toc-module-link" href="m63691.html"><span class="toc-sec-num">12.3</span><span>市场导向型环境政策工具</span></a></li><li><a class="toc-module-link" href="m63693.html"><span class="toc-sec-num">12.4</span><span>美国环境法的收益与成本</span></a></li><li><a class="toc-module-link" href="m63695.html"><span class="toc-sec-num">12.5</span><span>国际环境问题</span></a></li><li><a class="toc-module-link" href="m63696.html"><span class="toc-sec-num">12.6</span><span>经济产出与环境保护之间的权衡</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 13 章 正外部性与公共物品</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63697.html"><span class="toc-sec-num">13.0</span><span>正外部性与公共物品简介</span></a></li><li><a class="toc-module-link" href="m63698.html"><span class="toc-sec-num">13.1</span><span>创新投资</span></a></li><li><a class="toc-module-link" href="m63699.html"><span class="toc-sec-num">13.2</span><span>政府如何鼓励创新</span></a></li><li><a class="toc-module-link" href="m63700.html"><span class="toc-sec-num">13.3</span><span>公共物品</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 14 章 劳动力市场与收入</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63935.html"><span class="toc-sec-num">14.0</span><span>劳动力市场与收入简介</span></a></li><li><a class="toc-module-link" href="m63937.html"><span class="toc-sec-num">14.1</span><span>劳动力市场理论</span></a></li><li><a class="toc-module-link" href="m63938.html"><span class="toc-sec-num">14.2</span><span>不完全竞争劳动力市场中的工资与就业</span></a></li><li><a class="toc-module-link" href="m63939.html"><span class="toc-sec-num">14.3</span><span>劳动力市场供给方的市场势力：工会</span></a></li><li><a class="toc-module-link" href="m63940.html"><span class="toc-sec-num">14.4</span><span>双边垄断</span></a></li><li><a class="toc-module-link" href="m64067.html"><span class="toc-sec-num">14.5</span><span>就业歧视</span></a></li><li><a class="toc-module-link" href="m64068.html"><span class="toc-sec-num">14.6</span><span>移民</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 15 章 贫困与经济不平等</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63897.html"><span class="toc-sec-num">15.0</span><span>贫困与经济不平等简介</span></a></li><li><a class="toc-module-link" href="m63907.html"><span class="toc-sec-num">15.1</span><span>划定贫困线</span></a></li><li><a class="toc-module-link" href="m63909.html"><span class="toc-sec-num">15.2</span><span>贫困陷阱</span></a></li><li><a class="toc-module-link" href="m63910.html"><span class="toc-sec-num">15.3</span><span>社会安全网</span></a></li><li><a class="toc-module-link" href="m63904.html"><span class="toc-sec-num">15.4</span><span>收入不平等：衡量方法与成因</span></a></li><li><a class="toc-module-link" href="m63908.html"><span class="toc-sec-num">15.5</span><span>政府减少收入不平等的政策</span></a></li></ul></details><details class="toc-chapter" open="open"><summary class="toc-chapter-summary">第 16 章 信息、风险与保险</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63683.html"><span class="toc-sec-num">16.0</span><span>信息、风险与保险导论</span></a></li><li><a class="toc-module-link active" href="m63684.html"><span class="toc-sec-num">16.1</span><span>不完全信息与信息不对称问题</span></a></li><li><a class="toc-module-link" href="m63685.html"><span class="toc-sec-num">16.2</span><span>保险与不完全信息</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 17 章 金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63860.html"><span class="toc-sec-num">17.0</span><span>金融市场导论</span></a></li><li><a class="toc-module-link" href="m63861.html"><span class="toc-sec-num">17.1</span><span>企业如何筹集金融资本</span></a></li><li><a class="toc-module-link" href="m63862.html"><span class="toc-sec-num">17.2</span><span>家庭如何供给金融资本</span></a></li><li><a class="toc-module-link" href="m63863.html"><span class="toc-sec-num">17.3</span><span>如何积累个人财富</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 18 章 公共经济</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63901.html"><span class="toc-sec-num">18.0</span><span>公共经济导论</span></a></li><li><a class="toc-module-link" href="m63903.html"><span class="toc-sec-num">18.1</span><span>选民参与与选举成本</span></a></li><li><a class="toc-module-link" href="m63902.html"><span class="toc-sec-num">18.2</span><span>特殊利益政治</span></a></li><li><a class="toc-module-link" href="m63898.html"><span class="toc-sec-num">18.3</span><span>民主政体的缺陷</span></a></li></ul></details><div class="toc-part-label">宏观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 19 章 宏观经济学视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63717.html"><span class="toc-sec-num">19.0</span><span>宏观经济学视角导言</span></a></li><li><a class="toc-module-link" href="m63719.html"><span class="toc-sec-num">19.1</span><span>衡量经济规模：国内生产总值</span></a></li><li><a class="toc-module-link" href="m63724.html"><span class="toc-sec-num">19.2</span><span>将名义价值调整为实际价值</span></a></li><li><a class="toc-module-link" href="m63727.html"><span class="toc-sec-num">19.3</span><span>跨时期追踪实际 GDP</span></a></li><li><a class="toc-module-link" href="m63733.html"><span class="toc-sec-num">19.4</span><span>国别间的 GDP 比较</span></a></li><li><a class="toc-module-link" href="m63734.html"><span class="toc-sec-num">19.5</span><span>GDP 能在多大程度上衡量社会福祉</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 20 章 经济增长</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64104.html"><span class="toc-sec-num">20.0</span><span>经济增长导言</span></a></li><li><a class="toc-module-link" href="m64111.html"><span class="toc-sec-num">20.1</span><span>经济增长是相对晚近的历史现象</span></a></li><li><a class="toc-module-link" href="m64108.html"><span class="toc-sec-num">20.2</span><span>劳动生产率与经济增长</span></a></li><li><a class="toc-module-link" href="m64112.html"><span class="toc-sec-num">20.3</span><span>经济增长的构成要素</span></a></li><li><a class="toc-module-link" href="m64102.html"><span class="toc-sec-num">20.4</span><span>经济趋同</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 21 章 失业</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64096.html"><span class="toc-sec-num">21.0</span><span>失业导言</span></a></li><li><a class="toc-module-link" href="m64100.html"><span class="toc-sec-num">21.1</span><span>经济学家如何定义和计算失业率</span></a></li><li><a class="toc-module-link" href="m64092.html"><span class="toc-sec-num">21.2</span><span>失业的演变规律与分布特征</span></a></li><li><a class="toc-module-link" href="m64090.html"><span class="toc-sec-num">21.3</span><span>短期内引发失业变动的原因</span></a></li><li><a class="toc-module-link" href="m64098.html"><span class="toc-sec-num">21.4</span><span>长期内引发失业变动的原因</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 22 章 通货膨胀</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64150.html"><span class="toc-sec-num">22.0</span><span>通货膨胀简介</span></a></li><li><a class="toc-module-link" href="m64146.html"><span class="toc-sec-num">22.1</span><span>追踪通货膨胀</span></a></li><li><a class="toc-module-link" href="m64154.html"><span class="toc-sec-num">22.2</span><span>如何衡量生活成本的变化</span></a></li><li><a class="toc-module-link" href="m64156.html"><span class="toc-sec-num">22.3</span><span>美国及其他国家的通货膨胀经历</span></a></li><li><a class="toc-module-link" href="m64139.html"><span class="toc-sec-num">22.4</span><span>关于通货膨胀的困惑</span></a></li><li><a class="toc-module-link" href="m64138.html"><span class="toc-sec-num">22.5</span><span>指数化及其局限性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 23 章 国际贸易与资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64021.html"><span class="toc-sec-num">23.0</span><span>国际贸易与资本流动简介</span></a></li><li><a class="toc-module-link" href="m64147.html"><span class="toc-sec-num">23.1</span><span>衡量贸易余额</span></a></li><li><a class="toc-module-link" href="m64152.html"><span class="toc-sec-num">23.2</span><span>历史与国际视角下的贸易余额</span></a></li><li><a class="toc-module-link" href="m64155.html"><span class="toc-sec-num">23.3</span><span>贸易余额与金融资本流动</span></a></li><li><a class="toc-module-link" href="m64157.html"><span class="toc-sec-num">23.4</span><span>国民储蓄与投资恒等式</span></a></li><li><a class="toc-module-link" href="m64158.html"><span class="toc-sec-num">23.5</span><span>贸易逆差与顺差的利与弊</span></a></li><li><a class="toc-module-link" href="m64159.html"><span class="toc-sec-num">23.6</span><span>贸易水平与贸易余额的区别</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 24 章 总需求—总供给模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63805.html"><span class="toc-sec-num">24.0</span><span>总供给—总需求模型导言</span></a></li><li><a class="toc-module-link" href="m63812.html"><span class="toc-sec-num">24.1</span><span>需求与供给的宏观经济学视角</span></a></li><li><a class="toc-module-link" href="m63807.html"><span class="toc-sec-num">24.2</span><span>构建总需求与总供给模型</span></a></li><li><a class="toc-module-link" href="m63808.html"><span class="toc-sec-num">24.3</span><span>总供给的移动</span></a></li><li><a class="toc-module-link" href="m63809.html"><span class="toc-sec-num">24.4</span><span>总需求的移动</span></a></li><li><a class="toc-module-link" href="m63810.html"><span class="toc-sec-num">24.5</span><span>AD/AS 模型如何纳入经济增长、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63811.html"><span class="toc-sec-num">24.6</span><span>AD/AS 模型中的凯恩斯定律与萨伊定律</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 25 章 凯恩斯主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63849.html"><span class="toc-sec-num">25.0</span><span>凯恩斯主义视角导言</span></a></li><li><a class="toc-module-link" href="m63850.html"><span class="toc-sec-num">25.1</span><span>凯恩斯主义分析中的总需求</span></a></li><li><a class="toc-module-link" href="m63851.html"><span class="toc-sec-num">25.2</span><span>凯恩斯主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63852.html"><span class="toc-sec-num">25.3</span><span>菲利普斯曲线</span></a></li><li><a class="toc-module-link" href="m63853.html"><span class="toc-sec-num">25.4</span><span>凯恩斯主义关于市场力量的观点</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 26 章 新古典主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63798.html"><span class="toc-sec-num">26.0</span><span>新古典主义视角导言</span></a></li><li><a class="toc-module-link" href="m63802.html"><span class="toc-sec-num">26.1</span><span>新古典主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63803.html"><span class="toc-sec-num">26.2</span><span>新古典主义视角的政策含义</span></a></li><li><a class="toc-module-link" href="m63804.html"><span class="toc-sec-num">26.3</span><span>平衡凯恩斯主义模型与新古典主义模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 27 章 货币与银行</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63710.html"><span class="toc-sec-num">27.0</span><span>货币与银行导言</span></a></li><li><a class="toc-module-link" href="m63711.html"><span class="toc-sec-num">27.1</span><span>根据职能定义货币</span></a></li><li><a class="toc-module-link" href="m63712.html"><span class="toc-sec-num">27.2</span><span>货币的度量：通货、M1 与 M2</span></a></li><li><a class="toc-module-link" href="m63713.html"><span class="toc-sec-num">27.3</span><span>银行的作用</span></a></li><li><a class="toc-module-link" href="m63714.html"><span class="toc-sec-num">27.4</span><span>银行如何创造货币</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 28 章 货币政策与银行监管</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63716.html"><span class="toc-sec-num">28.0</span><span>货币政策与银行监管导言</span></a></li><li><a class="toc-module-link" href="m63726.html"><span class="toc-sec-num">28.1</span><span>联邦储备银行体系与中央银行</span></a></li><li><a class="toc-module-link" href="m63945.html"><span class="toc-sec-num">28.2</span><span>银行监管</span></a></li><li><a class="toc-module-link" href="m63944.html"><span class="toc-sec-num">28.3</span><span>中央银行如何执行货币政策</span></a></li><li><a class="toc-module-link" href="m63941.html"><span class="toc-sec-num">28.4</span><span>货币政策与经济结果</span></a></li><li><a class="toc-module-link" href="m63943.html"><span class="toc-sec-num">28.5</span><span>货币政策的陷阱</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 29 章 汇率与国际资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64190.html"><span class="toc-sec-num">29.0</span><span>汇率与国际资本流动导言</span></a></li><li><a class="toc-module-link" href="m64200.html"><span class="toc-sec-num">29.1</span><span>外汇市场的运作机制</span></a></li><li><a class="toc-module-link" href="m64192.html"><span class="toc-sec-num">29.2</span><span>外汇市场中的需求与供给变动</span></a></li><li><a class="toc-module-link" href="m64196.html"><span class="toc-sec-num">29.3</span><span>汇率的宏观经济效应</span></a></li><li><a class="toc-module-link" href="m64198.html"><span class="toc-sec-num">29.4</span><span>汇率政策</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 30 章 政府预算与财政政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63969.html"><span class="toc-sec-num">30.0</span><span>政府预算与财政政策导言</span></a></li><li><a class="toc-module-link" href="m63970.html"><span class="toc-sec-num">30.1</span><span>政府支出</span></a></li><li><a class="toc-module-link" href="m63971.html"><span class="toc-sec-num">30.2</span><span>税收</span></a></li><li><a class="toc-module-link" href="m63972.html"><span class="toc-sec-num">30.3</span><span>联邦赤字与国家债务</span></a></li><li><a class="toc-module-link" href="m63973.html"><span class="toc-sec-num">30.4</span><span>运用财政政策应对衰退、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63974.html"><span class="toc-sec-num">30.5</span><span>自动稳定器</span></a></li><li><a class="toc-module-link" href="m63975.html"><span class="toc-sec-num">30.6</span><span>相机抉择财政政策的现实难题</span></a></li><li><a class="toc-module-link" href="m63976.html"><span class="toc-sec-num">30.7</span><span>平衡预算之争</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 31 章 政府借贷的影响</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64113.html"><span class="toc-sec-num">31.0</span><span>政府借贷的影响导言</span></a></li><li><a class="toc-module-link" href="m64118.html"><span class="toc-sec-num">31.1</span><span>政府借贷如何影响投资与贸易余额</span></a></li><li><a class="toc-module-link" href="m64121.html"><span class="toc-sec-num">31.2</span><span>财政政策与贸易余额</span></a></li><li><a class="toc-module-link" href="m64114.html"><span class="toc-sec-num">31.3</span><span>政府借贷如何影响私人储蓄</span></a></li><li><a class="toc-module-link" href="m64137.html"><span class="toc-sec-num">31.4</span><span>财政政策、投资与经济增长</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 32 章 世界各国的宏观经济政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64022.html"><span class="toc-sec-num">32.0</span><span>世界各国的宏观经济政策导言</span></a></li><li><a class="toc-module-link" href="m64130.html"><span class="toc-sec-num">32.1</span><span>世界各国与经济体的多样性</span></a></li><li><a class="toc-module-link" href="m64133.html"><span class="toc-sec-num">32.2</span><span>提高各国的生活水平</span></a></li><li><a class="toc-module-link" href="m64135.html"><span class="toc-sec-num">32.3</span><span>世界各国失业的成因</span></a></li><li><a class="toc-module-link" href="m64124.html"><span class="toc-sec-num">32.4</span><span>不同国家和地区通货膨胀的成因</span></a></li><li><a class="toc-module-link" href="m64126.html"><span class="toc-sec-num">32.5</span><span>贸易余额问题</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 33 章 国际贸易</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63822.html"><span class="toc-sec-num">33.0</span><span>国际贸易简介</span></a></li><li><a class="toc-module-link" href="m63823.html"><span class="toc-sec-num">33.1</span><span>绝对优势与比较优势</span></a></li><li><a class="toc-module-link" href="m63824.html"><span class="toc-sec-num">33.2</span><span>当一国在所有商品上都拥有绝对优势时会发生什么</span></a></li><li><a class="toc-module-link" href="m63825.html"><span class="toc-sec-num">33.3</span><span>相似经济体之间的产业内贸易</span></a></li><li><a class="toc-module-link" href="m63826.html"><span class="toc-sec-num">33.4</span><span>削减国际贸易壁垒的益处</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 34 章 全球化与保护主义</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63827.html"><span class="toc-sec-num">34.0</span><span>全球化与保护主义简介</span></a></li><li><a class="toc-module-link" href="m63829.html"><span class="toc-sec-num">34.1</span><span>贸易保护主义：消费者对生产者的间接补贴</span></a></li><li><a class="toc-module-link" href="m63831.html"><span class="toc-sec-num">34.2</span><span>国际贸易对就业、工资和工作条件的影响</span></a></li><li><a class="toc-module-link" href="m63833.html"><span class="toc-sec-num">34.3</span><span>支持限制进口的论点</span></a></li><li><a class="toc-module-link" href="m63834.html"><span class="toc-sec-num">34.4</span><span>政府如何在全球、区域和国家层面制定贸易政策</span></a></li><li><a class="toc-module-link" href="m63835.html"><span class="toc-sec-num">34.5</span><span>贸易政策的权衡取舍</span></a></li></ul></details><div class="toc-part-label">附录</div><details class="toc-chapter"><summary class="toc-chapter-summary">附录 A：经济学原理中的数学应用</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63990.html"><span class="toc-sec-num">App A</span><span>经济学原理中的数学应用</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 B：无差异曲线</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63992.html"><span class="toc-sec-num">App B</span><span>无差异曲线</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 C：贴现现值</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63993.html"><span class="toc-sec-num">App C</span><span>贴现现值</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 D：支出—产出模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64270.html"><span class="toc-sec-num">App D</span><span>支出—产出模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 E：有限准备金环境下公开市场操作如何影响资产负债表</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m00001.html"><span class="toc-sec-num">App E</span><span>有限准备金环境下公开市场操作如何影响资产负债表</span></a></li></ul></details></aside>
+    <main class="main-content">
+      <div class="article-container">
+        <article><header class="module-header"><div class="module-kicker"><span>微观经济学 · 第 16 章 信息、风险与保险 · § 16.1</span> <span class="status-pill status-pill-zh">简体中文译本</span></div><h1 class="module-title">不完全信息与信息不对称问题</h1><p class="module-subtitle-en">The Problem of Imperfect Information and Asymmetric Information</p></header><div class="bilingual-header-bar"><div>简体中文译文</div><div>OpenStax English Original</div></div><div class="article-body"><div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>学习目标</span></div><div class="callout-body">
+<p>学完本节后，你将能够：</p>
+<ul>
+<li>分析不完全信息与信息不对称的影响</li>
+<li>评估广告在制造不完全信息方面所起的作用</li>
+<li>识别降低不完全信息风险的途径</li>
+<li>解释不完全信息如何影响价格、数量与质量</li>
+</ul>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>Learning Objectives</span></div><div class="callout-body">
+<p>By the end of this section, you will be able to:</p>
+<ul>
+<li>Analyze the impact of both imperfect information and asymmetric information</li>
+<li>Evaluate the role of advertisements in creating imperfect information</li>
+<li>Identify ways to reduce the risk of imperfect information</li>
+<li>Explain how imperfect information can affect price, quantity, and quality</li>
+</ul>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>不妨想一想许多人在人生重要时刻会进行的一笔消费：购买昂贵的珠宝。1994 年 5 月，知名心理学家多莉·林恩（Doree Lynn）在华盛顿特区的一家珠宝店购买了一枚昂贵的戒指，其中镶嵌的祖母绿价值 14,500 美元。几年后，这颗祖母绿出现了裂纹。林恩将其拿到另一家珠宝店检验，结果发现这颗祖母绿原本就有裂缝，只是此前被人用环氧树脂填充过。1997 年，林恩起诉最初的珠宝商未告知实情而向其出售经人工处理的祖母绿，并最终胜诉。这起案件让公众了解到许多关于名贵宝石鲜为人知的事实。大多数天然祖母绿内部都有瑕疵，因此业界常将其浸泡在透明油或环氧树脂中以掩盖瑕疵，使其色泽更深邃、更通透。随着时间推移，透明油可能会渗出，而环氧树脂也会因老化或受热而变色。然而，只要商家如实披露，用透明油或环氧树脂对祖母绿进行“充填”处理是完全合法的。</p>
+</div><div class="col-en"><p>Consider a purchase that many people make at important times in their lives: buying expensive jewelry. In May 1994, celebrity psychologist Doree Lynn bought an expensive ring from a jeweler in Washington, D.C., which included an emerald that cost $14,500. Several years later, the emerald fractured. Lynn took it to another jeweler who found that cracks in the emerald had been filled with an epoxy resin. Lynn sued the original jeweler in 1997 for selling her a treated emerald without telling her, and won. The case publicized a number of little-known facts about precious stones. Most emeralds have internal flaws, and so they are soaked in clear oil or an epoxy resin to hide the flaws and make the color more deep and clear. Clear oil can leak out over time, and epoxy resin can discolor with age or heat. However, using clear oil or epoxy to “fill” emeralds is completely legal, as long as it is disclosed.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>在多莉·林恩提起诉讼之后，美国全国广播公司（NBC）的新闻节目《日界线》（<em>Dateline</em>）于 1997 年在纽约市四家著名珠宝店购买了祖母绿。在不知自己正被暗访摄像机录下的情况下，这些珠宝店的所有店员都宣称所售宝石未经人工处理。然而，经实验室检测，技术人员发现这些祖母绿全部经过了注油或注胶处理。祖母绿并非唯一经过人工处理的宝石，钻石、托帕石和碧玺也经常接受辐照处理以增强色泽。通行规则要求商家披露所有针对宝石的处理工艺，但卖方往往隐瞒不报。因此，许多买方都面临着<span class="term" data-en="asymmetric information">信息不对称（asymmetric information）</span>的处境，即经济交易的双方所掌握的信息量不对等（一方了解的信息远多于另一方）。</p>
+</div><div class="col-en"><p>After Doree Lynn’s lawsuit, the NBC news show “Dateline” bought emeralds at four prominent jewelry stores in New York City in 1997. All the sales clerks at these stores, unaware that they were being recorded on a hidden camera, said the stones were untreated. When the emeralds were tested at a laboratory, however, technicians discovered they had all been treated with oil or epoxy. Emeralds are not the only gemstones that are treated. Diamonds, topaz, and tourmaline are also often irradiated to enhance colors. The general rule is that all treatments to gemstones should be revealed, but often sellers do not disclose this. As such, many buyers face a situation of <span class="term" data-en="asymmetric information">asymmetric information</span>, where two parties involved in an economic transaction have an unequal amount of information (one party knows much more than the other).</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>许多经济交易都发生在<span class="term" data-en="imperfect information">不完全信息（imperfect information）</span>的环境下，即买方、卖方或交易双方对所买卖商品的质量均缺乏 100% 的把握。我们也可以将这类交易归为信息不对称的情形，即其中一方在经济交易中掌握的信息多于另一方。下面我们通过若干实例，来看看不完全信息如何使商品市场、劳动力市场和<span class="term" data-en="financial capital markets">金融资本市场（financial capital markets）</span>中的交易变得复杂。不完全信息的存在很容易导致产品价格下跌或交易量萎缩。不过，买卖双方也都有动力创造出各种机制，使彼此即使面对不完全信息也能达成互利交易。</p>
+</div><div class="col-en"><p>Many economic transactions occur in a situation of <span class="term" data-en="imperfect information">imperfect information</span>, where either the buyer, the seller, or both, are less than 100% certain about the qualities of what they are buying and selling. Also, one may characterize the transaction as asymmetric information, in which one party has more information than the other regarding the economic transaction. Let’s begin with some examples of how imperfect information complicates transactions in goods, labor, and <span class="term" data-en="financial capital markets">financial capital markets</span>. The presence of imperfect information can easily cause a decline in prices or quantities of products sold. However, buyers and sellers also have incentives to create mechanisms that will allow them to make mutually beneficial transactions even in the face of imperfect information.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>如果你对信息不对称与不完全信息之间的区别还不够清楚，请阅读下面的「概念辨析」专栏。</p>
+
+</div><div class="col-en"><p>If you are unclear about the difference between asymmetric information and imperfect information, read the following Clear It Up feature.</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-clear-it-up" data-callout="clear-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◈</span>概念辨析</span><span class="callout-title">不完全信息与信息不对称有何区别？</span></div><div class="callout-body">
+<p>市场要达到<span class="term" data-en="equilibrium">均衡（equilibrium）</span>，买卖双方必须掌握关于产品价格与质量的完全信息。如果信息有限，买卖双方可能无法顺利成交，或者可能会作出糟糕的决策。</p>
+<p>不完全信息指的是买方和（或）卖方没有掌握就产品价格或质量作出明智决策所需的全部信息。简而言之，不完全信息意味着买方和（或）卖方缺乏作出充分知情决策所需的全部信息。而信息不对称则是指交易中的某一方（买方或卖方）比另一方掌握更多关于产品质量或价格的信息。无论属于哪一种情况（不完全信息还是信息不对称），买方或卖方都需要补救机制来帮助自己作出更明智的决策。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-clear-it-up" data-callout="clear-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◈</span>Clear It Up</span><span class="callout-title">What is the difference between imperfect and asymmetric information?</span></div><div class="callout-body">
+<p>For a market to reach <span class="term" data-en="equilibrium">equilibrium</span> sellers and buyers must have full information about the product’s price and quality. If there is limited information, then buyers and sellers may not be able to transact or will possibly make poor decisions.</p>
+<p>Imperfect information refers to the situation where buyers and/or sellers do not have all of the necessary information to make an informed decision about the product's price or quality. The term imperfect information simply means that the buyers and/or sellers do not have all the information necessary to make an informed decision. Asymmetric information is the condition where one party, either the buyer or the seller, has more information about the product's quality or price than the other party. In either case (imperfect or asymmetric information) buyers or sellers need remedies to make more informed decisions.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idp211860480">“柠檬”与不完全信息的其他例子</h2>
+</div><div class="col-en"><h2 id="fs-idp211860480">“Lemons” and Other Examples of Imperfect Information</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>假设马文（Marvin）正在考虑是否购买一辆二手车。假定马文对汽车发动机的内部构造一窍不通。他愿意做一些背景功课，比如查阅《消费者报告》（<em>Consumer Reports</em>），或浏览提供各类二手车品牌、车型及合理价位信息的网站，还可能花钱请修车师傅帮忙验车。然而，即便投入了不少金钱和时间来搜集信息，马文依然无法百分之百确信自己买到的是一辆高品质二手车。他清楚自己很可能买下车开回家、用上几周后，才发现这辆车其实是个“柠檬”（lemon）——这是英语里用来形容有缺陷商品（尤其是二手车）的俚语。</p>
+</div><div class="col-en"><p>Consider Marvin, who is trying to decide whether to buy a used car. Let’s assume that Marvin is truly clueless about what happens inside a car’s engine. He is willing to do some background research, like reading <em>Consumer Reports</em> or checking websites that offer information about used car makes and models and what they should cost. He might pay a mechanic to inspect the car. Even after devoting some money and time collecting information, however, Marvin still cannot be absolutely sure that he is buying a high-quality used car. He knows that he might buy the car, drive it home, and use it for a few weeks before discovering that car is a “lemon,” which is slang for a defective product (especially a car).</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>设想马文在选购二手车时发现了两辆在里程数、外观和车龄方面都非常相似的车：一辆标价 4,000 美元，另一辆标价 4,600 美元。马文应该买哪一辆？</p>
+</div><div class="col-en"><p>Imagine that Marvin shops for a used car and finds two that look very similar in terms of mileage, exterior appearances, and age. One car costs $4,000, while the other car costs $4,600. Which car should Marvin buy?</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>如果马文身处一个信息完全的世界，答案很简单：他应该买更便宜的那辆。但现实中马文面对的是一个不完全信息的世界——卖方往往比他更清楚车子存在哪些毛病，而且有动机隐瞒这些信息。毕竟，卖方披露的毛病越多，车子的售价就会越低。</p>
+</div><div class="col-en"><p>If Marvin were choosing in a world of perfect information, the answer would be simple: he should buy the cheaper car. However, Marvin is operating in a world of imperfect information, where the sellers likely know more about the car’s problems than he does, and have an incentive to hide the information. After all, the more problems the sellers disclose, the lower the car’s selling price.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>那么马文该怎么做？首先，他需要明白，即使在信息不完全的情况下，价格本身仍然传递着信息。通常而言，某些二手车经销商的售价更高，是因为这些经销商需要维护自己值得信赖的声誉。为了赢得关于车辆长期可靠性的良好口碑，他们会设法修好那些客户不易察觉的隐患。若为了短期利益向客户出售一辆“柠檬车”，经销商的声誉可能会迅速崩塌，从而损失长期利润。在其他口碑尚未建立的车行，买家可以找到更便宜的二手车，但当车行并没有多少声誉可输时，买家承担的风险也就更大。最便宜的二手车通常出现在 Craigslist（美国分类信息网站）上，因为个人卖家根本没有任何商业声誉需要维护。总之，较低的价格确实伴随着较高的风险，因此马文应当在自身风险承受能力与日后频繁跑修理厂的潜在麻烦之间权衡取舍。</p>
+</div><div class="col-en"><p>What should Marvin do? First, he needs to understand that even with imperfect information, prices still reflect information. Typically, used cars are more expensive on some dealer lots because the dealers have a trustworthy reputation to uphold. Those dealers try to fix problems that may not be obvious to their customers, in order to create good word of mouth about their vehicles’ long term reliability. The short term benefits of selling their customers a “lemon” could cause a quick collapse in the dealer’s reputation and a loss of long term profits. On other lots that are less well-established, one can find cheaper used cars, but the buyer takes on more risk when a dealer’s reputation has little at stake. The cheapest cars of all often appear on Craigslist, where the individual seller has no reputation to defend. In sum, cheaper prices do carry more risk, so Marvin should balance his appetite for risk versus the potential headaches of many more unanticipated trips to the repair shop.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>类似的不完全信息问题也出现在劳动力市场和金融资本市场中。设想格蕾塔（Greta）正在求职。像二手车买家一样，她的潜在雇主也担心招到一个“柠檬”——在这里是指工作表现糟糕的员工。雇主会搜集格蕾塔的学历背景和工作经历信息。但归根结底，在不实际观察她上岗表现之前，她的能力很难得到充分证明，因此某种程度的不确定性在所难免。潜在雇主如何甄别诸如工作积极性、守时习惯以及团队协作能力等特质呢？雇主往往借助职业技术学校和高等院校来对候选人进行初筛：如果求职者没有学位，有时甚至是缺乏特定院校的学位，雇主可能连面试机会都不会给。雇主还可能将获奖经历、较高的平均绩点（GPA）及其他荣誉视为勤奋、毅力和能力的信号，并向推荐人了解求职者的精力充沛程度和职业道德等关键特质。</p>
+</div><div class="col-en"><p>Similar problems with imperfect information arise in labor and financial capital markets. Consider Greta, who is applying for a job. Her potential employer, like the used car buyer, is concerned about ending up with a “lemon”—in this case a poor quality employee. The employer will collect information about Greta’s academic and work history. In the end, however, a degree of uncertainty will inevitably remain regarding Greta’s abilities, which are hard to demonstrate without actually observing her on the job. How can a potential employer screen for certain attributes, such as motivation, timeliness, and ability to get along with others? Employers often look to trade schools and colleges to pre-screen candidates. Employers may not even interview a candidate unless he has a degree and, sometimes, a degree from a particular school. Employers may also view awards, a high grade point average, and other accolades as a signal of hard work, perseverance, and ability. Employers may also seek references for insights into key attributes such as energy level and work ethic.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idp102134624">不完全信息如何影响均衡价格与均衡数量</h2>
+</div><div class="col-en"><h2 id="fs-idp102134624">How Imperfect Information Can Affect Equilibrium Price and Quantity</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>不完全信息的存在会抑制买卖双方参与市场的意愿。买方因无法判断产品质量而可能不愿入场交易；高品质或中等品质商品的卖方也可能不愿参与市场，因为他们很难向买方证明自家商品的高品质——既然买方分不清哪些商品质量更好，他们就不太愿意为此支付更高的价格。</p>
+</div><div class="col-en"><p>The presence of imperfect information can discourage both buyers and sellers from participating in the market. Buyers may become reluctant to participate because they cannot determine the product's quality. Sellers of high-quality or medium-quality goods may be reluctant to participate, because it is difficult to demonstrate the quality of their goods to buyers—and since buyers cannot determine which goods have higher quality, they are likely to be unwilling to pay a higher price for such goods.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>经济学家有时将买方和卖方都寥寥无几的市场称为<span class="term" data-en="thin market">薄市场（thin market）</span>；相比之下，将拥有众多买方和卖方的市场称为<span class="term" data-en="thick market">厚市场（thick market）</span>。当不完全信息非常严重、买卖双方均望而却步时，市场可能变得极为稀薄，仅有相对少数的买卖双方尝试沟通足够多的信息，以期就价格达成一致。</p>
+</div><div class="col-en"><p>Economists sometimes refer to a market with few buyers and few sellers as a <span class="term" data-en="thin market">thin market</span>. By contrast, they call a market with many buyers and sellers a <span class="term" data-en="thick market">thick market</span>. When imperfect information is severe and buyers and sellers are discouraged from participating, markets may become extremely thin as a relatively small number of buyer and sellers attempt to communicate enough information that they can agree on a price.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idm89523456">当价格与关于质量的不完全信息交织在一起</h2>
+</div><div class="col-en"><h2 id="fs-idm89523456">When Price Mixes with Imperfect Information about Quality</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>面对不完全信息的买方，常常会认为价格本身透露了有关产品质量的某些信息。例如，即便买方并非宝石专家，他也可能假定价格更高的宝石或二手车必然质量更好。想一想那些高档餐厅，人们会觉得菜价这么贵味道一定很棒；或者一家服装店，衣服卖得这么贵款式肯定很时髦；又或者一家画廊，艺术品标价这么高水准必定非同凡响。如果你要聘请律师，你可能会认为每小时收费 400 美元的律师一定比每小时收费 150 美元的律师更出色。在这些情形下，价格充当了质量的信号。</p>
+</div><div class="col-en"><p>A buyer confronted with imperfect information will often believe that the price reveals something about the product's quality. For example, a buyer may assume that a gemstone or a used car that costs more must be of higher quality, even though the buyer is not an expert on gemstones. Think of the expensive restaurant where the food must be good because it is so expensive or the shop where the clothes must be stylish because they cost so much, or the gallery where the art must be great, because the price tags are high. If you are hiring a lawyer, you might assume that a lawyer who charges $400 per hour must be better than a lawyer who charges $150 per hour. In these cases, price can act as a signal of quality.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>当买方根据市场价格来推断产品质量时，市场就可能难以达成<span class="term" data-en="equilibrium price">均衡价格（equilibrium price）</span>与均衡数量。想象这样一种情况：一家二手车经销商的停车场里停满了似乎卖不出去的二手车，于是经销商决定降价以增加销量。在一个信息不完全的市场中，许多买方可能会认为降价意味着车子质量低劣，结果降价反而吸引不来更多顾客。相反，提高售价的经销商可能会发现，顾客认为更高的价格代表车辆品质更优，于是涨价反而可能让经销商卖出更多汽车。（从经济学家视角看，消费者的行为是否总是理性的，将在下面的「概念辨析」专栏中探讨。）</p>
+</div><div class="col-en"><p>When buyers use the market price to draw inferences about the products' quality, then markets may have trouble reaching an <span class="term" data-en="equilibrium price">equilibrium price</span> and quantity. Imagine a situation where a used car dealer has a lot full of used cars that do not seem to be selling, and so the dealer decides to cut the car prices to sell a greater quantity. In a market with imperfect information, many buyers may assume that the lower price implies low-quality cars. As a result, the lower price may not attract more customers. Conversely, a dealer who raises prices may find that customers assume that the higher price means that cars are of higher quality. As a result of raising prices, the dealer might sell more cars. (Whether or not consumers always behave rationally, as an economist would see it, is the subject of the following Clear It Up feature.)</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>“更高的价格可能导致更大的需求量，而更低的价格可能导致更小的需求量”这一现象，与我们在<a href="m63600.html">需求与供给</a>一章中阐述的基本供求模型截然相反。然而，这种反向效应终究存在自然边界：一旦价格高到一定程度，需求量就会下降；反之，当价格低到足够低的水平时，即便质量稍逊，买方也会越来越觉得物有所值。此外，信息最终会得到更广泛的传播。一家收费远超其菜品真实价值的餐厅，是不可能长久维持下去的。</p>
+
+</div><div class="col-en"><p>The idea that higher prices might cause a greater quantity demanded and that lower prices might cause a lower quantity demanded runs exactly counter to the basic model of demand and supply (as we outlined in the <a href="m63600.html">Demand and Supply</a> chapter). These contrary effects, however, will reach natural limits. At some point, if the price is high enough, the quantity demanded will decline. Conversely, when the price declines far enough, buyers will increasingly find value even if the quality is lower. In addition, information eventually becomes more widely known. An overpriced restaurant that charges more than the quality of its food is worth to many buyers will not last forever.</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-clear-it-up" data-callout="clear-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◈</span>概念辨析</span><span class="callout-title">消费者行为是理性的吗？</span></div><div class="callout-body">
+<p>有许多人类行为一直与经济学家所建立的<span class="term" data-en="utility maximizing">效用最大化的（utility maximizing）</span>模型格格不入，因此主流经济学家往往将其称为“非理性”行为。经济学家通常的反应是把这些行为搁置一旁，称之为“异象”或难以解释的怪癖。</p>
+<p>许多主流经济学家似乎在说：“只要你多懂点经济学，你就不会这么非理性了。”但被称为<span class="term" data-en="behavioral economists">行为经济学家（behavioral economists）</span>的一批学者挑战了这一观点，因为许多所谓“古怪”的行为在我们当中其实极为普遍。举例来说，传统经济学家会认为，如果你今天弄丢了一张 10 美元钞票，同时工资里又意外多发了 10 美元，你的心情应当完全波澜不惊。毕竟，<span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mn>10</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">-10 + 10 = 0</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mord">10</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">10</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span></span>（即损失 10 美元再得回 10 美元净变化为 0 美元），你在财务上和之前没有任何差别。然而，行为经济学家的研究表明，许多人在经历这两件事后仍会感到某种负面情绪——愤怒或沮丧。我们往往更在意损失，而不是收益。经济学家丹尼尔·卡尼曼（Daniel Kahneman）与阿莫斯·特沃斯基（Amos Tversky）在 1979 年发表于《计量经济学》（<em>Econometrica</em>）的著名论文中将此称为“损失厌恶”（loss aversion）：损失 1 美元给我们带来的痛苦，是获得 1 美元所带来愉悦感的 2.25 倍。这对投资行为有着重要启示，因为人们往往对亏损反应过度而对盈利反应不足，从而在股市中“过度操作”。</p>
+<p>行为经济学还试图解释为何人们在不同情境下、或因决策的“框架”表述不同而作出看似非理性的选择。这里举一个广为人知的例子：设想你有机会在 A 商店花 20 美元买一个闹钟，随后得知马路对面的 B 商店卖的完全相同的闹钟只需 10 美元。你可能会觉得花五分钟走过去省下 10 美元非常值得。现在换一个例子：你在 A 商店准备买一部 300 美元的手机，而五分钟路程外的 B 商店同款手机卖 290 美元。走五分钟路同样可以省下 10 美元，你会去吗？</p>
+<p>令人惊讶的是，你很可能不会去。主流经济学家会说“10 美元就是 10 美元”，在一种情况下愿意为省 10 美元走五分钟，而在另一种情况下却不愿意，这是非理性的。但行为经济学家指出，大多数人都是相对于一个参考点（这里是商品的价格）来评估结果的，并且习惯按百分比而非绝对节省金额来衡量得失。</p>
+<p>哪种观点是对的？两者各有长处，但行为经济学家至少为描述和解释那些曾被简单归结为“非理性”的系统性行为打开了一扇窗。如果大多数人都会作出某种“非理性行为”，那么这种行为背后或许本就存在更深层的原因。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-clear-it-up" data-callout="clear-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◈</span>Clear It Up</span><span class="callout-title">Is consumer behavior rational?</span></div><div class="callout-body">
+<p>There is much human behavior that mainstream economists have tended to call “irrational” since it is consistently at odds with economists’ <span class="term" data-en="utility maximizing">utility maximizing</span> models. The typical response is for economists to brush these behaviors aside and call them “anomalies” or unexplained quirks.</p>
+<p>“If only you knew more economics, you would not be so irrational,” is what many mainstream economists seem to be saying. A group known as <span class="term" data-en="behavioral economists">behavioral economists</span> has challenged this notion, because so much of this so-called “quirky” behavior is extremely common among us. For example, a conventional economist would say that if you lost a $10 bill today, and also received an extra $10 in your paycheck, you should feel perfectly neutral. After all, –$10 + $10 = $0. You are the same financially as you were before. However, behavioral economists have conducted research that shows many people will feel some negative emotion—anger or frustration—after those two things happen. We tend to focus more on the loss than the gain. Economists Daniel Kahneman and Amos Tversky in a famous 1979 <em>Econometrica</em> paper called this "loss aversion", where a $1 loss pains us 2.25 times more than a $1 gain helps us. This has implications for investing, as people tend to “overplay” the stock market by reacting more to losses than to gains.</p>
+<p>Behavioral economics also tries to explain why people make seemingly irrational decisions in the presence of different situations, or how they "frame" the decision. We outline a popular example here: Imagine you have the opportunity to buy an alarm clock for $20 in Store A. Across the street, you learn, is the exact same clock at Store B for $10. You might say it is worth your time—a five-minute walk—to save $10. Now, take a different example: You are in Store A buying a $300 phone. Five minutes away, at Store B, the same phone is $290. You again save $10 by taking a five-minute walk. Do you do it?</p>
+<p>Surprisingly, it is likely that you would not. Mainstream economists would say “$10 is $10” and that it would be irrational to make a five minute walk for $10 in one case and not the other. However, behavioral economists have pointed out that most of us evaluate outcomes relative to a reference point—here the cost of the product—and think of gains and losses as percentages rather than using actual savings.</p>
+<p>Which view is right? Both have their advantages, but behavioral economists have at least shed a light on trying to describe and explain systematic behavior which some previously had dismissed as irrational. If most of us are engaged in some “irrational behavior,” perhaps there are deeper underlying reasons for this behavior in the first place.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idm98551936">降低不完全信息风险的机制</h2>
+</div><div class="col-en"><h2 id="fs-idm98551936">Mechanisms to Reduce the Risk of Imperfect Information</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>如果你在销售祖母绿或二手车这类容易产生不完全信息问题的商品，你会如何打消潜在买家的顾虑？反过来，如果你正在购买存在不完全信息问题的商品，怎样才能让你放心？在商品市场上，买卖双方依靠声誉以及退款保证、质量保证和服务合同来确保产品质量；在劳动力市场上，各方借助职业许可证和资格认证来确保从业能力；而在金融资本市场上，机构则利用共同签署人和抵押品来防范意料之外的不利事件。</p>
+</div><div class="col-en"><p>If you were selling a good like emeralds or used cars where imperfect information is likely to be a problem, how could you reassure possible buyers? If you were buying a good where imperfect information is a problem, what would it take to reassure you? Buyers and sellers in the goods market rely on reputation as well as guarantees, warrantees, and service contracts to assure product quality. The labor market uses occupational licenses and certifications to assure competency, while the financial capital market uses cosigners and collateral as insurance against unforeseen, detrimental events.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>在商品市场上，卖方可能会提供<span class="term" data-en="money-back guarantee">退款保证（money-back guarantee）</span>，这种协议起到了质量承诺的作用。对于通过邮购目录或网络销售商品的企业而言，这一策略尤为重要——由于顾客无法亲眼见到实物，退款保证能够鼓励人们即使不确定自己是否会留下商品，也愿意先行下单。</p>
+</div><div class="col-en"><p>In the goods market, the seller might offer a <span class="term" data-en="money-back guarantee">money-back guarantee</span>, an agreement that functions as a promise of quality. This strategy may be especially important for a company that sells goods through mail-order catalogs or over the web, whose customers cannot see the actual products, because it encourages people to buy something even if they are not certain they want to keep it.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>美国户外品牌 L.L. Bean 早在 1911 年就开始采用退款保证。当时公司创始人把防水橡胶鞋底与皮革鞋面缝合在一起，当作猎靴出售，并承诺让顾客满意。然而靴子的缝线散开了，首批售出的 100 双鞋中被顾客退回了 90 双。L.L. Bean 于是向银行贷款，修好并更换了全部鞋子，公司注重顾客满意度的声誉由此传开。如今，许多企业会提供数周或数月的退款保证，而 L.L. Bean 则提供长达一年的退款保证。在过去，L.L. Bean 甚至一度提供终身退款保证，允许顾客无论过去多少年、无论商品处于何种状态，随时退回所购商品并获得全额退款。</p>
+</div><div class="col-en"><p>L.L. Bean started using money-back-guarantees in 1911, when the founder stitched waterproof shoe rubbers together with leather shoe tops, and sold them as hunting shoes. He guaranteed satisfaction. However, the stitching came apart and, out of the first batch of 100 pairs that were sold, customers returned 90 pairs. L.L. Bean took out a bank loan, repaired all of the shoes, and replaced them. The L.L. Bean reputation for customer satisfaction began to spread. Many firms today offer money-back-guarantees for a few weeks or months, but L.L. Bean offers a one year money-back guarantee. In the past, L.L. Bean offered a lifetime money-back guarantee, which allowed customers to always return anything they had bought from L.L. Bean, no matter how many years later or what condition the product was in, for a full refund.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>L.L. Bean 几乎没有实体门店，绝大多数销售均通过邮购、电话以及如今的官网完成。对于这类企业而言，由于顾客既看不到也摸不到所购商品，不完全信息问题可能格外棘手。将退款保证与优质声誉相结合，能够帮助邮购企业蓬勃发展。</p>
+</div><div class="col-en"><p>L.L. Bean has very few stores. Instead, most of its sales are made by mail, telephone, or, now, through their website. For this kind of firm, imperfect information may be an especially difficult problem, because customers cannot see and touch what they are buying. A combination of a money-back guarantee and a reputation for quality can help for a mail-order firm to flourish.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>卖方还可以提供<span class="term" data-en="warranty">质量保证（warranty）</span>，即承诺至少在一定期限内负责维修或更换商品。卖方也可能向买方提供购买<span class="term" data-en="service contract">服务合同（service contract）</span>的机会：买方额外支付一笔费用，卖方则同意在规定期限内免费修理出现的任何故障。在购买汽车、家用电器甚至房屋等大件商品时，服务合同往往是一项常见选择。</p>
+</div><div class="col-en"><p>Sellers may offer a <span class="term" data-en="warranty">warranty</span>, which is a promise to fix or replace the good, at least for a certain time period. The seller may also offer a buyer a chance to buy a <span class="term" data-en="service contract">service contract</span>, where the buyer pays an extra amount and the seller agrees to fix anything that goes wrong for a set time period. Service contracts are often an option for buyers of large purchases such as cars, appliances and even houses.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>退款保证、质量保证和服务合同都是卖方提供的明示保障。在许多情况下，企业还会提供默示的保障。例如，有些电影院可能会为中途退场并抱怨影片质量的观众退还票款。同样，尽管餐馆通常不会公开宣传退款保证或换菜政策，但若顾客不满意，许多餐馆都会允许换一道菜，或者减免部分账单金额。</p>
+</div><div class="col-en"><p>Guarantees, warranties, and service contracts are examples of explicit reassurance that sellers provide. In many cases, firms also offer unstated guarantees. For example, some movie theaters might refund the ticket cost to a customer who walks out complaining about the show. Likewise, while restaurants do not generally advertise a money-back guarantee or exchange policies, many restaurants allow customers to exchange one dish for another or reduce the price of the bill if the customer is not satisfied.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>这些政策背后的逻辑在于，企业希望留住回头客，并借助他们向他人推荐自己的生意。因此，树立良好声誉至关重要。当买方知道一家企业珍视自身声誉时，他们就不太会担心买到劣质产品。例如，一家信誉卓著的老牌杂货店，其售价往往可以高于当地农贸市场的临时摊位——毕竟在临时摊位上，买方之后可能再也见不到那位卖家了。</p>
+</div><div class="col-en"><p>The rationale for these policies is that firms want repeat customers, who in turn will recommend the business to others. As such, establishing a good reputation is of paramount importance. When buyers know that a firm is concerned about its reputation, they are less likely to worry about receiving a poor-quality product. For example, a well-established grocery store with a good reputation can often charge a higher price than a temporary stand at a local farmer’s market, where the buyer may never see the seller again.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>劳动力的卖方（求职者）通过简历、推荐信、成绩单和作品集来提供信息。此外，劳动力市场还借助<span class="term" data-en="occupational licenses">职业许可证（occupational licenses）</span>在<span class="term" data-en="labor market">劳动力市场（labor market）</span>中确立从业质量标准。职业许可证通常由政府机构颁发，表明劳动者已完成特定类型的教育培训或通过了某项考试。医生、教师、护士、工程师、会计师和律师等专业人士都必须持证上岗。此外，美国大多数州还要求理发师、遗体防腐师、营养师、按摩治疗师、助听器经销商、心理咨询师、保险代理人和房地产经纪人取得执业许可。还有一些职业仅在个别州需要许可证：明尼苏达州要求野外考古学家持有州级许可证；北达科他州要求鱼饵零售商持证经营；路易斯安那州规定“压力分析师”必须持证；加利福尼亚州则要求家具软垫装潢工申领州许可证。根据芝加哥大学 2013 年的一项研究，约有 29% 的美国劳动者从事的是需要职业许可证的工作。</p>
+</div><div class="col-en"><p>Sellers of labor provide information through resumes, recommendations, school transcripts, and examples of their work. The labor market also uses <span class="term" data-en="occupational licenses">occupational licenses</span> to establish quality in the <span class="term" data-en="labor market">labor market</span>. Occupational licenses, which government agencies typically issue, show that a worker has completed a certain type of education or passed a certain test. Some of the professionals who must hold a license are doctors, teachers, nurses, engineers, accountants, and lawyers. In addition, most states require a license to work as a barber, an embalmer, a dietitian, a massage therapist, a hearing aid dealer, a counselor, an insurance agent, and a real estate broker. Some other jobs require a license in only one state. Minnesota requires a state license to be a field archaeologist. North Dakota has a state license for bait retailers. In Louisiana, one needs a state license to be a “stress analyst” and California requires a state license to be a furniture upholsterer. According to a 2013 study from the University of Chicago, about 29% of U.S. workers have jobs that require occupational licenses.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>职业许可证也有其弊端，因为它们构成了进入某些行业的壁垒。这使得新进入者更难与既有从业者展开竞争，从而可能导致更高的价格和更少的消费者选择。在那些实行许可制的职业中，政府认定许可证所带来的额外信息收益超过了它对市场竞争的负面影响。</p>
+
+</div><div class="col-en"><p>Occupational licenses have their downside as well, as they represent a barrier to entry to certain industries. This makes it more difficult for new entrants to compete with incumbents, which can lead to higher prices and less consumer choice. In occupations that require licenses, the government has decided that the additional information provided by licenses outweighs the negative effect on competition.</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-clear-it-up" data-callout="clear-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◈</span>概念辨析</span><span class="callout-title">广告商是否被允许从不完全信息中获利？</span></div><div class="callout-body">
+<p>许多广告似乎充斥着不完全信息——至少从其暗示的内容来看是如此。开某款车、喝某种汽水或穿某双鞋，即便真有什么作用，也不太可能自动为你带来时髦的朋友和无尽的乐趣。由<span class="term" data-en="federal trade commission (ftc)">联邦贸易委员会（FTC，Federal Trade Commission）</span>负责执行的政府广告监管规则，允许广告对使用产品所带来的总体愉悦感作一定程度的夸张，但同时也要求：如果广告把某种说法当作事实来陈述，那么它就必须属实。</p>
+<p>在法律层面，虚假误导性广告的典型案例可追溯至 20 世纪 50 年代：高露洁-棕榄公司（Colgate-Palmolive）制作了一则电视广告，画面看上去像是把 Rapid Shave 剃须膏涂在砂纸上，然后用剃须刀把砂纸上的沙粒刮得干干净净。但实际上，广告拍摄时只是把沙子撒在有机玻璃板上（并未涂胶），再用剃须刀轻轻刮开而已。</p>
+<p>20 世纪 60 年代，金宝汤公司（Campbell’s）在杂志上为蔬菜汤打广告时，因为蔬菜总往碗底沉，怎么也拍不出诱人的效果图。为了解决这个问题，他们在碗底铺满玻璃弹珠，再把汤倒在上面，使整碗汤看起来装满了丰盛的蔬菜。</p>
+<p>20 世纪 80 年代末，沃尔沃公司（Volvo）拍摄了一则电视广告，展示一辆巨型越野卡车从一排汽车车顶碾压过去，其他车的车顶全被压扁，唯独沃尔沃毫发无损。然而，联邦贸易委员会在 1991 年调查发现，拍摄时那辆沃尔沃的车顶内部加装了额外的钢架支撑，而其他品牌汽车的车顶支柱则被人锯断了。</p>
+<p>神奇面包公司（Wonder Bread）曾投放过由“神奇教授”出镜的电视广告，声称该品牌面包因添加了额外的钙质，有助于儿童大脑更灵活地运转并提高记忆力。联邦贸易委员会对此提出异议，该公司于 2002 年同意停播这则广告。</p>
+<p>从上述每一个案例中都可以看出，联邦贸易委员会（FTC）至少会在一定程度上核查广告中关于产品性能的事实性陈述。夸张或含糊但并非真正虚假的措辞与画面在广告中是被允许的，但不真实的“事实”则严禁出现。无论如何，看广告时都适用一句古老的拉丁谚语：<em>Caveat emptor</em>——也就是“买者自负”。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-clear-it-up" data-callout="clear-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◈</span>Clear It Up</span><span class="callout-title">Are advertisers allowed to benefit from imperfect information?</span></div><div class="callout-body">
+<p>Many advertisements seem full of imperfect information—at least by what they imply. Driving a certain car, drinking a particular soda, or wearing a certain shoe are all unlikely to bring fashionable friends and fun automatically, if at all. The government rules on advertising, enforced by the <span class="term" data-en="federal trade commission (ftc)">Federal Trade Commission (FTC)</span>, allow advertising to contain a certain amount of exaggeration about the general delight of using a product. They, however, also demand that if one presents a claim as a fact, it must be true.</p>
+<p>Legally, deceptive advertising dates back to the 1950s when Colgate-Palmolive created a television advertisement that seemed to show Rapid Shave shaving cream being spread on sandpaper and then the sand was shaved off the sandpaper. What the television advertisement actually showed was sand sprinkled on Plexiglas—without glue—and then scraped aside by the razor.</p>
+<p>In the 1960s, in magazine advertisements for Campbell’s vegetable soup, the company was having problems getting an appetizing soup picture, because the vegetables kept sinking. To remedy this, they filled a bowl with marbles and poured the soup over the top, so that the bowl appeared to be crammed with vegetables.</p>
+<p>In the late 1980s, the Volvo Company filmed a television advertisement that showed a monster truck driving over cars, crunching their roofs—all except for the Volvo, which did not crush. However, the FTC found in 1991 that the Volvo's roof from the filming had been reinforced with an extra steel framework, while they cut the roof supports on the other car brands.</p>
+<p>The Wonder Bread Company ran television advertisements featuring “Professor Wonder,” who said that because Wonder Bread contained extra calcium, it would help children’s minds work better and improve their memory. The FTC objected, and in 2002 the company agreed to stop running the advertisements.</p>
+<p>As we can see in each of these cases, the Federal Trade Commission (FTC) often checks factual claims about the product’s performance, at least to some extent. Language and images that are exaggerated or ambiguous, but not actually false, are allowed in advertising. Untrue “facts” are not permitted. In any case, an old Latin saying applies when watching advertisements: <em>Caveat emptor</em>—that is, “let the buyer beware.”</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>在劳动力市场的买方一侧，防范雇佣到“柠檬”员工的一项常规举措，是明确规定入职最初几个月为正式的试用期，在此期间雇主可以基于任何理由（甚至无需理由）解雇员工。有时，员工在试用期间领取的薪酬也会较低。</p>
+</div><div class="col-en"><p>On the buyer’s side of the labor market, a standard precaution against hiring a “lemon” of an employee is to specify that the first few months of employment are officially a trial or probationary period, and that the employer can dismiss the worker for any reason or no reason during that time. Sometimes workers also receive lower pay during this trial period.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>在<span class="term" data-en="financial capital market">金融资本市场</span>中，银行在发放贷款之前，会要求潜在借款人填写关于收入来源的申请表，并对个人过往的借贷记录进行信用核查。另一种做法是要求贷款配备<span class="term" data-en="cosigner">共同签署人（cosigner）</span>，即依法承诺在原借款人不还款时替其偿还部分或全部贷款的另一自然人或企业。还有一种做法是要求提供<span class="term" data-en="collateral">抵押品（collateral）</span>，通常是房产或设备，一旦借款人未能按期偿还贷款，银行有权将其扣押并变卖抵债。</p>
+</div><div class="col-en"><p>In the <span class="term" data-en="financial capital market">financial capital market</span>, before a bank makes a loan, it requires a prospective borrower to fill out forms regarding incomes sources. In addition, the bank conducts a credit check on the individual’s past borrowing. Another approach is to require a <span class="term" data-en="cosigner">cosigner</span> on a loan; that is, another person or firm who legally pledges to repay some or all of the money if the original borrower does not do so. Another approach is to require <span class="term" data-en="collateral">collateral</span>, often property or equipment that the bank would have a right to seize and sell if borrower does not repay the loan.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>商品和服务的买方不可能成为评估宝石、二手车、律师以及所购一切事物质量的专家；雇主和贷款方也不可能全知全能，提前洞悉潜在员工是否称职或潜在借款人是否会按时还贷。但是，上述各种机制能够有效降低与不完全信息相关的风险，使买卖双方都愿意推进交易。</p>
+</div><div class="col-en"><p>Buyers of goods and services cannot possibly become experts in evaluating the quality of gemstones, used cars, lawyers, and everything else they buy. Employers and lenders cannot be perfectly omniscient about whether possible workers will turn out well or potential borrowers will repay loans on time. However, the mechanisms that we mentioned above can reduce the risks associated with imperfect information so that the buyer and seller are willing to proceed.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="summary">
+<h2 id="fs-idp71413824">核心概念与小结</h2>
+<p>许多经济交易都是在信息不完全的环境下进行的，即买方、卖方或双方对所买卖商品的质量缺乏 100% 的把握。当关于产品质量的信息高度不完全时，市场甚至可能难以存在。</p>
+<p>“柠檬”指的是买方在购买之后才发现质量低劣的商品。当卖方比买方掌握更准确的产品质量信息时，买方会因害怕买到“柠檬”而对购买犹豫不决。</p>
+<p>市场有多种应对不完全信息的办法。在商品市场上，面临不完全信息的买方可以依托退款保证、质量保证、服务合同和商业声誉。在劳动力市场上，面对潜在员工不完全信息的雇主可以借助简历、推荐信、某些职业的职业许可证以及试用期制度。在金融资本市场上，面对借款人不完全信息的贷款方可以要求详尽的贷款申请表、信用核查、共同签署人以及抵押品。</p>
+</section>
+</div><div class="col-en"><section class="summary">
+<h2 id="fs-idp71413824">Key Concepts and Summary</h2>
+<p>Many make economic transactions in a situation of imperfect information, where either the buyer, the seller, or both are less than 100% certain about the qualities of what they are buying or selling. When information about the quality of products is highly imperfect, it may be difficult for a market to exist.</p>
+<p>A “lemon” is a product that turns out, after the purchase, to have low quality. When the seller has more accurate information about the product's quality than the buyer, the buyer will be hesitant to buy, out of fear of purchasing a “lemon.”</p>
+<p>Markets have many ways to deal with imperfect information. In goods markets, buyers facing imperfect information about products may depend upon money-back guarantees, warranties, service contracts, and reputation. In labor markets, employers facing imperfect information about potential employees may turn to resumes, recommendations, occupational licenses for certain jobs, and employment for trial periods. In capital markets, lenders facing imperfect information about borrowers may require detailed loan applications and credit checks, cosigners, and collateral.</p>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="self-check-questions">
+<h2 id="fs-idm37488880">自测题</h2>
+<div class="exercise" id="fs-idp89150912" data-num="1">
+<p><strong>1.</strong> 对于以下每一项购买行为，请判断你预期其不完全信息的程度是相对较高还是相对较低：</p>
+<ol>
+<li><strong>(a)</strong> 在路边摊买苹果</li>
+<li><strong>(b)</strong> 在街角社区餐馆吃晚饭</li>
+<li><strong>(c)</strong> 在车库旧货甩卖会上买一台二手笔记本电脑</li>
+<li><strong>(d)</strong> 在网上为身处异地的朋友订购鲜花</li>
+</ol>
+<details class="solution" id="fs-idp6270160">
+<summary>参考答案</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> 不完全信息的程度相对较低；毕竟，你可以亲眼看到这些苹果。</li>
+<li><strong>(b)</strong> 不完全信息的程度相对较低。街角社区餐馆很可能在当地拥有一定的口碑声誉。</li>
+<li><strong>(c)</strong> 不完全信息的程度相对较高。你怎么能确定这台电脑的运行状况真的良好？卖家又为什么要卖掉它呢？</li>
+<li><strong>(d)</strong> 不完全信息的程度相对较高。你无法直观确定那些鲜花实际上长什么样。</li>
+</ol>
+</div>
+</details>
+</div>
+<div class="exercise" id="fs-idp8078640" data-num="2">
+<p><strong>2.</strong> 为什么劳动力市场会存在信息不对称？雇主可以寻找哪些信号来判断新员工是否具备自己所需要的特质？</p>
+<details class="solution" id="fs-idm60173408">
+<summary>参考答案</summary>
+<div class="solution-body">
+<p>劳动力市场之所以经常存在信息不对称，是因为雇主在将人员招录上岗之前，无法观察到员工的许多关键特质；而求职者本人则清楚自己是否精力充沛或注重细节。因此，雇主往往依托学校对候选人进行初筛，甚至可能只面试拥有学位、常常是拥有特定院校学位的候选人。雇主还可能将获奖经历、较高的平均绩点（GPA）和其他荣誉视为勤奋、毅力与能力的信号。最后，雇主会向推荐人了解求职者的精力充沛程度、职业道德等关键特质。</p>
+</div>
+</details>
+</div>
+</section>
+</div><div class="col-en"><section class="self-check-questions">
+<h2 id="fs-idm37488880">Self-Check Questions</h2>
+<div class="exercise" id="fs-idp89150912" data-num="1">
+<p><strong>1.</strong> For each of the following purchases, say whether you would expect the degree of imperfect information to be relatively high or relatively low:</p>
+<ol>
+<li><strong>(a)</strong> Buying apples at a roadside stand</li>
+<li><strong>(b)</strong> Buying dinner at the neighborhood restaurant around the corner</li>
+<li><strong>(c)</strong> Buying a used laptop computer at a garage sale</li>
+<li><strong>(d)</strong> Ordering flowers over the internet for your friend in a different city</li>
+</ol>
+<details class="solution" id="fs-idp6270160">
+<summary>Solution</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> Imperfect information is relatively low; after all, you can see the apples.</li>
+<li><strong>(b)</strong> Imperfect information is relatively low. The neighborhood restaurant probably has a certain local reputation.</li>
+<li><strong>(c)</strong> Imperfect information is relatively high. How can you tell whether the computer is really in good working order? Why are they selling it?</li>
+<li><strong>(d)</strong> Imperfect information is relatively high. What do those flowers really look like?</li>
+</ol>
+</div>
+</details>
+</div>
+<div class="exercise" id="fs-idp8078640" data-num="2">
+<p><strong>2.</strong> Why is there asymmetric information in the labor market? What signals can an employer look for that might indicate the traits they are seeking in a new employee?</p>
+<details class="solution" id="fs-idm60173408">
+<summary>Solution</summary>
+<div class="solution-body">
+<p>Asymmetric information often exists in the labor market because employers cannot observe many key employee attributes until after the person is hired. Employees, however, know whether they are energetic or detailed-oriented. Employers, therefore, often seek schools to pre-screen candidates. Employers may not even interview a candidate unless he has a degree and often a degree from a particular school. Employers may also view awards, a high grade point average, and other accolades as a signal of hard work, perseverance, and ability. Finally, employers seek references for insights into key attributes such as energy level, work ethic, and so on.</p>
+</div>
+</details>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="review-questions">
+<h2 id="fs-idm100678832">复习题</h2>
+<div class="exercise" id="fs-idp158668896" data-num="3">
+<p><strong>3.</strong> 当存在不完全信息时，为什么买方和卖方可能难以就价格达成一致？</p>
+</div>
+<div class="exercise" id="fs-idp21921216" data-num="4">
+<p><strong>4.</strong> 经济学家（以及二手车经销商）所说的“柠檬”是什么意思？</p>
+</div>
+<div class="exercise" id="fs-idm30409600" data-num="5">
+<p><strong>5.</strong> 面对处于不完全信息中的潜在买方，商品卖方可以采取哪些方式来打消其顾虑？</p>
+</div>
+<div class="exercise" id="fs-idp75053456" data-num="6">
+<p><strong>6.</strong> 面对处于不完全信息中的潜在雇主，劳动力卖方（即求职者）可以采取哪些方式来打消其顾虑？</p>
+</div>
+<div class="exercise" id="fs-idp19384112" data-num="7">
+<p><strong>7.</strong> 当银行对借款人是否会按期还款存在不完全信息时，申请贷款的人可以通过哪些方式让银行放心？</p>
+</div>
+</section>
+</div><div class="col-en"><section class="review-questions">
+<h2 id="fs-idm100678832">Review Questions</h2>
+<div class="exercise" id="fs-idp158668896" data-num="3">
+<p><strong>3.</strong> Why might it be difficult for a buyer and seller to agree on a price when imperfect information exists?</p>
+</div>
+<div class="exercise" id="fs-idp21921216" data-num="4">
+<p><strong>4.</strong> What do economists (and used-car dealers) mean by a “lemon”?</p>
+</div>
+<div class="exercise" id="fs-idm30409600" data-num="5">
+<p><strong>5.</strong> What are some ways a seller of goods might reassure a possible buyer who is faced with imperfect information?</p>
+</div>
+<div class="exercise" id="fs-idp75053456" data-num="6">
+<p><strong>6.</strong> What are some ways a seller of labor (that is, someone looking for a job) might reassure a possible employer who is faced with imperfect information?</p>
+</div>
+<div class="exercise" id="fs-idp19384112" data-num="7">
+<p><strong>7.</strong> What are some ways that someone looking for a loan might reassure a bank that is faced with imperfect information about whether the borrower will repay the loan?</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="critical-thinking">
+<h2 id="fs-idp50050032">批判性思考题</h2>
+<div class="exercise" id="fs-idp102459888" data-num="8">
+<p><strong>8.</strong> 你是一所私立高中董事会的成员，学校正计划招聘新的十年级科学教师。在考虑招聘人选时，你可以运用哪些机制来克服不完全信息问题？</p>
+</div>
+<div class="exercise" id="fs-idp5273632" data-num="9">
+<p><strong>9.</strong> 某网站为人们提供买卖祖母绿的交易平台，但有关祖母绿的信息可能相当不完全。随后，该网站出台了一项规定：市场中的所有卖方都必须自费为其祖母绿进行两次独立鉴定，且鉴定报告须向顾客公开以供查验。</p>
+<ol>
+<li><strong>(a)</strong> 你预期这种信息改善会如何影响该网站上祖母绿的需求？</li>
+<li><strong>(b)</strong> 你预期这种信息改善会如何影响该网站上高品质祖母绿的销售数量？</li>
+</ol>
+</div>
+</section>
+</div><div class="col-en"><section class="critical-thinking">
+<h2 id="fs-idp50050032">Critical Thinking Questions</h2>
+<div class="exercise" id="fs-idp102459888" data-num="8">
+<p><strong>8.</strong> You are on the board of directors of a private high school, which is hiring new tenth-grade science teachers. As you think about hiring someone for a job, what are some mechanisms you might use to overcome the problem of imperfect information?</p>
+</div>
+<div class="exercise" id="fs-idp5273632" data-num="9">
+<p><strong>9.</strong> A website offers a place for people to buy and sell emeralds, but information about emeralds can be quite imperfect. The website then enacts a rule that all sellers in the market must pay for two independent examinations of their emerald, which are available to the customer for inspection.</p>
+<ol>
+<li><strong>(a)</strong> How would you expect this improved information to affect demand for emeralds on this website?</li>
+<li><strong>(b)</strong> How would you expect this improved information to affect the quantity of high-quality emeralds sold on the website?</li>
+</ol>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="problems">
+<h2 id="fs-idp3759328">计算与应用题</h2>
+<div class="exercise" id="fs-idp56977264" data-num="10">
+<p><strong>10.</strong> 结合<a href="#fs-idp5273632">第 9 题</a>，在同一张供求关系图上画出第（a）问和第（b）问的效应。你会如何预测信息改善对均衡数量和均衡价格的影响？</p>
+</div>
+</section>
+</div><div class="col-en"><section class="problems">
+<h2 id="fs-idp3759328">Problem</h2>
+<div class="exercise" id="fs-idp56977264" data-num="10">
+<p><strong>10.</strong> Using <a href="#fs-idp5273632">Exercise 9</a>, sketch the effects in parts (a) and (b) on a single supply and demand diagram. What prediction would you make about how the improved information alters the equilibrium quantity and price?</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="references">
+<h2 id="fs-idp40903760">参考文献</h2>
+<p>Center on Budget and Policy Priorities. 2015. “Policy Basics: Where Do Our Federal Tax Dollars Go?” Accessed April 1, 2015. http://www.cbpp.org/cms/?fa=view&amp;id=1258.</p>
+<p>Consumer Reports. “Consumer Reports.org.” http://www.consumerreports.org/cro/index.htm.</p>
+<p>Federal Trade Commission. “About the Federal Trade Commission.” Last modified October 17, 2013. http://www.ftc.gov/ftc/about.shtm.</p>
+<p>Huffington Post. 2015. “HUFFPOLLSTER: Poll Shows Uptick In Obamacare Favorable Rating.” Accessed April 1, 2015. http://www.huffingtonpost.com/2015/03/19/affordable-care-act-fav_n_6900938.html.</p>
+<p>Kahneman, Daniel, and Amos Tversky. “Prospect Theory: An Analysis of Decision under Risk.” <em>Econometrica</em>. 47, no. 2 (1979): 263-291. http://www.princeton.edu/~kahneman/docs/Publications/prospect_theory.pdf.</p>
+<p>Rasmussen Reports, LLC. “Rasmussen Reports.” http://www.rasmussenreports.com/.</p>
+</section>
+</div><div class="col-en"><section class="references">
+<h2 id="fs-idp40903760">References</h2>
+<p>Center on Budget and Policy Priorities. 2015. “Policy Basics: Where Do Our Federal Tax Dollars Go?” Accessed April 1, 2015. http://www.cbpp.org/cms/?fa=view&amp;id=1258.</p>
+<p>Consumer Reports. “Consumer Reports.org.” http://www.consumerreports.org/cro/index.htm.</p>
+<p>Federal Trade Commission. “About the Federal Trade Commission.” Last modified October 17, 2013. http://www.ftc.gov/ftc/about.shtm.</p>
+<p>Huffington Post. 2015. “HUFFPOLLSTER: Poll Shows Uptick In Obamacare Favorable Rating.” Accessed April 1, 2015. http://www.huffingtonpost.com/2015/03/19/affordable-care-act-fav_n_6900938.html.</p>
+<p>Kahneman, Daniel, and Amos Tversky. “Prospect Theory: An Analysis of Decision under Risk.” <em>Econometrica</em>. 47, no. 2 (1979): 263-291. http://www.princeton.edu/~kahneman/docs/Publications/prospect_theory.pdf.</p>
+<p>Rasmussen Reports, LLC. “Rasmussen Reports.” http://www.rasmussenreports.com/.</p>
+</section>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="glossary">核心术语表</h2>
+</div><div class="col-en"><h2 id="glossary">Glossary</h2>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><dl>
+<dt data-en="asymmetric information">信息不对称（asymmetric information）</dt>
+<dd>在交易中，卖方或买方关于待售商品质量所掌握的信息多于另一方的情形。</dd>
+<dt data-en="collateral">抵押品（collateral）</dt>
+<dd>具有价值的资产（通常为房产或设备），若借款人未能偿还贷款，贷款方有权将其扣押并变卖抵债。</dd>
+<dt data-en="cosigner">共同签署人（cosigner）</dt>
+<dd>依法承诺在原借款人未偿还贷款时替其偿还部分或全部贷款的另一自然人或企业。</dd>
+<dt data-en="imperfect information">不完全信息（imperfect information）</dt>
+<dd>买方、卖方或交易双方对所买卖商品或服务的质量特征存在不确定性的状态。</dd>
+<dt data-en="money-back guarantee">退款保证（money-back guarantee）</dt>
+<dd>卖方向买方作出的在特定条件下退还货款的承诺。</dd>
+<dt data-en="occupational license">职业许可证（occupational license）</dt>
+<dd>由政府机构颁发的执业资格证明，表明从业人员已完成特定类型的教育或通过了规定考试。</dd>
+<dt data-en="service contract">服务合同（service contract）</dt>
+<dd>买方额外支付一定费用、卖方同意在规定期限内修复合同所列故障的协议。</dd>
+<dt data-en="warranty">质量保证（warranty）</dt>
+<dd>卖方承诺在一定期限内维修或更换商品的担保。</dd>
+</dl></div><div class="col-en"><dl>
+<dt data-en="asymmetric information">asymmetric information</dt>
+<dd>a situation where the seller or the buyer has more information than the other regarding the quality of the item for sale</dd>
+<dt data-en="collateral">collateral</dt>
+<dd>something valuable—often property or equipment—that a lender would have a right to seize and sell if the buyer does not repay the loan</dd>
+<dt data-en="cosigner">cosigner</dt>
+<dd>another person or firm who legally pledges to repay some or all of the money on a loan if the original borrower does not</dd>
+<dt data-en="imperfect information">imperfect information</dt>
+<dd>a situation where either the buyer or the seller, or both, are uncertain about the qualities of what they are buying and selling</dd>
+<dt data-en="money-back guarantee">money-back guarantee</dt>
+<dd>a promise that the seller will refund the buyer’s money under certain conditions</dd>
+<dt data-en="occupational license">occupational license</dt>
+<dd>licenses issued by government agencies, which indicate that a worker has completed a certain type of education or passed a certain test</dd>
+<dt data-en="service contract">service contract</dt>
+<dd>the buyer pays an extra amount and the seller agrees to fix anything specified in the contract that goes wrong for a set time period</dd>
+<dt data-en="warranty">warranty</dt>
+<dd>a promise to fix or replace the good for a certain period of time</dd>
+</dl></div></div></div><nav class="pager" aria-label="章节导航"><a class="pager-card pager-prev" href="m63683.html"><span class="pager-dir">← 上一节</span><span class="pager-title">16.0 信息、风险与保险导论</span></a><a class="pager-card pager-next" href="m63685.html"><span class="pager-dir">下一节 →</span><span class="pager-title">16.2 保险与不完全信息</span></a></nav></article>
+        <footer class="site-footer">
+          <div>
+            <strong>经济学原理（第三版）</strong>（原著：<em>Principles of Economics 3e</em>，OpenStax / Rice University）。
+            原著由 <a href="https://openstax.org/details/books/principles-economics-3e" target="_blank" rel="noopener">OpenStax</a> 依据 CC BY 4.0 协议公开发布；本简体中文译本及重绘矢量图表采用
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 协议发布。
+            <a href="about.html">查看完整版权与致谢声明</a>。
+          </div>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <div id="search-backdrop" class="search-backdrop" role="dialog" aria-modal="true" aria-label="全书搜索">
+    <div class="search-dialog">
+      <div class="search-input-wrap">
+        <span>🔍</span>
+        <input id="search-modal-input" class="search-modal-input" type="search" placeholder="搜索中英文正文、章节标题或核心术语…" autocomplete="off" />
+        <span class="kbd-hint">ESC</span>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="assets/glossary_data.js"></script>
+  <script src="assets/search_index.js"></script>
+  <script src="assets/web.js"></script>
+</body>
+</html>
