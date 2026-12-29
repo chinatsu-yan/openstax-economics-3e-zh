@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>24.2 构建总需求与总供给模型 — 经济学原理（第三版）</title>
+  <link rel="stylesheet" href="assets/katex/katex.min.css" />
+  <link rel="stylesheet" href="assets/web.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button type="button" id="btn-sidebar" class="tool-btn tool-btn-icon" title="展开/收起目录" aria-label="切换目录">☰</button>
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark">经</span>
+        <span>经济学原理（第三版）</span>
+      </a>
+      <span class="breadcrumb-sep">/</span>
+      <span class="topbar-crumb">第 24 章 总需求—总供给模型 / 构建总需求与总供给模型</span>
+    </div>
+    <div class="topbar-right">
+      <button type="button" id="btn-bilingual" class="tool-btn" title="切换纯中文与中英双语对照视图">纯中文 / 对照</button>
+      <button type="button" id="btn-search" class="tool-btn" title="全文检索 (Ctrl+K 或 /)">🔍 搜索 <span class="kbd-hint">/</span></button>
+      <button type="button" id="btn-font-dec" class="tool-btn tool-btn-icon" title="缩小字号" aria-label="缩小字号">A-</button>
+      <button type="button" id="btn-font-inc" class="tool-btn tool-btn-icon" title="增大字号" aria-label="增大字号">A+</button>
+      <button type="button" id="btn-theme" class="tool-btn" title="切换深浅主题">☾ 深色</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="全书目录"><div class="sidebar-nav-links"><a class="sidebar-pill" href="index.html">首页</a><a class="sidebar-pill" href="glossary.html">术语表</a><a class="sidebar-pill" href="about.html">版权</a></div><div class="toc-part-label">前言与导读</div><details class="toc-chapter"><summary class="toc-chapter-summary">前言</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64268.html"><span>前言</span></a></li></ul></details><div class="toc-part-label">微观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 1 章 欢迎走进经济学！</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63579.html"><span class="toc-sec-num">1.0</span><span>导言</span></a></li><li><a class="toc-module-link" href="m63580.html"><span class="toc-sec-num">1.1</span><span>什么是经济学，它为何如此重要？</span></a></li><li><a class="toc-module-link" href="m63581.html"><span class="toc-sec-num">1.2</span><span>微观经济学与宏观经济学</span></a></li><li><a class="toc-module-link" href="m63582.html"><span class="toc-sec-num">1.3</span><span>经济学家如何运用理论与模型理解经济问题</span></a></li><li><a class="toc-module-link" href="m63584.html"><span class="toc-sec-num">1.4</span><span>如何组织经济体：经济体制概览</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 2 章 稀缺世界中的选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63593.html"><span class="toc-sec-num">2.0</span><span>稀缺世界中的选择简介</span></a></li><li><a class="toc-module-link" href="m63594.html"><span class="toc-sec-num">2.1</span><span>个人如何基于预算约束作出选择</span></a></li><li><a class="toc-module-link" href="m63610.html"><span class="toc-sec-num">2.2</span><span>生产可能性边界与社会选择</span></a></li><li><a class="toc-module-link" href="m63611.html"><span class="toc-sec-num">2.3</span><span>回应针对经济学思维方式的质疑</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 3 章 需求与供给</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63600.html"><span class="toc-sec-num">3.0</span><span>需求与供给简介</span></a></li><li><a class="toc-module-link" href="m63601.html"><span class="toc-sec-num">3.1</span><span>商品与服务市场中的需求、供给与均衡</span></a></li><li><a class="toc-module-link" href="m63602.html"><span class="toc-sec-num">3.2</span><span>商品与服务的需求移动与供给移动</span></a></li><li><a class="toc-module-link" href="m63603.html"><span class="toc-sec-num">3.3</span><span>均衡价格与均衡数量的变动：四步分析法</span></a></li><li><a class="toc-module-link" href="m63604.html"><span class="toc-sec-num">3.4</span><span>价格上限与价格下限</span></a></li><li><a class="toc-module-link" href="m63605.html"><span class="toc-sec-num">3.5</span><span>需求、供给与效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 4 章 劳动力市场与金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63595.html"><span class="toc-sec-num">4.0</span><span>劳动力市场与金融市场简介</span></a></li><li><a class="toc-module-link" href="m63596.html"><span class="toc-sec-num">4.1</span><span>劳动力市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63597.html"><span class="toc-sec-num">4.2</span><span>金融市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63599.html"><span class="toc-sec-num">4.3</span><span>作为高效信息传递机制的市场体系</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 5 章 弹性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63915.html"><span class="toc-sec-num">5.0</span><span>弹性简介</span></a></li><li><a class="toc-module-link" href="m63916.html"><span class="toc-sec-num">5.1</span><span>需求价格弹性与供给价格弹性</span></a></li><li><a class="toc-module-link" href="m63917.html"><span class="toc-sec-num">5.2</span><span>弹性的极端情形与恒定弹性</span></a></li><li><a class="toc-module-link" href="m63925.html"><span class="toc-sec-num">5.3</span><span>弹性与定价</span></a></li><li><a class="toc-module-link" href="m63929.html"><span class="toc-sec-num">5.4</span><span>价格以外领域的弹性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 6 章 消费者选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63895.html"><span class="toc-sec-num">6.0</span><span>消费者选择简介</span></a></li><li><a class="toc-module-link" href="m63893.html"><span class="toc-sec-num">6.1</span><span>消费选择</span></a></li><li><a class="toc-module-link" href="m63894.html"><span class="toc-sec-num">6.2</span><span>收入与价格变动如何影响消费选择</span></a></li><li><a class="toc-module-link" href="m63892.html"><span class="toc-sec-num">6.3</span><span>行为经济学：消费者选择的另一种分析框架</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 7 章 生产、成本与行业结构</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63680.html"><span class="toc-sec-num">7.0</span><span>生产、成本与行业结构简介</span></a></li><li><a class="toc-module-link" href="m63677.html"><span class="toc-sec-num">7.1</span><span>显性成本与隐性成本、会计利润与经济利润</span></a></li><li><a class="toc-module-link" href="m63678.html"><span class="toc-sec-num">7.2</span><span>短期生产</span></a></li><li><a class="toc-module-link" href="m63679.html"><span class="toc-sec-num">7.3</span><span>短期成本</span></a></li><li><a class="toc-module-link" href="m63681.html"><span class="toc-sec-num">7.4</span><span>长期生产</span></a></li><li><a class="toc-module-link" href="m63682.html"><span class="toc-sec-num">7.5</span><span>长期成本</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 8 章 完全竞争</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63797.html"><span class="toc-sec-num">8.0</span><span>完全竞争简介</span></a></li><li><a class="toc-module-link" href="m63837.html"><span class="toc-sec-num">8.1</span><span>完全竞争及其重要意义</span></a></li><li><a class="toc-module-link" href="m63906.html"><span class="toc-sec-num">8.2</span><span>完全竞争企业如何做出产出决策</span></a></li><li><a class="toc-module-link" href="m63836.html"><span class="toc-sec-num">8.3</span><span>长期内的进入与退出决策</span></a></li><li><a class="toc-module-link" href="m63896.html"><span class="toc-sec-num">8.4</span><span>完全竞争市场的效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 9 章 垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63911.html"><span class="toc-sec-num">9.0</span><span>垄断简介</span></a></li><li><a class="toc-module-link" href="m63913.html"><span class="toc-sec-num">9.1</span><span>垄断是如何形成的：进入壁垒</span></a></li><li><a class="toc-module-link" href="m63942.html"><span class="toc-sec-num">9.2</span><span>利润最大化的垄断企业如何选择产量和价格</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 10 章 垄断竞争与寡头垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63855.html"><span class="toc-sec-num">10.0</span><span>垄断竞争与寡头垄断简介</span></a></li><li><a class="toc-module-link" href="m63857.html"><span class="toc-sec-num">10.1</span><span>垄断竞争</span></a></li><li><a class="toc-module-link" href="m63856.html"><span class="toc-sec-num">10.2</span><span>寡头垄断</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 11 章 垄断与反垄断政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63886.html"><span class="toc-sec-num">11.0</span><span>垄断与反垄断政策简介</span></a></li><li><a class="toc-module-link" href="m63887.html"><span class="toc-sec-num">11.1</span><span>企业合并</span></a></li><li><a class="toc-module-link" href="m63888.html"><span class="toc-sec-num">11.2</span><span>管制反竞争行为</span></a></li><li><a class="toc-module-link" href="m63889.html"><span class="toc-sec-num">11.3</span><span>管制自然垄断</span></a></li><li><a class="toc-module-link" href="m63891.html"><span class="toc-sec-num">11.4</span><span>放松管制大实验</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 12 章 环境保护与负外部性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63688.html"><span class="toc-sec-num">12.0</span><span>环境保护与负外部性简介</span></a></li><li><a class="toc-module-link" href="m63689.html"><span class="toc-sec-num">12.1</span><span>污染的经济学分析</span></a></li><li><a class="toc-module-link" href="m63690.html"><span class="toc-sec-num">12.2</span><span>命令控制型管制</span></a></li><li><a class="toc-module-link" href="m63691.html"><span class="toc-sec-num">12.3</span><span>市场导向型环境政策工具</span></a></li><li><a class="toc-module-link" href="m63693.html"><span class="toc-sec-num">12.4</span><span>美国环境法的收益与成本</span></a></li><li><a class="toc-module-link" href="m63695.html"><span class="toc-sec-num">12.5</span><span>国际环境问题</span></a></li><li><a class="toc-module-link" href="m63696.html"><span class="toc-sec-num">12.6</span><span>经济产出与环境保护之间的权衡</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 13 章 正外部性与公共物品</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63697.html"><span class="toc-sec-num">13.0</span><span>正外部性与公共物品简介</span></a></li><li><a class="toc-module-link" href="m63698.html"><span class="toc-sec-num">13.1</span><span>创新投资</span></a></li><li><a class="toc-module-link" href="m63699.html"><span class="toc-sec-num">13.2</span><span>政府如何鼓励创新</span></a></li><li><a class="toc-module-link" href="m63700.html"><span class="toc-sec-num">13.3</span><span>公共物品</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 14 章 劳动力市场与收入</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63935.html"><span class="toc-sec-num">14.0</span><span>劳动力市场与收入简介</span></a></li><li><a class="toc-module-link" href="m63937.html"><span class="toc-sec-num">14.1</span><span>劳动力市场理论</span></a></li><li><a class="toc-module-link" href="m63938.html"><span class="toc-sec-num">14.2</span><span>不完全竞争劳动力市场中的工资与就业</span></a></li><li><a class="toc-module-link" href="m63939.html"><span class="toc-sec-num">14.3</span><span>劳动力市场供给方的市场势力：工会</span></a></li><li><a class="toc-module-link" href="m63940.html"><span class="toc-sec-num">14.4</span><span>双边垄断</span></a></li><li><a class="toc-module-link" href="m64067.html"><span class="toc-sec-num">14.5</span><span>就业歧视</span></a></li><li><a class="toc-module-link" href="m64068.html"><span class="toc-sec-num">14.6</span><span>移民</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 15 章 贫困与经济不平等</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63897.html"><span class="toc-sec-num">15.0</span><span>贫困与经济不平等简介</span></a></li><li><a class="toc-module-link" href="m63907.html"><span class="toc-sec-num">15.1</span><span>划定贫困线</span></a></li><li><a class="toc-module-link" href="m63909.html"><span class="toc-sec-num">15.2</span><span>贫困陷阱</span></a></li><li><a class="toc-module-link" href="m63910.html"><span class="toc-sec-num">15.3</span><span>社会安全网</span></a></li><li><a class="toc-module-link" href="m63904.html"><span class="toc-sec-num">15.4</span><span>收入不平等：衡量方法与成因</span></a></li><li><a class="toc-module-link" href="m63908.html"><span class="toc-sec-num">15.5</span><span>政府减少收入不平等的政策</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 16 章 信息、风险与保险</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63683.html"><span class="toc-sec-num">16.0</span><span>信息、风险与保险导论</span></a></li><li><a class="toc-module-link" href="m63684.html"><span class="toc-sec-num">16.1</span><span>不完全信息与信息不对称问题</span></a></li><li><a class="toc-module-link" href="m63685.html"><span class="toc-sec-num">16.2</span><span>保险与不完全信息</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 17 章 金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63860.html"><span class="toc-sec-num">17.0</span><span>金融市场导论</span></a></li><li><a class="toc-module-link" href="m63861.html"><span class="toc-sec-num">17.1</span><span>企业如何筹集金融资本</span></a></li><li><a class="toc-module-link" href="m63862.html"><span class="toc-sec-num">17.2</span><span>家庭如何供给金融资本</span></a></li><li><a class="toc-module-link" href="m63863.html"><span class="toc-sec-num">17.3</span><span>如何积累个人财富</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 18 章 公共经济</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63901.html"><span class="toc-sec-num">18.0</span><span>公共经济导论</span></a></li><li><a class="toc-module-link" href="m63903.html"><span class="toc-sec-num">18.1</span><span>选民参与与选举成本</span></a></li><li><a class="toc-module-link" href="m63902.html"><span class="toc-sec-num">18.2</span><span>特殊利益政治</span></a></li><li><a class="toc-module-link" href="m63898.html"><span class="toc-sec-num">18.3</span><span>民主政体的缺陷</span></a></li></ul></details><div class="toc-part-label">宏观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 19 章 宏观经济学视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63717.html"><span class="toc-sec-num">19.0</span><span>宏观经济学视角导言</span></a></li><li><a class="toc-module-link" href="m63719.html"><span class="toc-sec-num">19.1</span><span>衡量经济规模：国内生产总值</span></a></li><li><a class="toc-module-link" href="m63724.html"><span class="toc-sec-num">19.2</span><span>将名义价值调整为实际价值</span></a></li><li><a class="toc-module-link" href="m63727.html"><span class="toc-sec-num">19.3</span><span>跨时期追踪实际 GDP</span></a></li><li><a class="toc-module-link" href="m63733.html"><span class="toc-sec-num">19.4</span><span>国别间的 GDP 比较</span></a></li><li><a class="toc-module-link" href="m63734.html"><span class="toc-sec-num">19.5</span><span>GDP 能在多大程度上衡量社会福祉</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 20 章 经济增长</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64104.html"><span class="toc-sec-num">20.0</span><span>经济增长导言</span></a></li><li><a class="toc-module-link" href="m64111.html"><span class="toc-sec-num">20.1</span><span>经济增长是相对晚近的历史现象</span></a></li><li><a class="toc-module-link" href="m64108.html"><span class="toc-sec-num">20.2</span><span>劳动生产率与经济增长</span></a></li><li><a class="toc-module-link" href="m64112.html"><span class="toc-sec-num">20.3</span><span>经济增长的构成要素</span></a></li><li><a class="toc-module-link" href="m64102.html"><span class="toc-sec-num">20.4</span><span>经济趋同</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 21 章 失业</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64096.html"><span class="toc-sec-num">21.0</span><span>失业导言</span></a></li><li><a class="toc-module-link" href="m64100.html"><span class="toc-sec-num">21.1</span><span>经济学家如何定义和计算失业率</span></a></li><li><a class="toc-module-link" href="m64092.html"><span class="toc-sec-num">21.2</span><span>失业的演变规律与分布特征</span></a></li><li><a class="toc-module-link" href="m64090.html"><span class="toc-sec-num">21.3</span><span>短期内引发失业变动的原因</span></a></li><li><a class="toc-module-link" href="m64098.html"><span class="toc-sec-num">21.4</span><span>长期内引发失业变动的原因</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 22 章 通货膨胀</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64150.html"><span class="toc-sec-num">22.0</span><span>通货膨胀简介</span></a></li><li><a class="toc-module-link" href="m64146.html"><span class="toc-sec-num">22.1</span><span>追踪通货膨胀</span></a></li><li><a class="toc-module-link" href="m64154.html"><span class="toc-sec-num">22.2</span><span>如何衡量生活成本的变化</span></a></li><li><a class="toc-module-link" href="m64156.html"><span class="toc-sec-num">22.3</span><span>美国及其他国家的通货膨胀经历</span></a></li><li><a class="toc-module-link" href="m64139.html"><span class="toc-sec-num">22.4</span><span>关于通货膨胀的困惑</span></a></li><li><a class="toc-module-link" href="m64138.html"><span class="toc-sec-num">22.5</span><span>指数化及其局限性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 23 章 国际贸易与资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64021.html"><span class="toc-sec-num">23.0</span><span>国际贸易与资本流动简介</span></a></li><li><a class="toc-module-link" href="m64147.html"><span class="toc-sec-num">23.1</span><span>衡量贸易余额</span></a></li><li><a class="toc-module-link" href="m64152.html"><span class="toc-sec-num">23.2</span><span>历史与国际视角下的贸易余额</span></a></li><li><a class="toc-module-link" href="m64155.html"><span class="toc-sec-num">23.3</span><span>贸易余额与金融资本流动</span></a></li><li><a class="toc-module-link" href="m64157.html"><span class="toc-sec-num">23.4</span><span>国民储蓄与投资恒等式</span></a></li><li><a class="toc-module-link" href="m64158.html"><span class="toc-sec-num">23.5</span><span>贸易逆差与顺差的利与弊</span></a></li><li><a class="toc-module-link" href="m64159.html"><span class="toc-sec-num">23.6</span><span>贸易水平与贸易余额的区别</span></a></li></ul></details><details class="toc-chapter" open="open"><summary class="toc-chapter-summary">第 24 章 总需求—总供给模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63805.html"><span class="toc-sec-num">24.0</span><span>总供给—总需求模型导言</span></a></li><li><a class="toc-module-link" href="m63812.html"><span class="toc-sec-num">24.1</span><span>需求与供给的宏观经济学视角</span></a></li><li><a class="toc-module-link active" href="m63807.html"><span class="toc-sec-num">24.2</span><span>构建总需求与总供给模型</span></a></li><li><a class="toc-module-link" href="m63808.html"><span class="toc-sec-num">24.3</span><span>总供给的移动</span></a></li><li><a class="toc-module-link" href="m63809.html"><span class="toc-sec-num">24.4</span><span>总需求的移动</span></a></li><li><a class="toc-module-link" href="m63810.html"><span class="toc-sec-num">24.5</span><span>AD/AS 模型如何纳入经济增长、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63811.html"><span class="toc-sec-num">24.6</span><span>AD/AS 模型中的凯恩斯定律与萨伊定律</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 25 章 凯恩斯主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63849.html"><span class="toc-sec-num">25.0</span><span>凯恩斯主义视角导言</span></a></li><li><a class="toc-module-link" href="m63850.html"><span class="toc-sec-num">25.1</span><span>凯恩斯主义分析中的总需求</span></a></li><li><a class="toc-module-link" href="m63851.html"><span class="toc-sec-num">25.2</span><span>凯恩斯主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63852.html"><span class="toc-sec-num">25.3</span><span>菲利普斯曲线</span></a></li><li><a class="toc-module-link" href="m63853.html"><span class="toc-sec-num">25.4</span><span>凯恩斯主义关于市场力量的观点</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 26 章 新古典主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63798.html"><span class="toc-sec-num">26.0</span><span>新古典主义视角导言</span></a></li><li><a class="toc-module-link" href="m63802.html"><span class="toc-sec-num">26.1</span><span>新古典主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63803.html"><span class="toc-sec-num">26.2</span><span>新古典主义视角的政策含义</span></a></li><li><a class="toc-module-link" href="m63804.html"><span class="toc-sec-num">26.3</span><span>平衡凯恩斯主义模型与新古典主义模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 27 章 货币与银行</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63710.html"><span class="toc-sec-num">27.0</span><span>货币与银行导言</span></a></li><li><a class="toc-module-link" href="m63711.html"><span class="toc-sec-num">27.1</span><span>根据职能定义货币</span></a></li><li><a class="toc-module-link" href="m63712.html"><span class="toc-sec-num">27.2</span><span>货币的度量：通货、M1 与 M2</span></a></li><li><a class="toc-module-link" href="m63713.html"><span class="toc-sec-num">27.3</span><span>银行的作用</span></a></li><li><a class="toc-module-link" href="m63714.html"><span class="toc-sec-num">27.4</span><span>银行如何创造货币</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 28 章 货币政策与银行监管</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63716.html"><span class="toc-sec-num">28.0</span><span>货币政策与银行监管导言</span></a></li><li><a class="toc-module-link" href="m63726.html"><span class="toc-sec-num">28.1</span><span>联邦储备银行体系与中央银行</span></a></li><li><a class="toc-module-link" href="m63945.html"><span class="toc-sec-num">28.2</span><span>银行监管</span></a></li><li><a class="toc-module-link" href="m63944.html"><span class="toc-sec-num">28.3</span><span>中央银行如何执行货币政策</span></a></li><li><a class="toc-module-link" href="m63941.html"><span class="toc-sec-num">28.4</span><span>货币政策与经济结果</span></a></li><li><a class="toc-module-link" href="m63943.html"><span class="toc-sec-num">28.5</span><span>货币政策的陷阱</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 29 章 汇率与国际资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64190.html"><span class="toc-sec-num">29.0</span><span>汇率与国际资本流动导言</span></a></li><li><a class="toc-module-link" href="m64200.html"><span class="toc-sec-num">29.1</span><span>外汇市场的运作机制</span></a></li><li><a class="toc-module-link" href="m64192.html"><span class="toc-sec-num">29.2</span><span>外汇市场中的需求与供给变动</span></a></li><li><a class="toc-module-link" href="m64196.html"><span class="toc-sec-num">29.3</span><span>汇率的宏观经济效应</span></a></li><li><a class="toc-module-link" href="m64198.html"><span class="toc-sec-num">29.4</span><span>汇率政策</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 30 章 政府预算与财政政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63969.html"><span class="toc-sec-num">30.0</span><span>政府预算与财政政策导言</span></a></li><li><a class="toc-module-link" href="m63970.html"><span class="toc-sec-num">30.1</span><span>政府支出</span></a></li><li><a class="toc-module-link" href="m63971.html"><span class="toc-sec-num">30.2</span><span>税收</span></a></li><li><a class="toc-module-link" href="m63972.html"><span class="toc-sec-num">30.3</span><span>联邦赤字与国家债务</span></a></li><li><a class="toc-module-link" href="m63973.html"><span class="toc-sec-num">30.4</span><span>运用财政政策应对衰退、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63974.html"><span class="toc-sec-num">30.5</span><span>自动稳定器</span></a></li><li><a class="toc-module-link" href="m63975.html"><span class="toc-sec-num">30.6</span><span>相机抉择财政政策的现实难题</span></a></li><li><a class="toc-module-link" href="m63976.html"><span class="toc-sec-num">30.7</span><span>平衡预算之争</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 31 章 政府借贷的影响</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64113.html"><span class="toc-sec-num">31.0</span><span>政府借贷的影响导言</span></a></li><li><a class="toc-module-link" href="m64118.html"><span class="toc-sec-num">31.1</span><span>政府借贷如何影响投资与贸易余额</span></a></li><li><a class="toc-module-link" href="m64121.html"><span class="toc-sec-num">31.2</span><span>财政政策与贸易余额</span></a></li><li><a class="toc-module-link" href="m64114.html"><span class="toc-sec-num">31.3</span><span>政府借贷如何影响私人储蓄</span></a></li><li><a class="toc-module-link" href="m64137.html"><span class="toc-sec-num">31.4</span><span>财政政策、投资与经济增长</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 32 章 世界各国的宏观经济政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64022.html"><span class="toc-sec-num">32.0</span><span>世界各国的宏观经济政策导言</span></a></li><li><a class="toc-module-link" href="m64130.html"><span class="toc-sec-num">32.1</span><span>世界各国与经济体的多样性</span></a></li><li><a class="toc-module-link" href="m64133.html"><span class="toc-sec-num">32.2</span><span>提高各国的生活水平</span></a></li><li><a class="toc-module-link" href="m64135.html"><span class="toc-sec-num">32.3</span><span>世界各国失业的成因</span></a></li><li><a class="toc-module-link" href="m64124.html"><span class="toc-sec-num">32.4</span><span>不同国家和地区通货膨胀的成因</span></a></li><li><a class="toc-module-link" href="m64126.html"><span class="toc-sec-num">32.5</span><span>贸易余额问题</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 33 章 国际贸易</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63822.html"><span class="toc-sec-num">33.0</span><span>国际贸易简介</span></a></li><li><a class="toc-module-link" href="m63823.html"><span class="toc-sec-num">33.1</span><span>绝对优势与比较优势</span></a></li><li><a class="toc-module-link" href="m63824.html"><span class="toc-sec-num">33.2</span><span>当一国在所有商品上都拥有绝对优势时会发生什么</span></a></li><li><a class="toc-module-link" href="m63825.html"><span class="toc-sec-num">33.3</span><span>相似经济体之间的产业内贸易</span></a></li><li><a class="toc-module-link" href="m63826.html"><span class="toc-sec-num">33.4</span><span>削减国际贸易壁垒的益处</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 34 章 全球化与保护主义</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63827.html"><span class="toc-sec-num">34.0</span><span>全球化与保护主义简介</span></a></li><li><a class="toc-module-link" href="m63829.html"><span class="toc-sec-num">34.1</span><span>贸易保护主义：消费者对生产者的间接补贴</span></a></li><li><a class="toc-module-link" href="m63831.html"><span class="toc-sec-num">34.2</span><span>国际贸易对就业、工资和工作条件的影响</span></a></li><li><a class="toc-module-link" href="m63833.html"><span class="toc-sec-num">34.3</span><span>支持限制进口的论点</span></a></li><li><a class="toc-module-link" href="m63834.html"><span class="toc-sec-num">34.4</span><span>政府如何在全球、区域和国家层面制定贸易政策</span></a></li><li><a class="toc-module-link" href="m63835.html"><span class="toc-sec-num">34.5</span><span>贸易政策的权衡取舍</span></a></li></ul></details><div class="toc-part-label">附录</div><details class="toc-chapter"><summary class="toc-chapter-summary">附录 A：经济学原理中的数学应用</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63990.html"><span class="toc-sec-num">App A</span><span>经济学原理中的数学应用</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 B：无差异曲线</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63992.html"><span class="toc-sec-num">App B</span><span>无差异曲线</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 C：贴现现值</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63993.html"><span class="toc-sec-num">App C</span><span>贴现现值</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 D：支出—产出模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64270.html"><span class="toc-sec-num">App D</span><span>支出—产出模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 E：有限准备金环境下公开市场操作如何影响资产负债表</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m00001.html"><span class="toc-sec-num">App E</span><span>有限准备金环境下公开市场操作如何影响资产负债表</span></a></li></ul></details></aside>
+    <main class="main-content">
+      <div class="article-container">
+        <article><header class="module-header"><div class="module-kicker"><span>宏观经济学 · 第 24 章 总需求—总供给模型 · § 24.2</span> <span class="status-pill status-pill-zh">简体中文译本</span></div><h1 class="module-title">构建总需求与总供给模型</h1><p class="module-subtitle-en">Building a Model of Aggregate Demand and Aggregate Supply</p></header><div class="bilingual-header-bar"><div>简体中文译文</div><div>OpenStax English Original</div></div><div class="article-body"><div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>学习目标</span></div><div class="callout-body">
+<p>学完本节后，你将能够：</p>
+<ul>
+<li>解释总供给曲线及其与实际 GDP、潜在 GDP 之间的关系</li>
+<li>解释总需求曲线及其如何受价格水平的影响</li>
+<li>解读总需求—总供给模型</li>
+<li>识别总需求—总供给模型中的均衡点</li>
+<li>界定短期总供给与长期总供给</li>
+</ul>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>Learning Objectives</span></div><div class="callout-body">
+<p>By the end of this section, you will be able to:</p>
+<ul>
+<li>Explain the aggregate supply curve and how it relates to real GDP and potential GDP</li>
+<li>Explain the aggregate demand curve and how it is influenced by price levels</li>
+<li>Interpret the aggregate demand/aggregate supply model</li>
+<li>Identify the point of equilibrium in the aggregate demand/aggregate supply model</li>
+<li>Define short run aggregate supply and long run aggregate supply</li>
+</ul>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>要构建一个实用的宏观经济模型，我们需要一个能够展示整个经济体总供给和总需求的决定因素、以及总需求与总供给如何在宏观层面相互作用的框架。我们称之为<span class="term" data-en="aggregate demand/aggregate supply model">总需求—总供给模型（aggregate demand/aggregate supply model）</span>。本节将阐释总供给、总需求以及二者之间的均衡；接下来的几节将探讨引起总供给和总需求移动的成因。</p>
+</div><div class="col-en"><p>To build a useful macroeconomic model, we need a model that shows what determines total supply or total demand for the economy, and how total demand and total supply interact at the macroeconomic level. We call this the <span class="term" data-en="aggregate demand/aggregate supply model">aggregate demand/aggregate supply model</span>. This module will explain aggregate supply, aggregate demand, and the equilibrium between them. The following modules will discuss the causes of shifts in aggregate supply and aggregate demand.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="ch24mod02_01">总供给曲线与潜在 GDP</h2>
+</div><div class="col-en"><h2 id="ch24mod02_01">The Aggregate Supply Curve and Potential GDP</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>企业根据预期能够赚取的利润来决定供给数量，而利润又取决于企业所售出产出品的价格，以及企业所需购买的投入品（如劳动力或原材料）的价格。<span class="term" data-en="aggregate supply (as)">总供给（AS，aggregate supply）</span>是指企业愿意生产并出售的总产出量（即实际 GDP）。<span class="term" data-en="aggregate supply (as) curve">总供给（AS）曲线（aggregate supply curve）</span>则展示了在每一价格水平下，企业愿意生产并出售的总产出量（即实际 GDP）。</p>
+</div><div class="col-en"><p>Firms make decisions about what quantity to supply based on the profits they expect to earn. They determine profits, in turn, by the price of the outputs they sell and by the prices of the inputs, like labor or raw materials, that they need to buy. <span class="term" data-en="aggregate supply (as)">Aggregate supply (AS)</span> refers to the total quantity of output (i.e. real GDP) firms will produce and sell. The <span class="term" data-en="aggregate supply (as) curve">aggregate supply (AS) curve</span> shows the total quantity of output (i.e. real GDP) that firms will produce and sell at each price level.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p><a href="#CNX_Econ_C24_001">图 24.3</a> 展示了一条总供给曲线。在接下来的几段中，我们将逐一剖析该图的各个构成要素：横轴与纵轴、总供给曲线本身，以及代表潜在 GDP 的垂直线的含义。</p>
+</div><div class="col-en"><p><a href="#CNX_Econ_C24_001">Figure 24.3</a> shows an aggregate supply curve. In the following paragraphs, we will walk through the elements of the diagram one at a time: the horizontal and vertical axes, the aggregate supply curve itself, and the meaning of the potential GDP vertical line.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><figure data-has-l2-svg="true" id="CNX_Econ_C24_001"><div class="figure-toolbar"><span class="figure-badge figure-badge-l2">中文矢量重绘图</span><button type="button" class="fig-toggle-btn" data-mode="zh" title="切换中文矢量重绘图与 OpenStax 英文原图">切换英文原图</button></div><img src="media_zh/CNX_Econ3e_C24_001.svg" data-zh-src="media_zh/CNX_Econ3e_C24_001.svg" data-en-src="media/CNX_Econ3e_C24_001.jpg" data-fig-lang="zh" class="figure-img figure-img-svg" loading="lazy" alt="该图展示了一条向右上方倾斜的总供给曲线。在 6,500 至 9,000 区间内曲线斜率较平缓，随后变得更陡峭，尤其是在 9,500 至 9,900 之间。"><figcaption><strong>图 24.3 总供给曲线</strong> 总供给（AS）曲线向右上方倾斜，因为在投入品价格保持不变的情况下，产出品价格水平上升会激励企业扩大生产以获取更高利润。潜在 GDP 线表示在劳动力和物质资本实现充分就业时，经济体所能生产的最大产出水平。</figcaption><div class="figure-legend"><strong>图内标注对照：</strong>横轴 Real GDP (billions of constant dollars)（实际 GDP，单位：十亿美元，按不变美元计算）；纵轴 Price Level (base year = 100)（价格水平，基年 = 100）；曲线 AS（总供给曲线）；垂直线 Potential GDP（潜在 GDP）；点标注 price level = 105, real GDP = 9,600（价格水平 = 105，实际 GDP = 9,600）。[译注：原图此处标注为 9,600，按横轴刻度与正文表述，潜在 GDP 垂直线位于 9,500 处。]</div></figure>
+</div><div class="col-en"><figure data-has-l2-svg="true" id="CNX_Econ_C24_001"><div class="figure-toolbar"><span class="figure-badge figure-badge-l2">中文矢量重绘图</span><button type="button" class="fig-toggle-btn" data-mode="zh" title="切换中文矢量重绘图与 OpenStax 英文原图">切换英文原图</button></div><img src="media_zh/CNX_Econ3e_C24_001.svg" data-zh-src="media_zh/CNX_Econ3e_C24_001.svg" data-en-src="media/CNX_Econ3e_C24_001.jpg" data-fig-lang="zh" class="figure-img figure-img-svg" loading="lazy" alt="The graph shows an upward sloping aggregate supply curve. The slope is gradual between 6,500 and 9,000 before become steeper, especially between 9,500 and 9,900."><figcaption><strong>Figure 24.3 The Aggregate Supply Curve</strong> Aggregate supply (AS) slopes up, because as the price level for outputs rises, with the price of inputs remaining fixed, firms have an incentive to produce more to earn higher profits. The potential GDP line shows the maximum that the economy can produce with full employment of workers and physical capital.</figcaption></figure>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>该图的横轴表示实际 GDP——即经过通货膨胀调整后的 GDP 水平。纵轴表示价格水平，衡量经济体中所生产全部商品和服务的平均价格。换言之，AD–AS 模型中的价格水平就是我们在<a href="m63717.html">宏观经济学视角</a>一章中介绍过的 GDP 平减指数。切记，价格水平不同于通货膨胀率：你可以把价格水平想象成一个类似消费者价格指数的指数数值，而通货膨胀率则是价格水平随时间推移的变动百分比。</p>
+</div><div class="col-en"><p>The diagram's horizontal axis shows real GDP—that is, the level of GDP adjusted for inflation. The vertical axis shows the price level, which measures the average price of all goods and services produced in the economy. In other words, the price level in the AD-AS model is what we called the GDP Deflator in <a href="m63717.html">The Macroeconomic Perspective</a>. Remember that the price level is different from the inflation rate. Visualize the price level as an index number, like the Consumer Price Index, while the inflation rate is the percentage change in the price level over time.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>当价格水平上升时，实际 GDP 也会随之上升。为什么会这样？纵轴上的价格水平代表经济体中购买最终商品或产出品的价格——即 GDP 平减指数——而不是作为生产投入品的中间商品和服务的价格水平。因此，AS 曲线描绘的是：在假设劳动力、能源等投入品价格保持不变的前提下，供给者将如何应对最终商品和服务产出价格水平的上升。如果全经济范围内的企业发现其生产并销售的产品价格水平在上涨，而生产成本却没有上升，那么更高利润的诱因就会促使它们扩大生产。换句话说，总供给曲线展示了作为整体的生产者将如何对总需求的增加作出反应。</p>
+</div><div class="col-en"><p>As the price level rises, real GDP rises as well. Why? The price level on the vertical axis represents prices for final goods or outputs bought in the economy—i.e. the GDP deflator—not the price level for intermediate goods and services that are inputs to production. Thus, the AS curve describes how suppliers will react to a higher price level for final outputs of goods and services, while holding the prices of inputs like labor and energy constant. If firms across the economy face a situation where the price level of what they produce and sell is rising, but their costs of production are not rising, then the lure of higher profits will induce them to expand production. In other words, an aggregate supply curve shows how producers as a group will respond to an increase in aggregate demand.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>AS 曲线的斜率从最左端的近乎水平，逐渐过渡到最右端的近乎垂直。在总供给曲线的最左端，经济体的产出水平远低于<span class="term" data-en="potential gdp">潜在 GDP（potential GDP）</span>——所谓潜在 GDP，是指一个经济体在既定的市场与法律制度背景下，充分利用现有的劳动力、物质资本与技术水平所能生产的实际 GDP。在如此低的产出水平下，失业率高企，许多工厂只能半负荷运转，甚至被迫关停。在这种情况下，只要假定投入品价格不变，企业所售产出品价格哪怕只出现相对小幅的上涨，也能激发总供给数量的大幅跃升，因为此时有大量闲置工人和工厂随时准备投入生产。</p>
+</div><div class="col-en"><p>An AS curve's slope changes from nearly flat at its far left to nearly vertical at its far right. At the far left of the aggregate supply curve, the level of output in the economy is far below <span class="term" data-en="potential gdp">potential GDP</span>, which we define as the amount of real GDP an economy can produce by fully employing its existing levels of labor, physical capital, and technology, in the context of its existing market and legal institutions. At these relatively low levels of output, levels of unemployment are high, and many factories are running only part-time, or have closed their doors. In this situation, a relatively small increase in the prices of the outputs that businesses sell—while assuming no rise in input prices—can encourage a considerable surge in the quantity of aggregate supply because so many workers and factories are ready to swing into production.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>然而，随着 GDP 不断提高，部分企业和行业开始遭遇产能瓶颈：或许某一行业里几乎所有熟练工人都已就业，或者某些地区与行业的工厂已开足马力满负荷运转。在 AS 曲线的中间区间，更高的产出品价格水平仍会激励企业增加产出——但正如总供给曲线日趋陡峭的上升斜率所表明的那样，面对同样幅度的价格水平上涨，实际 GDP 的增幅不再那么显著。（阅读下方的「概念辨析」栏目，了解为何 AS 曲线会穿过潜在 GDP 线。）</p>
+
+</div><div class="col-en"><p>As the GDP increases, however, some firms and industries will start running into limits: perhaps nearly all of the expert workers in a certain industry will have jobs or factories in certain geographic areas or industries will be running at full speed. In the AS curve's intermediate area, a higher price level for outputs continues to encourage a greater quantity of output—but as the increasingly steep upward slope of the aggregate supply curve shows, the increase in real GDP in response to a given rise in the price level will not be as large. (Read the following Clear It Up feature to learn why the AS curve crosses potential GDP.)</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-clear-it-up" data-callout="clear-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◈</span>概念辨析</span><span class="callout-title">为什么 AS 曲线会穿过潜在 GDP 线？</span></div><div class="callout-body">
+<p>经济学家通常把总供给曲线画成穿过潜在 GDP 线的形态。这一画法乍看之下似乎令人费解：一个经济体怎么可能生产出高于其“潜在”或“充分就业”GDP 的产出水平呢？其中的经济学直觉在于，如果产出品价格高到一定程度，生产者就会竭尽全力组织生产：所有工人都加双倍班，所有机器每天 24 小时、每周 7 天连轴转。这种超负荷的高强度生产超越了对潜在劳动力和物质资本资源的常规充分运用，采取的是一种长期不可持续的方式。因此，产出在短期内确实有可能冲破潜在 GDP，但这只能在短期内维持。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-clear-it-up" data-callout="clear-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◈</span>Clear It Up</span><span class="callout-title">Why does AS cross potential GDP?</span></div><div class="callout-body">
+<p>Economists typically draw the aggregate supply curve to cross the potential GDP line. This shape may seem puzzling: How can an economy produce at an output level which is higher than its “potential” or “full employment” GDP? The economic intuition here is that if prices for outputs were high enough, producers would make fanatical efforts to produce: all workers would be on double-overtime, all machines would run 24 hours a day, seven days a week. Such hyper-intense production would go beyond using potential labor and physical capital resources fully, to using them in a way that is not sustainable in the long term. Thus, it is possible for production to sprint above potential GDP, but only in the short run.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>到了最右端，总供给曲线变得近乎垂直。在这一产出水平上，更高的产出品价格已无法激励企业增加更多产出，因为即便企业有意扩产，整个经济体中的劳动力和机器设备等投入品也已达到充分就业状态。在本例的图示中，垂直线表明潜在 GDP 出现在总产出为 9,500 的位置。当经济运行在潜在 GDP 水平时，机器和工厂满负荷运转，失业率处于较低水平——即自然失业率水平。正因如此，潜在 GDP 有时也被称为<span class="term" data-en="full-employment gdp">充分就业 GDP（full-employment GDP）</span>。</p>
+</div><div class="col-en"><p>At the far right, the aggregate supply curve becomes nearly vertical. At this quantity, higher prices for outputs cannot encourage additional output, because even if firms want to expand output, the inputs of labor and machinery in the economy are fully employed. In this example, the vertical line in the exhibit shows that potential GDP occurs at a total output of 9,500. When an economy is operating at its potential GDP, machines and factories are running at capacity, and the unemployment rate is relatively low—at the natural rate of unemployment. For this reason, potential GDP is sometimes also called <span class="term" data-en="full-employment gdp">full-employment GDP</span>.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="ch24mod02_02">总需求曲线</h2>
+</div><div class="col-en"><h2 id="ch24mod02_02">The Aggregate Demand Curve</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p><span class="term" data-en="aggregate demand (ad)">总需求（AD，aggregate demand）</span>是指一个经济体中用于购买本国商品和服务的总支出额。（严格来说，AD 是经济学家所称的“总计划支出”，我们将在附录<a href="m64270.html">支出—产出模型</a>中进一步阐释这一区别；目前只需把总需求理解为总支出即可。）它涵盖需求的全部四个组成部分：消费、投资、政府支出以及净出口（出口减去进口）。总需求受多种因素决定，其中之一便是价格水平——请记住，价格水平是类似 GDP 平减指数的指数，衡量我们所购买物品的平均价格。<span class="term" data-en="aggregate demand (ad) curve">总需求（AD）曲线（aggregate demand curve）</span>展示了在每一价格水平下，整个经济体对本国商品和服务的总支出额。</p>
+</div><div class="col-en"><p><span class="term" data-en="aggregate demand (ad)">Aggregate demand (AD)</span> refers to the amount of total spending on domestic goods and services in an economy. (Strictly speaking, AD is what economists call total planned expenditure. We will further explain this distinction in the appendix <a href="m64270.html">The Expenditure-Output Model</a>. For now, just think of aggregate demand as total spending.) It includes all four components of demand: consumption, investment, government spending, and net exports (exports minus imports). This demand is determined by a number of factors, but one of them is the price level—recall though, that the price level is an index number such as the GDP deflator that measures the average price of the things we buy. The <span class="term" data-en="aggregate demand (ad) curve">aggregate demand (AD) curve</span> shows the total spending on domestic goods and services at each price level.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p><a href="#CNX_Econ_C24_002">图 24.4</a> 呈现了一条总需求（AD）曲线。与总供给曲线一样，横轴表示实际 GDP，纵轴表示价格水平。AD 曲线向右下方倾斜，意味着产出品价格水平的上升会导致总支出量的减少。这一形状背后的原因，在于价格水平的变动会影响总需求的各个组成部分。总需求由以下四项构成：消费支出（C）、投资支出（I）、政府支出（G），以及出口支出（X）减去进口支出（M），即 C + I + G + X − M。</p>
+</div><div class="col-en"><p><a href="#CNX_Econ_C24_002">Figure 24.4</a> presents an aggregate demand (AD) curve. Just like the aggregate supply curve, the horizontal axis shows real GDP and the vertical axis shows the price level. The AD curve slopes down, which means that increases in the price level of outputs lead to a lower quantity of total spending. The reasons behind this shape are related to how changes in the price level affect the different components of aggregate demand. The following components comprise aggregate demand: consumption spending (C), investment spending (I), government spending (G), and spending on exports (X) minus imports (M): C + I + G + X – M.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><figure data-has-l2-svg="true" id="CNX_Econ_C24_002"><div class="figure-toolbar"><span class="figure-badge figure-badge-l2">中文矢量重绘图</span><button type="button" class="fig-toggle-btn" data-mode="zh" title="切换中文矢量重绘图与 OpenStax 英文原图">切换英文原图</button></div><img src="media_zh/CNX_Econ3e_C24_002.svg" data-zh-src="media_zh/CNX_Econ3e_C24_002.svg" data-en-src="media/CNX_Econ3e_C24_002.jpg" data-fig-lang="zh" class="figure-img figure-img-svg" loading="lazy" alt="该图展示了一条向右下方倾斜的总需求曲线。"><figcaption><strong>图 24.4 总需求曲线</strong> 总需求（AD）曲线向右下方倾斜，表明随着价格水平上升，用于购买本国商品和服务的总支出额会下降。</figcaption><div class="figure-legend"><strong>图内标注对照：</strong>横轴 Real GDP（实际 GDP）；纵轴 Price Level（价格水平）；曲线 AD（总需求曲线）。</div></figure>
+</div><div class="col-en"><figure data-has-l2-svg="true" id="CNX_Econ_C24_002"><div class="figure-toolbar"><span class="figure-badge figure-badge-l2">中文矢量重绘图</span><button type="button" class="fig-toggle-btn" data-mode="zh" title="切换中文矢量重绘图与 OpenStax 英文原图">切换英文原图</button></div><img src="media_zh/CNX_Econ3e_C24_002.svg" data-zh-src="media_zh/CNX_Econ3e_C24_002.svg" data-en-src="media/CNX_Econ3e_C24_002.jpg" data-fig-lang="zh" class="figure-img figure-img-svg" loading="lazy" alt="The graph shows a downward sloping aggregate demand curve."><figcaption><strong>Figure 24.4 The Aggregate Demand Curve</strong> Aggregate demand (AD) slopes down, showing that, as the price level rises, the amount of total spending on domestic goods and services declines.</figcaption></figure>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>财富效应指出，随着价格水平上升，人们存放在银行账户及其他资产中的储蓄的购买力会被通货膨胀在一定程度上侵蚀而缩水。由于价格水平上升减少了人们的实际财富，消费支出便会随价格水平上升而下降。</p>
+</div><div class="col-en"><p>The wealth effect holds that as the price level increases, the buying power of savings that people have stored up in bank accounts and other assets will diminish, eaten away to some extent by inflation. Because a rise in the price level reduces people’s wealth, consumption spending will fall as the price level rises.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>利率效应在于，随着产出品价格上涨，完成同样规模的购买将需要更多货币或信贷。这种对货币和信贷的额外需求会推高利率。反过来，更高的利率会抑制企业为投资而借贷，也会减少家庭为购房和购车而借贷——从而压低消费支出与投资支出。</p>
+</div><div class="col-en"><p>The interest rate effect is that as prices for outputs rise, the same purchases will take more money or credit to accomplish. This additional demand for money and credit will push interest rates higher. In turn, higher interest rates will reduce borrowing by businesses for investment purposes and reduce borrowing by households for homes and cars—thus reducing consumption and investment spending.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>国外价格效应指出，如果美国国内物价上涨而其他国家物价保持不变，那么与世界其他地区的商品相比，美国商品就会变得相对更昂贵。美国的<span class="term" data-en="exports">出口（exports）</span>商品将相对变贵，出口销量随之下降；美国从国外购买的<span class="term" data-en="imports">进口（imports）</span>商品则相对便宜，进口量随之上升。因此，相对于其他国家而言更高的国内价格水平，会减少净出口支出。</p>
+</div><div class="col-en"><p>The foreign price effect points out that if prices rise in the United States while remaining fixed in other countries, then goods in the United States will be relatively more expensive compared to goods in the rest of the world. U.S. <span class="term" data-en="exports">exports</span> will be relatively more expensive, and the quantity of exports sold will fall. U.S. <span class="term" data-en="imports">imports</span> from abroad will be relatively cheaper, so the quantity of imports will rise. Thus, a higher domestic price level, relative to price levels in other countries, will reduce net export expenditures.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>在经济学家当中，上述三种效应均存在一定争议，部分原因在于它们的实际作用幅度似乎并不大。正因如此，<a href="#CNX_Econ_C24_002">图 24.4</a> 中的总需求曲线向右下方倾斜得相当陡峭。陡峭的斜率表明，尽管基于这三种原因，最终产出品价格水平的上升确实会降低总需求，但价格水平变动所引起的总支出量变化幅度并不是很大。</p>
+</div><div class="col-en"><p>Among economists all three of these effects are controversial, in part because they do not seem to be very large. For this reason, the aggregate demand curve in <a href="#CNX_Econ_C24_002">Figure 24.4</a> slopes downward fairly steeply. The steep slope indicates that a higher price level for final outputs reduces aggregate demand for all three of these reasons, but that the change in the quantity of aggregate demand as a result of changes in price level is not very large.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>阅读下方的「实战演练」栏目，学习如何解读 AD/AS 模型。在本例中，我们给出了虚构国家苏比亚（Xurbia）的总供给、总需求与价格水平数据。</p>
+</div><div class="col-en"><p>Read the following Work It Out feature to learn how to interpret the AD/AS model. In this example, aggregate supply, aggregate demand, and the price level are given for the imaginary country of Xurbia.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p><span id="ch14mod02_workout01" class="anchor-target"></span></p>
+
+</div><div class="col-en"><p><span id="ch14mod02_workout01" class="anchor-target"></span></p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-work-it-out" data-callout="work-it-out"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">▸</span>实战演练</span><span class="callout-title">解读 AD/AS 模型</span></div><div class="callout-body">
+<p><a href="#ch24mod02_tab01">表 24.1</a> 给出了虚构国家苏比亚（Xurbia）的总供给、总需求与价格水平数据。<a href="#ch24mod02_tab01">表 24.1</a> 向你揭示了苏比亚经济状况的哪些信息？均衡价格水平和均衡产出水平在哪里（即短期宏观经济均衡）？苏比亚是面临通货膨胀压力的风险，还是面临高失业的困扰？你是如何判断的？</p>
+<div class="table-scroll"><table id="ch24mod02_tab01">
+<caption><strong>表 24.1 价格水平：总需求与总供给</strong></caption>
+<thead>
+<tr><th style="text-align: center;">价格水平</th><th style="text-align: center;">总需求</th><th style="text-align: center;">总供给</th></tr>
+</thead>
+<tbody>
+<tr><td style="text-align: center;">110</td><td style="text-align: center;">$700</td><td style="text-align: center;">$600</td></tr>
+<tr><td style="text-align: center;">120</td><td style="text-align: center;">$690</td><td style="text-align: center;">$640</td></tr>
+<tr><td style="text-align: center;">130</td><td style="text-align: center;">$680</td><td style="text-align: center;">$680</td></tr>
+<tr><td style="text-align: center;">140</td><td style="text-align: center;">$670</td><td style="text-align: center;">$720</td></tr>
+<tr><td style="text-align: center;">150</td><td style="text-align: center;">$660</td><td style="text-align: center;">$740</td></tr>
+<tr><td style="text-align: center;">160</td><td style="text-align: center;">$650</td><td style="text-align: center;">$760</td></tr>
+<tr><td style="text-align: center;">170</td><td style="text-align: center;">$640</td><td style="text-align: center;">$770</td></tr>
+</tbody>
+</table></div>
+<p>要开始运用 AD/AS 模型，关键是根据所给数据绘制 AS 曲线和 AD 曲线。均衡点在哪里？</p>
+<p>第 1 步：画出横轴（x 轴）和纵轴（y 轴）。将横轴标注为“实际 GDP”，纵轴标注为“价格水平”。</p>
+<p>第 2 步：在图上绘出 AD 曲线。</p>
+<p>第 3 步：在图上绘出 AS 曲线。</p>
+<p>第 4 步：对照<a href="#CNX_Econ_C24_016">图 24.5</a>，借助直观图形辅助你的分析。</p>
+<figure data-has-l2-svg="true" id="CNX_Econ_C24_016"><div class="figure-toolbar"><span class="figure-badge figure-badge-l2">中文矢量重绘图</span><button type="button" class="fig-toggle-btn" data-mode="zh" title="切换中文矢量重绘图与 OpenStax 英文原图">切换英文原图</button></div><img src="media_zh/CNX_Econ3e_C24_016.svg" data-zh-src="media_zh/CNX_Econ3e_C24_016.svg" data-en-src="media/CNX_Econ3e_C24_016.jpg" data-fig-lang="zh" class="figure-img figure-img-svg" loading="lazy" alt="该图展示了一条向右下方倾斜的总需求线与一条向右上方倾斜的总供给曲线相交于大约 (680, 130) 的位置。"><figcaption><strong>图 24.5 AD/AS 曲线</strong> 根据<a href="#ch24mod02_tab01">表 24.1</a> 中的数据绘制而成的 AD 曲线与 AS 曲线。</figcaption><div class="figure-legend"><strong>图内标注对照：</strong>横轴 Real Output (constant dollars)（实际产出，按不变美元计算）；纵轴 Price Level (base year = 100)（价格水平，基年 = 100）；曲线 AD（总需求曲线）、AS（总供给曲线）。</div></figure>
+<p>第 5 步：确定 AD 曲线与 AS 曲线的交点。该交点即为均衡点，对应价格水平为 130，实际 GDP 为 680 美元。</p>
+<p>第 6 步：观察图形以确定均衡点所处的位置。我们可以看到，该均衡点距离 AS 曲线变得近乎垂直（或至少相当陡峭）的区间还相当远——这一陡峭区间大约从实际产出 750 美元处开始。这表明该经济体远未接近潜在 GDP，因而失业率将会较高。在均衡所处的 AS 曲线相对平坦的区间内，价格水平的变动并不会成为主要隐患，因为其波动幅度可能较小。</p>
+<p>第 7 步：判断 AS 曲线陡峭部分所代表的含义。在 AS 曲线陡峭的区间，经济体正处于或接近潜在 GDP。</p>
+<p>第 8 步：根据已知信息得出结论：</p>
+<ul>
+<li>如果均衡出现在 AS 曲线的平坦区间，则经济体尚未接近潜在 GDP，将面临失业问题，但价格水平较为稳定。</li>
+<li>如果均衡出现在 AS 曲线的陡峭区间，则经济体已接近或处于潜在 GDP，将面临价格水平上升或通货膨胀压力，但失业率较低。</li>
+</ul>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-work-it-out" data-callout="work-it-out"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">▸</span>Work It Out</span><span class="callout-title">Interpreting the AD/AS Model</span></div><div class="callout-body">
+<p><a href="#ch24mod02_tab01">Table 24.1</a> shows information on aggregate supply, aggregate demand, and the price level for the imaginary country of Xurbia. What information does <a href="#ch24mod02_tab01">Table 24.1</a> tell you about the state of the Xurbia’s economy? Where is the equilibrium price level and output level (this is the SR macroequilibrium)? Is Xurbia risking inflationary pressures or facing high unemployment? How can you tell?</p>
+<div class="table-scroll"><table id="ch24mod02_tab01">
+<caption><strong>Table 24.1 Price Level: Aggregate Demand/Aggregate Supply</strong></caption>
+<thead>
+<tr><th style="text-align: center;">Price Level</th><th style="text-align: center;">Aggregate Demand</th><th style="text-align: center;">Aggregate Supply</th></tr>
+</thead>
+<tbody>
+<tr><td style="text-align: center;">110</td><td style="text-align: center;">$700</td><td style="text-align: center;">$600</td></tr>
+<tr><td style="text-align: center;">120</td><td style="text-align: center;">$690</td><td style="text-align: center;">$640</td></tr>
+<tr><td style="text-align: center;">130</td><td style="text-align: center;">$680</td><td style="text-align: center;">$680</td></tr>
+<tr><td style="text-align: center;">140</td><td style="text-align: center;">$670</td><td style="text-align: center;">$720</td></tr>
+<tr><td style="text-align: center;">150</td><td style="text-align: center;">$660</td><td style="text-align: center;">$740</td></tr>
+<tr><td style="text-align: center;">160</td><td style="text-align: center;">$650</td><td style="text-align: center;">$760</td></tr>
+<tr><td style="text-align: center;">170</td><td style="text-align: center;">$640</td><td style="text-align: center;">$770</td></tr>
+</tbody>
+</table></div>
+<p>To begin to use the AD/AS model, it is important to plot the AS and AD curves from the data provided. What is the equilibrium?</p>
+<p>Step 1. Draw your x- and y-axis. Label the x-axis Real GDP and the y-axis Price Level.</p>
+<p>Step 2. Plot AD on your graph.</p>
+<p>Step 3. Plot AS on your graph.</p>
+<p>Step 4. Look at <a href="#CNX_Econ_C24_016">Figure 24.5</a> which provides a visual to aid in your analysis.</p>
+<figure data-has-l2-svg="true" id="CNX_Econ_C24_016"><div class="figure-toolbar"><span class="figure-badge figure-badge-l2">中文矢量重绘图</span><button type="button" class="fig-toggle-btn" data-mode="zh" title="切换中文矢量重绘图与 OpenStax 英文原图">切换英文原图</button></div><img src="media_zh/CNX_Econ3e_C24_016.svg" data-zh-src="media_zh/CNX_Econ3e_C24_016.svg" data-en-src="media/CNX_Econ3e_C24_016.jpg" data-fig-lang="zh" class="figure-img figure-img-svg" loading="lazy" alt="The figure shows a downward sloping aggregate demand line intersecting with an aggregate supply curve at approximately (680, 130)."><figcaption><strong>Figure 24.5 The AD/AS Curves</strong> AD and AS curves created from the data in <a href="#ch24mod02_tab01">Table 24.1</a>.</figcaption></figure>
+<p>Step 5. Determine where AD and AS intersect. This is the equilibrium with price level at 130 and real GDP at $680.</p>
+<p>Step 6. Look at the graph to determine where equilibrium is located. We can see that this equilibrium is fairly far from where the AS curve becomes near-vertical (or at least quite steep) which seems to start at about $750 of real output. This implies that the economy is not close to potential GDP. Thus, unemployment will be high. In the relatively flat part of the AS curve, where the equilibrium occurs, changes in the price level will not be a major concern, since such changes are likely to be small.</p>
+<p>Step 7. Determine what the steep portion of the AS curve indicates. Where the AS curve is steep, the economy is at or close to potential GDP.</p>
+<p>Step 8. Draw conclusions from the given information:</p>
+<ul>
+<li>If equilibrium occurs in the flat range of AS, then economy is not close to potential GDP and will be experiencing unemployment, but stable price level.</li>
+<li>If equilibrium occurs in the steep range of AS, then the economy is close or at potential GDP and will be experiencing rising price levels or inflationary pressures, but will have a low unemployment rate.</li>
+</ul>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="ch24mod02_03">总需求—总供给模型中的均衡</h2>
+</div><div class="col-en"><h2 id="ch24mod02_03">Equilibrium in the Aggregate Demand/Aggregate Supply Model</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>总供给曲线与总需求曲线的交点，决定了经济体的均衡实际 GDP 水平和均衡价格水平。在相对较低的产出品价格水平下，尽管消费者愿意购买大量产出，企业却几乎没有生产激励。随着价格水平上升，总供给增加而总需求减少，直至达到均衡点。</p>
+</div><div class="col-en"><p>The intersection of the aggregate supply and aggregate demand curves shows the equilibrium level of real GDP and the equilibrium price level in the economy. At a relatively low price level for output, firms have little incentive to produce, although consumers would be willing to purchase a large quantity of output. As the price level rises, aggregate supply rises and aggregate demand falls until the equilibrium point is reached.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p><a href="#CNX_Econ_C24_003">图 24.6</a> 将<a href="#CNX_Econ_C24_001">图 24.3</a> 中的 AS 曲线与<a href="#CNX_Econ_C24_002">图 24.4</a> 中的 AD 曲线合并到同一张图中。在此例中，均衡点位于点 E，对应价格水平为 90，产出水平为 8,800。</p>
+</div><div class="col-en"><p><a href="#CNX_Econ_C24_003">Figure 24.6</a> combines the AS curve from <a href="#CNX_Econ_C24_001">Figure 24.3</a> and the AD curve from <a href="#CNX_Econ_C24_002">Figure 24.4</a> and places them both on a single diagram. In this example, the equilibrium point occurs at point E, at a price level of 90 and an output level of 8,800.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><figure data-has-l2-svg="true" id="CNX_Econ_C24_003"><div class="figure-toolbar"><span class="figure-badge figure-badge-l2">中文矢量重绘图</span><button type="button" class="fig-toggle-btn" data-mode="zh" title="切换中文矢量重绘图与 OpenStax 英文原图">切换英文原图</button></div><img src="media_zh/CNX_Econ3e_C24_003.svg" data-zh-src="media_zh/CNX_Econ3e_C24_003.svg" data-en-src="media/CNX_Econ3e_C24_003.jpg" data-fig-lang="zh" class="figure-img figure-img-svg" loading="lazy" alt="该图展示了一条向右下方倾斜的总需求曲线与一条向右上方倾斜的总供给曲线相交于 (8,800, 90) 处。"><figcaption><strong>图 24.6 总供给与总需求</strong> 总供给（AS）等于总需求（AD）的均衡出现在价格水平为 90、产出水平为 8,800 处。</figcaption><div class="figure-legend"><strong>图内标注对照：</strong>横轴 Real GDP (billions of constant dollars)（实际 GDP，单位：十亿美元，按不变美元计算）；纵轴 Price Level (base year = 100)（价格水平，基年 = 100）；曲线 AD（总需求曲线）、AS（总供给曲线）；垂直线 Potential GDP（潜在 GDP）；均衡点 E：price level = 90, real GDP = 8,800（价格水平 = 90，实际 GDP = 8,800）。</div></figure>
+</div><div class="col-en"><figure data-has-l2-svg="true" id="CNX_Econ_C24_003"><div class="figure-toolbar"><span class="figure-badge figure-badge-l2">中文矢量重绘图</span><button type="button" class="fig-toggle-btn" data-mode="zh" title="切换中文矢量重绘图与 OpenStax 英文原图">切换英文原图</button></div><img src="media_zh/CNX_Econ3e_C24_003.svg" data-zh-src="media_zh/CNX_Econ3e_C24_003.svg" data-en-src="media/CNX_Econ3e_C24_003.jpg" data-fig-lang="zh" class="figure-img figure-img-svg" loading="lazy" alt="The graph shows a downward sloping aggregate demand curve that intersects with an upward sloping aggregate supply curve at the point (8,800, 90)."><figcaption><strong>Figure 24.6 Aggregate Supply and Aggregate Demand</strong> The equilibrium, where aggregate supply (AS) equals aggregate demand (AD), occurs at a price level of 90 and an output level of 8,800.</figcaption></figure>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>有时，人们容易把宏观层面的总供给—总需求模型与微观层面针对特定商品、服务、劳动力和资本市场的需求与供给分析混为一谈。阅读下方的「概念辨析」栏目，弄清 AS 和 AD 究竟属于宏观还是微观范畴。</p>
+
+</div><div class="col-en"><p>Confusion sometimes arises between the aggregate supply and aggregate demand model and the microeconomic analysis of demand and supply in particular markets for goods, services, labor, and capital. Read the following Clear It Up feature to gain an understanding of whether AS and AD are macro or micro.</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-clear-it-up" data-callout="clear-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◈</span>概念辨析</span><span class="callout-title">AS 与 AD 是宏观还是微观概念？</span></div><div class="callout-body">
+<p>总供给—总需求模型与特定商品、服务、劳动力和资本市场的微观供求分析在表面上颇为相似，但二者在底层逻辑上存在诸多根本差异。</p>
+<p>例如，纵轴和横轴在宏观经济图与微观经济图中的含义截然不同。微观经济供求图的纵轴表示某一种具体商品或服务的价格（或工资、回报率）。这种价格隐含着相对含义：它是用来与其他产品的价格进行比较的（例如比萨相对于炸鸡的价格）。相比之下，总供给—总需求图的纵轴表示的是消费者价格指数或 GDP 平减指数之类的价格指数水平——它汇总了整个经济体中成千上万种产品的价格。这一价格水平是绝对的，并非用来与其他某种价格作比较，因为它本质上代表了整个经济体全部产品的平均价格。微观供求图的横轴衡量的是某一种特定商品或服务的数量；而总需求—总供给图的横轴衡量的则是 GDP，即整个经济体生产的全部最终商品与服务的总和，而非某一特定市场的数量。</p>
+<p>此外，宏观模型中曲线形状背后的经济学原因，也不同于微观模型中曲线形状的成因。单个商品或服务的需求曲线向右下方倾斜，主要是由于替代品的存在，而非与总需求曲线相关的财富效应、利率效应和国外价格效应。个别市场的供给与需求曲线可能呈现各式各样的斜率，具体取决于该特定市场中需求量和供给量对价格的敏感程度；而 AS 曲线与 AD 曲线的斜率在每一张图中大体一致（不过正如我们将在后续章节中看到的，短期视角与长期视角会侧重关注 AS 曲线的不同区段）。</p>
+<p>简而言之，切勿仅仅因为 AD/AS 图中有两条相交的曲线，就以为它与其他所有包含两条相交曲线的图形如出一辙。宏观图与微观图背后的直觉与含义，充其量只是经济学家族谱系中分属不同分支的远房亲戚。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-clear-it-up" data-callout="clear-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◈</span>Clear It Up</span><span class="callout-title">Are AS and AD macro or micro?</span></div><div class="callout-body">
+<p>These aggregate supply and demand models and the microeconomic analysis of demand and supply in particular markets for goods, services, labor, and capital have a superficial resemblance, but they also have many underlying differences.</p>
+<p>For example, the vertical and horizontal axes have distinctly different meanings in macroeconomic and microeconomic diagrams. The vertical axis of a microeconomic demand and supply diagram expresses a price (or wage or rate of return) for an individual good or service. This price is implicitly relative: it is intended to be compared with the prices of other products (for example, the price of pizza relative to the price of fried chicken). In contrast, the vertical axis of an aggregate supply and aggregate demand diagram expresses the level of a price index like the Consumer Price Index or the GDP deflator—combining a wide array of prices from across the economy. The price level is absolute: it is not intended to be compared to any other prices since it is essentially the average price of all products in an economy. The horizontal axis of a microeconomic supply and demand curve measures the quantity of a particular good or service. In contrast, the horizontal axis of the aggregate demand and aggregate supply diagram measures GDP, which is the sum of all the final goods and services produced in the economy, not the quantity in a specific market.</p>
+<p>In addition, the economic reasons for the shapes of the curves in the macroeconomic model are different from the reasons behind the shapes of the curves in microeconomic models. Demand curves for individual goods or services slope down primarily because of the existence of substitute goods, not the wealth effects, interest rate, and foreign price effects associated with aggregate demand curves. The slopes of individual supply and demand curves can have a variety of different slopes, depending on the extent to which quantity demanded and quantity supplied react to price in that specific market, but the slopes of the AS and AD curves are much the same in every diagram (although as we shall see in later chapters, short-run and long-run perspectives will emphasize different parts of the AS curve).</p>
+<p>In short, just because the AD/AS diagram has two lines that cross, do not assume that it is the same as every other diagram where two lines cross. The intuitions and meanings of the macro and micro diagrams are only distant cousins from different branches of the economics family tree.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="eip-631">界定短期总供给（SRAS）与长期总供给（LRAS）</h2>
+</div><div class="col-en"><h2 id="eip-631">Defining SRAS and LRAS</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>在题为“为什么 AS 曲线会穿过潜在 GDP 线？”的「概念辨析」栏目中，我们区分了由 AS 曲线所表示的短期总供给变化，以及由潜在 GDP 垂直线所界定的长期总供给。在短期内，如果需求过低（或过高），生产者的实际 GDP 供给量可能低于（或高于）潜在水平。然而在长期内，生产者受限于生产能力，只能在潜在 GDP 水平上进行生产。因此，我们也可以把前文所称的 AS 曲线称为<span class="term" data-en="short run aggregate supply (sras) curve">短期总供给（SRAS）曲线（short run aggregate supply curve）</span>，而把位于潜在 GDP 处的垂直线称为<span class="term" data-en="long run aggregate supply (lras) curve">长期总供给（LRAS）曲线（long run aggregate supply curve）</span>。</p>
+</div><div class="col-en"><p>In the Clear It Up feature titled “Why does AS cross potential GDP?” we differentiated between short run changes in aggregate supply which the AS curve shows and long run changes in aggregate supply which the vertical line at potential GDP defines. In the short run, if demand is too low (or too high), it is possible for producers to supply less GDP (or more GDP) than potential. In the long run, however, producers are limited to producing at potential GDP. For this reason, we may also refer to what we have been calling the AS curve as the <span class="term" data-en="short run aggregate supply (sras) curve">short run aggregate supply (SRAS) curve</span>. We may also refer to the vertical line at potential GDP as the <span class="term" data-en="long run aggregate supply (lras) curve">long run aggregate supply (LRAS) curve</span>.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="summary">
+<h2 id="ch24mod02_summ">核心概念与小结</h2>
+<p>向右上方倾斜的短期总供给（SRAS）曲线展示了短期内价格水平与实际 GDP 之间的正相关关系。总供给曲线之所以向右上方倾斜，是因为当产出品价格水平上升而投入品价格水平保持不变时，赚取额外利润的机会会激励企业扩大生产。总供给曲线在左侧近乎水平，在右侧近乎垂直。在长期内，我们用一条位于潜在产出水平处的垂直线来表示总供给，潜在产出是一个经济体利用现有的劳动力、物质资本、技术和经济制度所能生产的最大产出水平。</p>
+<p>向右下方倾斜的总需求（AD）曲线展示了产出品价格水平与整个经济体总支出量之间的关系。它向右下方倾斜的原因包括：（a）财富效应，即更高的价格水平会降低实际财富，从而减少消费水平；（b）利率效应，即更高的价格水平意味着对货币的需求增加，这往往会推高利率并减少投资支出；（c）国外价格效应，即国内价格水平上升会使本国商品相对昂贵，从而抑制出口并刺激进口。</p>
+</section>
+</div><div class="col-en"><section class="summary">
+<h2 id="ch24mod02_summ">Key Concepts and Summary</h2>
+<p>The upward-sloping short run aggregate supply (SRAS) curve shows the positive relationship between the price level and the level of real GDP in the short run. Aggregate supply slopes up because when the price level for outputs increases, while the price level of inputs remains fixed, the opportunity for additional profits encourages more production. The aggregate supply curve is near-horizontal on the left and near-vertical on the right. In the long run, we show the aggregate supply by a vertical line at the level of potential output, which is the maximum level of output the economy can produce with its existing levels of workers, physical capital, technology, and economic institutions.</p>
+<p>The downward-sloping aggregate demand (AD) curve shows the relationship between the price level for outputs and the quantity of total spending in the economy. It slopes down because of: (a) the wealth effect, which means that a higher price level leads to lower real wealth, which reduces the level of consumption; (b) the interest rate effect, which holds that a higher price level will mean a greater demand for money, which will tend to drive up interest rates and reduce investment spending; and (c) the foreign price effect, which holds that a rise in the price level will make domestic goods relatively more expensive, discouraging exports and encouraging imports.</p>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="self-check-questions">
+<h2 id="ch24mod02_sques">自测题</h2>
+<div class="exercise" id="ch24mod02_sques01" data-num="8">
+<p><strong>8.</strong> 短期总供给曲线是在“产出品价格上升时投入品价格保持不变”的假设下构建的。像能源这类重要投入品的价格上涨，将如何影响总供给？</p>
+<details class="solution" id="ch24mod02_sques01s">
+<summary>参考答案</summary>
+<div class="solution-body">
+<p>投入品价格上涨会降低生产的盈利能力，从而减少企业的意愿供给量。在图形上，这表现为 AS 曲线向左移动。</p>
+</div>
+</details>
+</div>
+<div class="exercise" id="ch24mod02_sques02" data-num="9">
+<p><strong>9.</strong> 在 AD/AS 模型中，是什么阻碍了经济在潜在产出水平上实现均衡？</p>
+<details class="solution" id="ch24mod02_sques02s">
+<summary>参考答案</summary>
+<div class="solution-body">
+<p>均衡出现在 AD = AS 所对应的 GDP 水平上。总需求不足可以解释为什么均衡出现在低于潜在产出的 GDP 水平上；总供给减少（即 AS 曲线向左移动）则是另一个可能的原因。</p>
+</div>
+</details>
+</div>
+</section>
+</div><div class="col-en"><section class="self-check-questions">
+<h2 id="ch24mod02_sques">Self-Check Questions</h2>
+<div class="exercise" id="ch24mod02_sques01" data-num="8">
+<p><strong>8.</strong> The short run aggregate supply curve was constructed assuming that as the price of outputs increases, the price of inputs stays the same. How would an increase in the prices of important inputs, like energy, affect aggregate supply?</p>
+<details class="solution" id="ch24mod02_sques01s">
+<summary>Solution</summary>
+<div class="solution-body">
+<p>Higher input prices make output less profitable, decreasing the desired supply. This is shown graphically as a leftward shift in the AS curve.</p>
+</div>
+</details>
+</div>
+<div class="exercise" id="ch24mod02_sques02" data-num="9">
+<p><strong>9.</strong> In the AD/AS model, what prevents the economy from achieving equilibrium at potential output?</p>
+<details class="solution" id="ch24mod02_sques02s">
+<summary>Solution</summary>
+<div class="solution-body">
+<p>Equilibrium occurs at the level of GDP where AD = AS. Insufficient aggregate demand could explain why the equilibrium occurs at a level of GDP less than potential. A decrease (or leftward shift) in aggregate supply could be another reason.</p>
+</div>
+</details>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="review-questions">
+<h2 id="ch24mod02_rques">复习题</h2>
+<div class="exercise" id="ch24mod02_rques01" data-num="10">
+<p><strong>10.</strong> AD/AS 图的横轴代表什么？纵轴代表什么？</p>
+</div>
+<div class="exercise" id="ch24mod02_rques02" data-num="11">
+<p><strong>11.</strong> SRAS 曲线向右上方倾斜的经济学原因是什么？</p>
+</div>
+<div class="exercise" id="ch24mod02_rques03" data-num="12">
+<p><strong>12.</strong> 总需求（AD）曲线由哪些部分构成？</p>
+</div>
+<div class="exercise" id="ch24mod02_rques04" data-num="13">
+<p><strong>13.</strong> AD 曲线向右下方倾斜的经济学原因是什么？</p>
+</div>
+<div class="exercise" id="ch24mod02_rques05" data-num="14">
+<p><strong>14.</strong> 简述 SRAS 曲线在最左端近乎水平的原因。</p>
+</div>
+<div class="exercise" id="ch24mod02_rques06" data-num="15">
+<p><strong>15.</strong> 简述 SRAS 曲线在最右端近乎垂直的原因。</p>
+</div>
+<div class="exercise" id="ch24mod02_rques07" data-num="16">
+<p><strong>16.</strong> 什么是潜在 GDP？</p>
+</div>
+</section>
+</div><div class="col-en"><section class="review-questions">
+<h2 id="ch24mod02_rques">Review Questions</h2>
+<div class="exercise" id="ch24mod02_rques01" data-num="10">
+<p><strong>10.</strong> What is on the horizontal axis of the AD/AS diagram? What is on the vertical axis?</p>
+</div>
+<div class="exercise" id="ch24mod02_rques02" data-num="11">
+<p><strong>11.</strong> What is the economic reason why the SRAS curve slopes up?</p>
+</div>
+<div class="exercise" id="ch24mod02_rques03" data-num="12">
+<p><strong>12.</strong> What are the components of the aggregate demand (AD) curve?</p>
+</div>
+<div class="exercise" id="ch24mod02_rques04" data-num="13">
+<p><strong>13.</strong> What are the economic reasons why the AD curve slopes down?</p>
+</div>
+<div class="exercise" id="ch24mod02_rques05" data-num="14">
+<p><strong>14.</strong> Briefly explain the reason for the near-horizontal shape of the SRAS curve on its far left.</p>
+</div>
+<div class="exercise" id="ch24mod02_rques06" data-num="15">
+<p><strong>15.</strong> Briefly explain the reason for the near-vertical shape of the SRAS curve on its far right.</p>
+</div>
+<div class="exercise" id="ch24mod02_rques07" data-num="16">
+<p><strong>16.</strong> What is potential GDP?</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="critical-thinking">
+<h2 id="ch24mod02_ctques">批判性思考题</h2>
+<div class="exercise" id="ch24mod02_ctques01" data-num="17">
+<p><strong>17.</strong> 在微观经济学的单品需求曲线上，价格下降导致需求量增加，是因为该产品相对于替代品变得更便宜了。请解释为什么面对总体价格水平下降时，总需求并非出于同样的原因而增加。换言之，如果不是因为商品变得相对便宜，究竟是什么导致了总支出的增加？</p>
+</div>
+</section>
+</div><div class="col-en"><section class="critical-thinking">
+<h2 id="ch24mod02_ctques">Critical Thinking Questions</h2>
+<div class="exercise" id="ch24mod02_ctques01" data-num="17">
+<p><strong>17.</strong> On a microeconomic demand curve, a decrease in price causes an increase in quantity demanded because the product in question is now relatively less expensive than substitute products. Explain why aggregate demand does not increase for the same reason in response to a decrease in the aggregate price level. In other words, what causes total spending to increase if it is not because goods are now cheaper?</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="problems">
+<h2 id="ch24mod02_prob">计算与应用题</h2>
+<div class="exercise" id="ch24mod02_prob01" data-num="18">
+<p><strong>18.</strong> 回顾题为“解读 AD/AS 模型”的<a href="#ch14mod02_workout01">实战演练</a>中的问题。与该栏目提供的资料类似，<a href="#ch24mod02_tab02">表 24.2</a> 列出了虚构国家苏比亚（Xurbia）的总供给、总需求和价格水平数据。</p>
+<div class="table-scroll"><table id="ch24mod02_tab02">
+<caption><strong>表 24.2 价格水平：AD/AS</strong></caption>
+<thead>
+<tr><th style="text-align: center;">价格水平</th><th style="text-align: center;">AD</th><th style="text-align: center;">AS</th></tr>
+</thead>
+<tbody>
+<tr><td style="text-align: center;">110</td><td style="text-align: center;">700</td><td style="text-align: center;">600</td></tr>
+<tr><td style="text-align: center;">120</td><td style="text-align: center;">690</td><td style="text-align: center;">640</td></tr>
+<tr><td style="text-align: center;">130</td><td style="text-align: center;">680</td><td style="text-align: center;">680</td></tr>
+<tr><td style="text-align: center;">140</td><td style="text-align: center;">670</td><td style="text-align: center;">720</td></tr>
+<tr><td style="text-align: center;">150</td><td style="text-align: center;">660</td><td style="text-align: center;">740</td></tr>
+<tr><td style="text-align: center;">160</td><td style="text-align: center;">650</td><td style="text-align: center;">760</td></tr>
+<tr><td style="text-align: center;">170</td><td style="text-align: center;">640</td><td style="text-align: center;">770</td></tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>(a)</strong> 根据表中数据绘制 AD/AS 图，并指出均衡点。</li>
+<li><strong>(b)</strong> 假设由于政府减税，在每一个价格水平上总需求都增加了 50。找出新的均衡点。</li>
+<li><strong>(c)</strong> 新的均衡将如何改变产出？如何改变价格水平？你认为就业情况将会发生怎样的变化？</li>
+</ol>
+</div>
+<div class="exercise" id="ch24mod02_prob02" data-num="19">
+<p><strong>19.</strong> 虚构国家哈里斯岛（Harris Island）的总供给曲线和总需求曲线如<a href="#ch24mod02_tab03">表 24.3</a> 所示。</p>
+<div class="table-scroll"><table id="ch24mod02_tab03">
+<caption><strong>表 24.3 价格水平：AD/AS</strong></caption>
+<thead>
+<tr><th style="text-align: center;">价格水平</th><th style="text-align: center;">AD</th><th style="text-align: center;">AS</th></tr>
+</thead>
+<tbody>
+<tr><td style="text-align: center;">100</td><td style="text-align: center;">700</td><td style="text-align: center;">200</td></tr>
+<tr><td style="text-align: center;">120</td><td style="text-align: center;">600</td><td style="text-align: center;">325</td></tr>
+<tr><td style="text-align: center;">140</td><td style="text-align: center;">500</td><td style="text-align: center;">500</td></tr>
+<tr><td style="text-align: center;">160</td><td style="text-align: center;">400</td><td style="text-align: center;">570</td></tr>
+<tr><td style="text-align: center;">180</td><td style="text-align: center;">300</td><td style="text-align: center;">620</td></tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>(a)</strong> 绘制 AD/AS 图，并指出均衡点。</li>
+<li><strong>(b)</strong> 你预计该经济体的失业率是相对较高还是相对较低？</li>
+<li><strong>(c)</strong> 你预计该经济体对通货膨胀的担忧是相对较高还是相对较低？</li>
+<li><strong>(d)</strong> 假设消费者开始对经济状况失去信心，导致在每一个价格水平上 AD 都减少 275。找出新的总体均衡点。</li>
+<li><strong>(e)</strong> AD 的这一移动将如何影响原有的产出、价格水平和就业？</li>
+</ol>
+</div>
+<div class="exercise" id="ch24mod02_prob03" data-num="20">
+<p><strong>20.</strong> <a href="#ch24mod02_tab04">表 24.4</a> 描述了桑瑟（Santher）的经济状况。</p>
+<div class="table-scroll"><table id="ch24mod02_tab04">
+<caption><strong>表 24.4 价格水平：AD/AS</strong></caption>
+<thead>
+<tr><th>价格水平</th><th>AD</th><th>AS</th></tr>
+</thead>
+<tbody>
+<tr><td>50</td><td>1,000</td><td>250</td></tr>
+<tr><td>60</td><td>950</td><td>580</td></tr>
+<tr><td>70</td><td>900</td><td>750</td></tr>
+<tr><td>80</td><td>850</td><td>850</td></tr>
+<tr><td>90</td><td>800</td><td>900</td></tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>(a)</strong> 绘制 AD/AS 曲线，并指出均衡点。</li>
+<li><strong>(b)</strong> 你预计该经济体的失业率是相对较高还是相对较低？</li>
+<li><strong>(c)</strong> 你预计价格水平对该经济体来说是相对较大还是相对较小的担忧？</li>
+<li><strong>(d)</strong> 假设投入品价格下降，使 AS 向右移动 150 个单位。找出新的均衡点。</li>
+<li><strong>(e)</strong> AS 的这一移动将如何影响原有的产出、价格水平和就业？</li>
+</ol>
+</div>
+</section>
+</div><div class="col-en"><section class="problems">
+<h2 id="ch24mod02_prob">Problems</h2>
+<div class="exercise" id="ch24mod02_prob01" data-num="18">
+<p><strong>18.</strong> Review the problem in the <a href="#ch14mod02_workout01">Work It Out</a> titled "Interpreting the AD/AS Model." Like the information provided in that feature, <a href="#ch24mod02_tab02">Table 24.2</a> shows information on aggregate supply, aggregate demand, and the price level for the imaginary country of Xurbia.</p>
+<div class="table-scroll"><table id="ch24mod02_tab02">
+<caption><strong>Table 24.2 Price Level: AD/AS</strong></caption>
+<thead>
+<tr><th style="text-align: center;">Price Level</th><th style="text-align: center;">AD</th><th style="text-align: center;">AS</th></tr>
+</thead>
+<tbody>
+<tr><td style="text-align: center;">110</td><td style="text-align: center;">700</td><td style="text-align: center;">600</td></tr>
+<tr><td style="text-align: center;">120</td><td style="text-align: center;">690</td><td style="text-align: center;">640</td></tr>
+<tr><td style="text-align: center;">130</td><td style="text-align: center;">680</td><td style="text-align: center;">680</td></tr>
+<tr><td style="text-align: center;">140</td><td style="text-align: center;">670</td><td style="text-align: center;">720</td></tr>
+<tr><td style="text-align: center;">150</td><td style="text-align: center;">660</td><td style="text-align: center;">740</td></tr>
+<tr><td style="text-align: center;">160</td><td style="text-align: center;">650</td><td style="text-align: center;">760</td></tr>
+<tr><td style="text-align: center;">170</td><td style="text-align: center;">640</td><td style="text-align: center;">770</td></tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>(a)</strong> Plot the AD/AS diagram from the data. Identify the equilibrium.</li>
+<li><strong>(b)</strong> Imagine that, as a result of a government tax cut, aggregate demand becomes higher by 50 at every price level. Identify the new equilibrium.</li>
+<li><strong>(c)</strong> How will the new equilibrium alter output? How will it alter the price level? What do you think will happen to employment?</li>
+</ol>
+</div>
+<div class="exercise" id="ch24mod02_prob02" data-num="19">
+<p><strong>19.</strong> The imaginary country of Harris Island has the aggregate supply and aggregate demand curves as <a href="#ch24mod02_tab03">Table 24.3</a> shows.</p>
+<div class="table-scroll"><table id="ch24mod02_tab03">
+<caption><strong>Table 24.3 Price Level: AD/AS</strong></caption>
+<thead>
+<tr><th style="text-align: center;">Price Level</th><th style="text-align: center;">AD</th><th style="text-align: center;">AS</th></tr>
+</thead>
+<tbody>
+<tr><td style="text-align: center;">100</td><td style="text-align: center;">700</td><td style="text-align: center;">200</td></tr>
+<tr><td style="text-align: center;">120</td><td style="text-align: center;">600</td><td style="text-align: center;">325</td></tr>
+<tr><td style="text-align: center;">140</td><td style="text-align: center;">500</td><td style="text-align: center;">500</td></tr>
+<tr><td style="text-align: center;">160</td><td style="text-align: center;">400</td><td style="text-align: center;">570</td></tr>
+<tr><td style="text-align: center;">180</td><td style="text-align: center;">300</td><td style="text-align: center;">620</td></tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>(a)</strong> Plot the AD/AS diagram. Identify the equilibrium.</li>
+<li><strong>(b)</strong> Would you expect unemployment in this economy to be relatively high or low?</li>
+<li><strong>(c)</strong> Would you expect concern about inflation in this economy to be relatively high or low?</li>
+<li><strong>(d)</strong> Imagine that consumers begin to lose confidence about the state of the economy, and so AD becomes lower by 275 at every price level. Identify the new aggregate equilibrium.</li>
+<li><strong>(e)</strong> How will the shift in AD affect the original output, price level, and employment?</li>
+</ol>
+</div>
+<div class="exercise" id="ch24mod02_prob03" data-num="20">
+<p><strong>20.</strong> <a href="#ch24mod02_tab04">Table 24.4</a> describes Santher's economy.</p>
+<div class="table-scroll"><table id="ch24mod02_tab04">
+<caption><strong>Table 24.4 Price Level: AD/AS</strong></caption>
+<thead>
+<tr><th>Price Level</th><th>AD</th><th>AS</th></tr>
+</thead>
+<tbody>
+<tr><td>50</td><td>1,000</td><td>250</td></tr>
+<tr><td>60</td><td>950</td><td>580</td></tr>
+<tr><td>70</td><td>900</td><td>750</td></tr>
+<tr><td>80</td><td>850</td><td>850</td></tr>
+<tr><td>90</td><td>800</td><td>900</td></tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>(a)</strong> Plot the AD/AS curves and identify the equilibrium.</li>
+<li><strong>(b)</strong> Would you expect unemployment in this economy to be relatively high or low?</li>
+<li><strong>(c)</strong> Would you expect prices to be a relatively large or small concern for this economy?</li>
+<li><strong>(d)</strong> Imagine that input prices fall and so AS shifts to the right by 150 units. Identify the new equilibrium.</li>
+<li><strong>(e)</strong> How will the shift in AS affect the original output, price level, and employment?</li>
+</ol>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="glossary">核心术语表</h2>
+</div><div class="col-en"><h2 id="glossary">Glossary</h2>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><dl>
+<dt data-en="aggregate demand (ad)">总需求（AD，aggregate demand）</dt>
+<dd>一个经济体中用于购买本国商品和服务的总支出额。</dd>
+<dt data-en="aggregate supply (as)">总供给（AS，aggregate supply）</dt>
+<dd>企业愿意生产并出售的总产出量（即实际 GDP）。</dd>
+<dt data-en="aggregate demand (ad) curve">总需求（AD）曲线（aggregate demand curve）</dt>
+<dd>反映在每一价格水平下，一个经济体对本国商品和服务总支出的曲线。</dd>
+<dt data-en="aggregate supply (as) curve">总供给（AS）曲线（aggregate supply curve）</dt>
+<dd>反映在每一价格水平下，企业愿意生产并出售的总产出量（即实际 GDP）的曲线。</dd>
+<dt data-en="aggregate demand/aggregate supply model">总需求—总供给模型（aggregate demand/aggregate supply model）</dt>
+<dd>阐释宏观经济中总供给与总需求的决定因素，以及总需求与总供给在宏观层面如何相互作用的模型。</dd>
+<dt data-en="full-employment gdp">充分就业 GDP（full-employment GDP）</dt>
+<dd>潜在 GDP 的另一种称法，指经济体按潜在产能运行且失业率处于自然失业率水平时的 GDP。</dd>
+<dt data-en="long run aggregate supply (lras) curve">长期总供给（LRAS）曲线（long run aggregate supply curve）</dt>
+<dd>位于潜在 GDP 处的垂直直线，表明在长期内产出品价格水平与实际 GDP 之间不存在依存关系。</dd>
+<dt data-en="potential gdp">潜在 GDP（potential GDP）</dt>
+<dd>一个经济体在现有劳动力、物质资本、技术水平和制度条件下实现充分就业时所能生产的最大产出量。</dd>
+<dt data-en="short run aggregate supply (sras) curve">短期总供给（SRAS）曲线（short run aggregate supply curve）</dt>
+<dd>在保持投入品价格不变的前提下，反映产出品价格水平与实际 GDP 之间短期正相关关系的曲线。</dd>
+</dl></div><div class="col-en"><dl>
+<dt data-en="aggregate demand (ad)">aggregate demand (AD)</dt>
+<dd>the amount of total spending on domestic goods and services in an economy</dd>
+<dt data-en="aggregate supply (as)">aggregate supply (AS)</dt>
+<dd>the total quantity of output (i.e. real GDP) firms will produce and sell</dd>
+<dt data-en="aggregate demand (ad) curve">aggregate demand (AD) curve</dt>
+<dd>the total spending on domestic goods and services at each price level</dd>
+<dt data-en="aggregate supply (as) curve">aggregate supply (AS) curve</dt>
+<dd>the total quantity of output (i.e. real GDP) that firms will produce and sell at each price level</dd>
+<dt data-en="aggregate demand/aggregate supply model">aggregate demand/aggregate supply model</dt>
+<dd>a model that shows what determines total supply or total demand for the economy, and how total demand and total supply interact at the macroeconomic level</dd>
+<dt data-en="full-employment gdp">full-employment GDP</dt>
+<dd>another name for potential GDP, when the economy is producing at its potential and unemployment is at the natural rate of unemployment</dd>
+<dt data-en="long run aggregate supply (lras) curve">long run aggregate supply (LRAS) curve</dt>
+<dd>vertical line at potential GDP showing no relationship between the price level for output and real GDP in the long run</dd>
+<dt data-en="potential gdp">potential GDP</dt>
+<dd>the maximum quantity that an economy can produce given full employment of its existing levels of labor, physical capital, technology, and institutions</dd>
+<dt data-en="short run aggregate supply (sras) curve">short run aggregate supply (SRAS) curve</dt>
+<dd>positive short run relationship between the price level for output and real GDP, holding the prices of inputs fixed</dd>
+</dl></div></div></div><nav class="pager" aria-label="章节导航"><a class="pager-card pager-prev" href="m63812.html"><span class="pager-dir">← 上一节</span><span class="pager-title">24.1 需求与供给的宏观经济学视角</span></a><a class="pager-card pager-next" href="m63808.html"><span class="pager-dir">下一节 →</span><span class="pager-title">24.3 总供给的移动</span></a></nav></article>
+        <footer class="site-footer">
+          <div>
+            <strong>经济学原理（第三版）</strong>（原著：<em>Principles of Economics 3e</em>，OpenStax / Rice University）。
+            原著由 <a href="https://openstax.org/details/books/principles-economics-3e" target="_blank" rel="noopener">OpenStax</a> 依据 CC BY 4.0 协议公开发布；本简体中文译本及重绘矢量图表采用
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 协议发布。
+            <a href="about.html">查看完整版权与致谢声明</a>。
+          </div>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <div id="search-backdrop" class="search-backdrop" role="dialog" aria-modal="true" aria-label="全书搜索">
+    <div class="search-dialog">
+      <div class="search-input-wrap">
+        <span>🔍</span>
+        <input id="search-modal-input" class="search-modal-input" type="search" placeholder="搜索中英文正文、章节标题或核心术语…" autocomplete="off" />
+        <span class="kbd-hint">ESC</span>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="assets/glossary_data.js"></script>
+  <script src="assets/search_index.js"></script>
+  <script src="assets/web.js"></script>
+</body>
+</html>
