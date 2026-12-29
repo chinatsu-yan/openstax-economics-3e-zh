@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>14.5 就业歧视 — 经济学原理（第三版）</title>
+  <link rel="stylesheet" href="assets/katex/katex.min.css" />
+  <link rel="stylesheet" href="assets/web.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button type="button" id="btn-sidebar" class="tool-btn tool-btn-icon" title="展开/收起目录" aria-label="切换目录">☰</button>
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark">经</span>
+        <span>经济学原理（第三版）</span>
+      </a>
+      <span class="breadcrumb-sep">/</span>
+      <span class="topbar-crumb">第 14 章 劳动力市场与收入 / 就业歧视</span>
+    </div>
+    <div class="topbar-right">
+      <button type="button" id="btn-bilingual" class="tool-btn" title="切换纯中文与中英双语对照视图">纯中文 / 对照</button>
+      <button type="button" id="btn-search" class="tool-btn" title="全文检索 (Ctrl+K 或 /)">🔍 搜索 <span class="kbd-hint">/</span></button>
+      <button type="button" id="btn-font-dec" class="tool-btn tool-btn-icon" title="缩小字号" aria-label="缩小字号">A-</button>
+      <button type="button" id="btn-font-inc" class="tool-btn tool-btn-icon" title="增大字号" aria-label="增大字号">A+</button>
+      <button type="button" id="btn-theme" class="tool-btn" title="切换深浅主题">☾ 深色</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="全书目录"><div class="sidebar-nav-links"><a class="sidebar-pill" href="index.html">首页</a><a class="sidebar-pill" href="glossary.html">术语表</a><a class="sidebar-pill" href="about.html">版权</a></div><div class="toc-part-label">前言与导读</div><details class="toc-chapter"><summary class="toc-chapter-summary">前言</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64268.html"><span>前言</span></a></li></ul></details><div class="toc-part-label">微观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 1 章 欢迎走进经济学！</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63579.html"><span class="toc-sec-num">1.0</span><span>导言</span></a></li><li><a class="toc-module-link" href="m63580.html"><span class="toc-sec-num">1.1</span><span>什么是经济学，它为何如此重要？</span></a></li><li><a class="toc-module-link" href="m63581.html"><span class="toc-sec-num">1.2</span><span>微观经济学与宏观经济学</span></a></li><li><a class="toc-module-link" href="m63582.html"><span class="toc-sec-num">1.3</span><span>经济学家如何运用理论与模型理解经济问题</span></a></li><li><a class="toc-module-link" href="m63584.html"><span class="toc-sec-num">1.4</span><span>如何组织经济体：经济体制概览</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 2 章 稀缺世界中的选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63593.html"><span class="toc-sec-num">2.0</span><span>稀缺世界中的选择简介</span></a></li><li><a class="toc-module-link" href="m63594.html"><span class="toc-sec-num">2.1</span><span>个人如何基于预算约束作出选择</span></a></li><li><a class="toc-module-link" href="m63610.html"><span class="toc-sec-num">2.2</span><span>生产可能性边界与社会选择</span></a></li><li><a class="toc-module-link" href="m63611.html"><span class="toc-sec-num">2.3</span><span>回应针对经济学思维方式的质疑</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 3 章 需求与供给</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63600.html"><span class="toc-sec-num">3.0</span><span>需求与供给简介</span></a></li><li><a class="toc-module-link" href="m63601.html"><span class="toc-sec-num">3.1</span><span>商品与服务市场中的需求、供给与均衡</span></a></li><li><a class="toc-module-link" href="m63602.html"><span class="toc-sec-num">3.2</span><span>商品与服务的需求移动与供给移动</span></a></li><li><a class="toc-module-link" href="m63603.html"><span class="toc-sec-num">3.3</span><span>均衡价格与均衡数量的变动：四步分析法</span></a></li><li><a class="toc-module-link" href="m63604.html"><span class="toc-sec-num">3.4</span><span>价格上限与价格下限</span></a></li><li><a class="toc-module-link" href="m63605.html"><span class="toc-sec-num">3.5</span><span>需求、供给与效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 4 章 劳动力市场与金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63595.html"><span class="toc-sec-num">4.0</span><span>劳动力市场与金融市场简介</span></a></li><li><a class="toc-module-link" href="m63596.html"><span class="toc-sec-num">4.1</span><span>劳动力市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63597.html"><span class="toc-sec-num">4.2</span><span>金融市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63599.html"><span class="toc-sec-num">4.3</span><span>作为高效信息传递机制的市场体系</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 5 章 弹性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63915.html"><span class="toc-sec-num">5.0</span><span>弹性简介</span></a></li><li><a class="toc-module-link" href="m63916.html"><span class="toc-sec-num">5.1</span><span>需求价格弹性与供给价格弹性</span></a></li><li><a class="toc-module-link" href="m63917.html"><span class="toc-sec-num">5.2</span><span>弹性的极端情形与恒定弹性</span></a></li><li><a class="toc-module-link" href="m63925.html"><span class="toc-sec-num">5.3</span><span>弹性与定价</span></a></li><li><a class="toc-module-link" href="m63929.html"><span class="toc-sec-num">5.4</span><span>价格以外领域的弹性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 6 章 消费者选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63895.html"><span class="toc-sec-num">6.0</span><span>消费者选择简介</span></a></li><li><a class="toc-module-link" href="m63893.html"><span class="toc-sec-num">6.1</span><span>消费选择</span></a></li><li><a class="toc-module-link" href="m63894.html"><span class="toc-sec-num">6.2</span><span>收入与价格变动如何影响消费选择</span></a></li><li><a class="toc-module-link" href="m63892.html"><span class="toc-sec-num">6.3</span><span>行为经济学：消费者选择的另一种分析框架</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 7 章 生产、成本与行业结构</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63680.html"><span class="toc-sec-num">7.0</span><span>生产、成本与行业结构简介</span></a></li><li><a class="toc-module-link" href="m63677.html"><span class="toc-sec-num">7.1</span><span>显性成本与隐性成本、会计利润与经济利润</span></a></li><li><a class="toc-module-link" href="m63678.html"><span class="toc-sec-num">7.2</span><span>短期生产</span></a></li><li><a class="toc-module-link" href="m63679.html"><span class="toc-sec-num">7.3</span><span>短期成本</span></a></li><li><a class="toc-module-link" href="m63681.html"><span class="toc-sec-num">7.4</span><span>长期生产</span></a></li><li><a class="toc-module-link" href="m63682.html"><span class="toc-sec-num">7.5</span><span>长期成本</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 8 章 完全竞争</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63797.html"><span class="toc-sec-num">8.0</span><span>完全竞争简介</span></a></li><li><a class="toc-module-link" href="m63837.html"><span class="toc-sec-num">8.1</span><span>完全竞争及其重要意义</span></a></li><li><a class="toc-module-link" href="m63906.html"><span class="toc-sec-num">8.2</span><span>完全竞争企业如何做出产出决策</span></a></li><li><a class="toc-module-link" href="m63836.html"><span class="toc-sec-num">8.3</span><span>长期内的进入与退出决策</span></a></li><li><a class="toc-module-link" href="m63896.html"><span class="toc-sec-num">8.4</span><span>完全竞争市场的效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 9 章 垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63911.html"><span class="toc-sec-num">9.0</span><span>垄断简介</span></a></li><li><a class="toc-module-link" href="m63913.html"><span class="toc-sec-num">9.1</span><span>垄断是如何形成的：进入壁垒</span></a></li><li><a class="toc-module-link" href="m63942.html"><span class="toc-sec-num">9.2</span><span>利润最大化的垄断企业如何选择产量和价格</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 10 章 垄断竞争与寡头垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63855.html"><span class="toc-sec-num">10.0</span><span>垄断竞争与寡头垄断简介</span></a></li><li><a class="toc-module-link" href="m63857.html"><span class="toc-sec-num">10.1</span><span>垄断竞争</span></a></li><li><a class="toc-module-link" href="m63856.html"><span class="toc-sec-num">10.2</span><span>寡头垄断</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 11 章 垄断与反垄断政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63886.html"><span class="toc-sec-num">11.0</span><span>垄断与反垄断政策简介</span></a></li><li><a class="toc-module-link" href="m63887.html"><span class="toc-sec-num">11.1</span><span>企业合并</span></a></li><li><a class="toc-module-link" href="m63888.html"><span class="toc-sec-num">11.2</span><span>管制反竞争行为</span></a></li><li><a class="toc-module-link" href="m63889.html"><span class="toc-sec-num">11.3</span><span>管制自然垄断</span></a></li><li><a class="toc-module-link" href="m63891.html"><span class="toc-sec-num">11.4</span><span>放松管制大实验</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 12 章 环境保护与负外部性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63688.html"><span class="toc-sec-num">12.0</span><span>环境保护与负外部性简介</span></a></li><li><a class="toc-module-link" href="m63689.html"><span class="toc-sec-num">12.1</span><span>污染的经济学分析</span></a></li><li><a class="toc-module-link" href="m63690.html"><span class="toc-sec-num">12.2</span><span>命令控制型管制</span></a></li><li><a class="toc-module-link" href="m63691.html"><span class="toc-sec-num">12.3</span><span>市场导向型环境政策工具</span></a></li><li><a class="toc-module-link" href="m63693.html"><span class="toc-sec-num">12.4</span><span>美国环境法的收益与成本</span></a></li><li><a class="toc-module-link" href="m63695.html"><span class="toc-sec-num">12.5</span><span>国际环境问题</span></a></li><li><a class="toc-module-link" href="m63696.html"><span class="toc-sec-num">12.6</span><span>经济产出与环境保护之间的权衡</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 13 章 正外部性与公共物品</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63697.html"><span class="toc-sec-num">13.0</span><span>正外部性与公共物品简介</span></a></li><li><a class="toc-module-link" href="m63698.html"><span class="toc-sec-num">13.1</span><span>创新投资</span></a></li><li><a class="toc-module-link" href="m63699.html"><span class="toc-sec-num">13.2</span><span>政府如何鼓励创新</span></a></li><li><a class="toc-module-link" href="m63700.html"><span class="toc-sec-num">13.3</span><span>公共物品</span></a></li></ul></details><details class="toc-chapter" open="open"><summary class="toc-chapter-summary">第 14 章 劳动力市场与收入</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63935.html"><span class="toc-sec-num">14.0</span><span>劳动力市场与收入简介</span></a></li><li><a class="toc-module-link" href="m63937.html"><span class="toc-sec-num">14.1</span><span>劳动力市场理论</span></a></li><li><a class="toc-module-link" href="m63938.html"><span class="toc-sec-num">14.2</span><span>不完全竞争劳动力市场中的工资与就业</span></a></li><li><a class="toc-module-link" href="m63939.html"><span class="toc-sec-num">14.3</span><span>劳动力市场供给方的市场势力：工会</span></a></li><li><a class="toc-module-link" href="m63940.html"><span class="toc-sec-num">14.4</span><span>双边垄断</span></a></li><li><a class="toc-module-link active" href="m64067.html"><span class="toc-sec-num">14.5</span><span>就业歧视</span></a></li><li><a class="toc-module-link" href="m64068.html"><span class="toc-sec-num">14.6</span><span>移民</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 15 章 贫困与经济不平等</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63897.html"><span class="toc-sec-num">15.0</span><span>贫困与经济不平等简介</span></a></li><li><a class="toc-module-link" href="m63907.html"><span class="toc-sec-num">15.1</span><span>划定贫困线</span></a></li><li><a class="toc-module-link" href="m63909.html"><span class="toc-sec-num">15.2</span><span>贫困陷阱</span></a></li><li><a class="toc-module-link" href="m63910.html"><span class="toc-sec-num">15.3</span><span>社会安全网</span></a></li><li><a class="toc-module-link" href="m63904.html"><span class="toc-sec-num">15.4</span><span>收入不平等：衡量方法与成因</span></a></li><li><a class="toc-module-link" href="m63908.html"><span class="toc-sec-num">15.5</span><span>政府减少收入不平等的政策</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 16 章 信息、风险与保险</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63683.html"><span class="toc-sec-num">16.0</span><span>信息、风险与保险导论</span></a></li><li><a class="toc-module-link" href="m63684.html"><span class="toc-sec-num">16.1</span><span>不完全信息与信息不对称问题</span></a></li><li><a class="toc-module-link" href="m63685.html"><span class="toc-sec-num">16.2</span><span>保险与不完全信息</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 17 章 金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63860.html"><span class="toc-sec-num">17.0</span><span>金融市场导论</span></a></li><li><a class="toc-module-link" href="m63861.html"><span class="toc-sec-num">17.1</span><span>企业如何筹集金融资本</span></a></li><li><a class="toc-module-link" href="m63862.html"><span class="toc-sec-num">17.2</span><span>家庭如何供给金融资本</span></a></li><li><a class="toc-module-link" href="m63863.html"><span class="toc-sec-num">17.3</span><span>如何积累个人财富</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 18 章 公共经济</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63901.html"><span class="toc-sec-num">18.0</span><span>公共经济导论</span></a></li><li><a class="toc-module-link" href="m63903.html"><span class="toc-sec-num">18.1</span><span>选民参与与选举成本</span></a></li><li><a class="toc-module-link" href="m63902.html"><span class="toc-sec-num">18.2</span><span>特殊利益政治</span></a></li><li><a class="toc-module-link" href="m63898.html"><span class="toc-sec-num">18.3</span><span>民主政体的缺陷</span></a></li></ul></details><div class="toc-part-label">宏观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 19 章 宏观经济学视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63717.html"><span class="toc-sec-num">19.0</span><span>宏观经济学视角导言</span></a></li><li><a class="toc-module-link" href="m63719.html"><span class="toc-sec-num">19.1</span><span>衡量经济规模：国内生产总值</span></a></li><li><a class="toc-module-link" href="m63724.html"><span class="toc-sec-num">19.2</span><span>将名义价值调整为实际价值</span></a></li><li><a class="toc-module-link" href="m63727.html"><span class="toc-sec-num">19.3</span><span>跨时期追踪实际 GDP</span></a></li><li><a class="toc-module-link" href="m63733.html"><span class="toc-sec-num">19.4</span><span>国别间的 GDP 比较</span></a></li><li><a class="toc-module-link" href="m63734.html"><span class="toc-sec-num">19.5</span><span>GDP 能在多大程度上衡量社会福祉</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 20 章 经济增长</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64104.html"><span class="toc-sec-num">20.0</span><span>经济增长导言</span></a></li><li><a class="toc-module-link" href="m64111.html"><span class="toc-sec-num">20.1</span><span>经济增长是相对晚近的历史现象</span></a></li><li><a class="toc-module-link" href="m64108.html"><span class="toc-sec-num">20.2</span><span>劳动生产率与经济增长</span></a></li><li><a class="toc-module-link" href="m64112.html"><span class="toc-sec-num">20.3</span><span>经济增长的构成要素</span></a></li><li><a class="toc-module-link" href="m64102.html"><span class="toc-sec-num">20.4</span><span>经济趋同</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 21 章 失业</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64096.html"><span class="toc-sec-num">21.0</span><span>失业导言</span></a></li><li><a class="toc-module-link" href="m64100.html"><span class="toc-sec-num">21.1</span><span>经济学家如何定义和计算失业率</span></a></li><li><a class="toc-module-link" href="m64092.html"><span class="toc-sec-num">21.2</span><span>失业的演变规律与分布特征</span></a></li><li><a class="toc-module-link" href="m64090.html"><span class="toc-sec-num">21.3</span><span>短期内引发失业变动的原因</span></a></li><li><a class="toc-module-link" href="m64098.html"><span class="toc-sec-num">21.4</span><span>长期内引发失业变动的原因</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 22 章 通货膨胀</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64150.html"><span class="toc-sec-num">22.0</span><span>通货膨胀简介</span></a></li><li><a class="toc-module-link" href="m64146.html"><span class="toc-sec-num">22.1</span><span>追踪通货膨胀</span></a></li><li><a class="toc-module-link" href="m64154.html"><span class="toc-sec-num">22.2</span><span>如何衡量生活成本的变化</span></a></li><li><a class="toc-module-link" href="m64156.html"><span class="toc-sec-num">22.3</span><span>美国及其他国家的通货膨胀经历</span></a></li><li><a class="toc-module-link" href="m64139.html"><span class="toc-sec-num">22.4</span><span>关于通货膨胀的困惑</span></a></li><li><a class="toc-module-link" href="m64138.html"><span class="toc-sec-num">22.5</span><span>指数化及其局限性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 23 章 国际贸易与资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64021.html"><span class="toc-sec-num">23.0</span><span>国际贸易与资本流动简介</span></a></li><li><a class="toc-module-link" href="m64147.html"><span class="toc-sec-num">23.1</span><span>衡量贸易余额</span></a></li><li><a class="toc-module-link" href="m64152.html"><span class="toc-sec-num">23.2</span><span>历史与国际视角下的贸易余额</span></a></li><li><a class="toc-module-link" href="m64155.html"><span class="toc-sec-num">23.3</span><span>贸易余额与金融资本流动</span></a></li><li><a class="toc-module-link" href="m64157.html"><span class="toc-sec-num">23.4</span><span>国民储蓄与投资恒等式</span></a></li><li><a class="toc-module-link" href="m64158.html"><span class="toc-sec-num">23.5</span><span>贸易逆差与顺差的利与弊</span></a></li><li><a class="toc-module-link" href="m64159.html"><span class="toc-sec-num">23.6</span><span>贸易水平与贸易余额的区别</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 24 章 总需求—总供给模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63805.html"><span class="toc-sec-num">24.0</span><span>总供给—总需求模型导言</span></a></li><li><a class="toc-module-link" href="m63812.html"><span class="toc-sec-num">24.1</span><span>需求与供给的宏观经济学视角</span></a></li><li><a class="toc-module-link" href="m63807.html"><span class="toc-sec-num">24.2</span><span>构建总需求与总供给模型</span></a></li><li><a class="toc-module-link" href="m63808.html"><span class="toc-sec-num">24.3</span><span>总供给的移动</span></a></li><li><a class="toc-module-link" href="m63809.html"><span class="toc-sec-num">24.4</span><span>总需求的移动</span></a></li><li><a class="toc-module-link" href="m63810.html"><span class="toc-sec-num">24.5</span><span>AD/AS 模型如何纳入经济增长、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63811.html"><span class="toc-sec-num">24.6</span><span>AD/AS 模型中的凯恩斯定律与萨伊定律</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 25 章 凯恩斯主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63849.html"><span class="toc-sec-num">25.0</span><span>凯恩斯主义视角导言</span></a></li><li><a class="toc-module-link" href="m63850.html"><span class="toc-sec-num">25.1</span><span>凯恩斯主义分析中的总需求</span></a></li><li><a class="toc-module-link" href="m63851.html"><span class="toc-sec-num">25.2</span><span>凯恩斯主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63852.html"><span class="toc-sec-num">25.3</span><span>菲利普斯曲线</span></a></li><li><a class="toc-module-link" href="m63853.html"><span class="toc-sec-num">25.4</span><span>凯恩斯主义关于市场力量的观点</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 26 章 新古典主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63798.html"><span class="toc-sec-num">26.0</span><span>新古典主义视角导言</span></a></li><li><a class="toc-module-link" href="m63802.html"><span class="toc-sec-num">26.1</span><span>新古典主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63803.html"><span class="toc-sec-num">26.2</span><span>新古典主义视角的政策含义</span></a></li><li><a class="toc-module-link" href="m63804.html"><span class="toc-sec-num">26.3</span><span>平衡凯恩斯主义模型与新古典主义模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 27 章 货币与银行</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63710.html"><span class="toc-sec-num">27.0</span><span>货币与银行导言</span></a></li><li><a class="toc-module-link" href="m63711.html"><span class="toc-sec-num">27.1</span><span>根据职能定义货币</span></a></li><li><a class="toc-module-link" href="m63712.html"><span class="toc-sec-num">27.2</span><span>货币的度量：通货、M1 与 M2</span></a></li><li><a class="toc-module-link" href="m63713.html"><span class="toc-sec-num">27.3</span><span>银行的作用</span></a></li><li><a class="toc-module-link" href="m63714.html"><span class="toc-sec-num">27.4</span><span>银行如何创造货币</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 28 章 货币政策与银行监管</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63716.html"><span class="toc-sec-num">28.0</span><span>货币政策与银行监管导言</span></a></li><li><a class="toc-module-link" href="m63726.html"><span class="toc-sec-num">28.1</span><span>联邦储备银行体系与中央银行</span></a></li><li><a class="toc-module-link" href="m63945.html"><span class="toc-sec-num">28.2</span><span>银行监管</span></a></li><li><a class="toc-module-link" href="m63944.html"><span class="toc-sec-num">28.3</span><span>中央银行如何执行货币政策</span></a></li><li><a class="toc-module-link" href="m63941.html"><span class="toc-sec-num">28.4</span><span>货币政策与经济结果</span></a></li><li><a class="toc-module-link" href="m63943.html"><span class="toc-sec-num">28.5</span><span>货币政策的陷阱</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 29 章 汇率与国际资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64190.html"><span class="toc-sec-num">29.0</span><span>汇率与国际资本流动导言</span></a></li><li><a class="toc-module-link" href="m64200.html"><span class="toc-sec-num">29.1</span><span>外汇市场的运作机制</span></a></li><li><a class="toc-module-link" href="m64192.html"><span class="toc-sec-num">29.2</span><span>外汇市场中的需求与供给变动</span></a></li><li><a class="toc-module-link" href="m64196.html"><span class="toc-sec-num">29.3</span><span>汇率的宏观经济效应</span></a></li><li><a class="toc-module-link" href="m64198.html"><span class="toc-sec-num">29.4</span><span>汇率政策</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 30 章 政府预算与财政政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63969.html"><span class="toc-sec-num">30.0</span><span>政府预算与财政政策导言</span></a></li><li><a class="toc-module-link" href="m63970.html"><span class="toc-sec-num">30.1</span><span>政府支出</span></a></li><li><a class="toc-module-link" href="m63971.html"><span class="toc-sec-num">30.2</span><span>税收</span></a></li><li><a class="toc-module-link" href="m63972.html"><span class="toc-sec-num">30.3</span><span>联邦赤字与国家债务</span></a></li><li><a class="toc-module-link" href="m63973.html"><span class="toc-sec-num">30.4</span><span>运用财政政策应对衰退、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63974.html"><span class="toc-sec-num">30.5</span><span>自动稳定器</span></a></li><li><a class="toc-module-link" href="m63975.html"><span class="toc-sec-num">30.6</span><span>相机抉择财政政策的现实难题</span></a></li><li><a class="toc-module-link" href="m63976.html"><span class="toc-sec-num">30.7</span><span>平衡预算之争</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 31 章 政府借贷的影响</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64113.html"><span class="toc-sec-num">31.0</span><span>政府借贷的影响导言</span></a></li><li><a class="toc-module-link" href="m64118.html"><span class="toc-sec-num">31.1</span><span>政府借贷如何影响投资与贸易余额</span></a></li><li><a class="toc-module-link" href="m64121.html"><span class="toc-sec-num">31.2</span><span>财政政策与贸易余额</span></a></li><li><a class="toc-module-link" href="m64114.html"><span class="toc-sec-num">31.3</span><span>政府借贷如何影响私人储蓄</span></a></li><li><a class="toc-module-link" href="m64137.html"><span class="toc-sec-num">31.4</span><span>财政政策、投资与经济增长</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 32 章 世界各国的宏观经济政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64022.html"><span class="toc-sec-num">32.0</span><span>世界各国的宏观经济政策导言</span></a></li><li><a class="toc-module-link" href="m64130.html"><span class="toc-sec-num">32.1</span><span>世界各国与经济体的多样性</span></a></li><li><a class="toc-module-link" href="m64133.html"><span class="toc-sec-num">32.2</span><span>提高各国的生活水平</span></a></li><li><a class="toc-module-link" href="m64135.html"><span class="toc-sec-num">32.3</span><span>世界各国失业的成因</span></a></li><li><a class="toc-module-link" href="m64124.html"><span class="toc-sec-num">32.4</span><span>不同国家和地区通货膨胀的成因</span></a></li><li><a class="toc-module-link" href="m64126.html"><span class="toc-sec-num">32.5</span><span>贸易余额问题</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 33 章 国际贸易</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63822.html"><span class="toc-sec-num">33.0</span><span>国际贸易简介</span></a></li><li><a class="toc-module-link" href="m63823.html"><span class="toc-sec-num">33.1</span><span>绝对优势与比较优势</span></a></li><li><a class="toc-module-link" href="m63824.html"><span class="toc-sec-num">33.2</span><span>当一国在所有商品上都拥有绝对优势时会发生什么</span></a></li><li><a class="toc-module-link" href="m63825.html"><span class="toc-sec-num">33.3</span><span>相似经济体之间的产业内贸易</span></a></li><li><a class="toc-module-link" href="m63826.html"><span class="toc-sec-num">33.4</span><span>削减国际贸易壁垒的益处</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 34 章 全球化与保护主义</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63827.html"><span class="toc-sec-num">34.0</span><span>全球化与保护主义简介</span></a></li><li><a class="toc-module-link" href="m63829.html"><span class="toc-sec-num">34.1</span><span>贸易保护主义：消费者对生产者的间接补贴</span></a></li><li><a class="toc-module-link" href="m63831.html"><span class="toc-sec-num">34.2</span><span>国际贸易对就业、工资和工作条件的影响</span></a></li><li><a class="toc-module-link" href="m63833.html"><span class="toc-sec-num">34.3</span><span>支持限制进口的论点</span></a></li><li><a class="toc-module-link" href="m63834.html"><span class="toc-sec-num">34.4</span><span>政府如何在全球、区域和国家层面制定贸易政策</span></a></li><li><a class="toc-module-link" href="m63835.html"><span class="toc-sec-num">34.5</span><span>贸易政策的权衡取舍</span></a></li></ul></details><div class="toc-part-label">附录</div><details class="toc-chapter"><summary class="toc-chapter-summary">附录 A：经济学原理中的数学应用</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63990.html"><span class="toc-sec-num">App A</span><span>经济学原理中的数学应用</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 B：无差异曲线</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63992.html"><span class="toc-sec-num">App B</span><span>无差异曲线</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 C：贴现现值</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63993.html"><span class="toc-sec-num">App C</span><span>贴现现值</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 D：支出—产出模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64270.html"><span class="toc-sec-num">App D</span><span>支出—产出模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 E：有限准备金环境下公开市场操作如何影响资产负债表</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m00001.html"><span class="toc-sec-num">App E</span><span>有限准备金环境下公开市场操作如何影响资产负债表</span></a></li></ul></details></aside>
+    <main class="main-content">
+      <div class="article-container">
+        <article><header class="module-header"><div class="module-kicker"><span>微观经济学 · 第 14 章 劳动力市场与收入 · § 14.5</span> <span class="status-pill status-pill-zh">简体中文译本</span></div><h1 class="module-title">就业歧视</h1><p class="module-subtitle-en">Employment Discrimination</p></header><div class="bilingual-header-bar"><div>简体中文译文</div><div>OpenStax English Original</div></div><div class="article-body"><div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>学习目标</span></div><div class="callout-body">
+<p>学完本节后，你将能够：</p>
+<ul>
+<li>分析基于种族与性别的收入差距</li>
+<li>解释竞争市场中歧视的影响</li>
+<li>识别美国旨在减少歧视的公共政策</li>
+</ul>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>Learning Objectives</span></div><div class="callout-body">
+<p>By the end of this section, you will be able to:</p>
+<ul>
+<li>Analyze earnings gaps based on race and gender</li>
+<li>Explain the impact of discrimination in a competitive market</li>
+<li>Identify U.S. public policies designed to reduce discrimination</li>
+</ul>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>阻碍平等参与劳动力市场的壁垒会拖累经济增长。当特定人群在某一劳动力市场或行业中代表性不足、薪酬偏低或受到不公正对待时，其负面后果会波及整个经济。例如，许多科学与技术领域过去对女性和有色人种态度冷淡，甚至公然排斥。不过，仍有一些杰出贡献者克服了这些障碍。例如，墨西哥裔美国科学家莉迪亚·维拉-科马罗夫（Lydia Villa-Komaroff）在大学时曾遭遇赤裸裸的歧视，她的导师劝她不要攻读化学，理由是女性“不属于”化学领域。她转而攻读生物学，最终研制出世界上首批合成胰岛素（糖尿病患者赖以生存的药物），该工艺拯救了数百万人的生命，也被公认为催生了整个生物技术产业——美国经济中最重要的行业之一。但每有一位维拉-科马罗夫脱颖而出，背后就有成千上万名女性被剥夺了作出类似贡献的机会。除了对这些个体的影响之外，请试想这对相关科学领域、我们的整体生活质量乃至整个经济所造成的损失。经济学家丽莎·D. 库克（Lisa D. Cook）对这类创新损失的成本进行了量化，她估算，如果女性与少数族裔群体能够充分参与科技创新进程，美国 GDP 有望提高多达 4.4%。</p>
+</div><div class="col-en"><p>Barriers to equitable participation in the labor market drive down economic growth. When certain populations are underrepresented, underpaid, or mistreated in a labor market or industry, the negative outcomes can effect the larger economy. For example, many science and technology fields were either unwelcoming or overtly unaccepting of women and people of color. Some major contributors to these fields overcame these challenges. Mexican-American scientist Lydia Villa-Komaroff, for example, faced overt discrimination when her college advisor told her not to pursue chemistry because women didn't "belong" in chemistry. She pursued biology instead; she developed the first instance of synthetic insulin (the chemical that people with diabetes need in order to survive) through a process that has saved million of lives and is credited with launching the entire industry of biotechnology—one of the most important in the U.S. economy. But for every Villa-Komaroff, there have been thousands of women who were prevented from making those contributions. Beyond the personal impact on those people, consider the impact on those scientific fields, our overall quality of life, and the economy itself. Economist Lisa D. Cook has quantified the costs of these innovation losses. She estimates that GDP could be as much as 4.4% higher if women and people from minority populations were fully able to participate in the science and technology innovation process.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p><span class="term" data-en="discrimination">歧视（discrimination）</span>是指仅基于种族、性别或宗教等单一因素，认定某些群体成员低人一等或只配获得更少回报，并据此采取差别对待的行为。歧视的形式多种多样，但本节的重点是劳动力市场歧视——即当劳动者拥有相同技能水平（以受教育程度、工作经验和专业能力衡量）时，却因种族或性别而获得不同薪酬或不同就业机会的现象。关于这些议题所采集和发布的大量数据，在人群多样性的表征上存在局限，往往侧重于二元性别、单一族裔和单一民族身份。虽然这些分类未能涵盖美国人口的全部多样性，但相关研究发现对于理解歧视与其他职场惯例、以及评估政策与变革的影响仍然具有重要意义。此外，尽管生理性别（sex）与社会性别（gender）含义不同，但许多数据集、法律条文、法院裁决与媒体报道仍将二者互换使用；为保持一致，本节将沿用原始资料与政府数据中的表述。</p>
+</div><div class="col-en"><p><span class="term" data-en="discrimination">Discrimination</span> involves acting on the belief that members of a certain group are inferior or deserve less solely because of a factor such as race, gender, or religion. There are many types of discrimination but the focus here will be on discrimination in labor markets, which arises if workers with the same skill levels—as measured by education, experience, and expertise—receive different pay or have different job opportunities because of their race or gender. Much of the data collected and published on these topics are limited in terms of the diversity of people represented, and focus particularly on binary gender, single-race, and single-ethnicity identities. While these characterizations do not capture the diversity of Americans, the findings are important in order to understand discrimination and other practices, and to consider the impacts of policies and changes. Also, while sex and gender are different, many data sets, laws, court decisions, and media accounts use the terms interchangeably. For consistency, we will use the terminology found in the source material and government data.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idm10673120">按种族与性别划分的收入差距</h2>
+</div><div class="col-en"><h2 id="fs-idm10673120">Earnings Gaps by Race and Gender</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>劳动力市场存在歧视的一个可能信号，是雇主向某一群体支付的工资低于另一群体。<a href="#CNX_Econ_C15_001">图 14.15</a> 展示了黑人工人平均工资占白人工人平均工资的比率，以及女性工人平均工资占男性工人平均工资的比率。经济学家<span class="term" data-en="francine blau">弗朗辛·布劳（Francine Blau）</span>和<span class="term" data-en="laurence kahn">劳伦斯·卡恩（Laurence Kahn）</span>的研究表明，男女收入差距在 20 世纪 70 年代变化不大，但自 20 世纪 80 年代以来逐步缩小。经济学家柯温·科菲·查尔斯（Kerwin Kofi Charles）与帕特里克·拜尔（Patrick Bayer）的详尽分析则显示，黑人与白人之间的收入差距在 20 世纪 70 年代有所收窄，但此后再度扩大，如今的差距几乎与近 70 年前一样悬殊。无论在性别维度还是种族维度上，收入差距都依然存在。</p>
+</div><div class="col-en"><p>A possible signal of labor market discrimination is when an employer pays one group less than another. <a href="#CNX_Econ_C15_001">Figure 14.15</a> shows the average wage of Black workers as a ratio of the average wage of White workers and the average wage of female workers as a ratio of the average wage of male workers. Research by the economists <span class="term" data-en="francine blau">Francine Blau</span> and <span class="term" data-en="laurence kahn">Laurence Kahn</span> shows that the gap between the earnings of women and men did not move much in the 1970s, but has declined since the 1980s. Detailed analysis by economists Kerwin Kofi Charles and Patrick Bayer show that the gap between the earnings of Black and White people diminished in the 1970s, but grew again so that current differences are as wide as they were nearly 70 years ago. In both gender and race, an earnings gap remains.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><figure id="CNX_Econ_C15_001"><img src="media/CNX_Econ3e_C15_001.jpg" class="figure-img" loading="lazy" alt="该折线图展示了黑人与白人工人平均工资之比以及女性与男性工人平均工资之比。横轴为 1970 年至 2020 年，以 10 年为间隔；纵轴为工资比率的百分比。代表黑人与白人工资之比的实线虽有波动，但大体徘徊在 75% 附近，并于 20 世纪 90 年代末达到峰值；代表女性与男性工资之比的虚线在 1970 年约为 60%，70 年代初略有下降，此后总体呈上升趋势，2010 年后升至约 80%。"><figcaption><strong>图 14.15 按性别与种族划分的工资比率</strong> 黑人工人与白人工人的工资比率在 20 世纪 60 年代末及整个 70 年代大幅上升，90 年代一度突破 80% 的峰值，随后曲折回落至 70% 出头。女性工人与男性工人的工资比率在整个 70 年代几无变化。无论在哪种情形下，黑人与白人工人之间以及女性与男性工人之间的平均工资差距都依然存在。（数据来源：美国劳工部劳工统计局）</figcaption><div class="figure-legend"><strong>图内标注对照：</strong>横轴 Year（年份，1970 至 2020 年）；纵轴 Percentage（平均工资比率，%）；实线 Black to white（黑人与白人工资之比）；虚线 Female to male（女性与男性工资之比）。</div></figure>
+</div><div class="col-en"><figure id="CNX_Econ_C15_001"><img src="media/CNX_Econ3e_C15_001.jpg" class="figure-img" loading="lazy" alt="The graph shows the ratios of Black to White workers and female to male workers. The x-axis contains the years, starting at 1970 and extending to 2020, in increments of 10 years. The y-axis is the percentage of the ratio, as explained in the paragraph preceding the graph. The solid line representing the ratio of Black workers to White workers is jagged but generally remains in the 75% range, with a peak in the late 1990's. The dashed line representing the female to male ratio begins at about 60% in 1970, goes down a bit in the early 1970's, but generally proceeds in the upward direction throughout the timeline; it ends at about 80% after 2010."><figcaption><strong>Figure 14.15 Wage Ratios by Sex and Race</strong> The ratio of wages for Black workers to White workers rose substantially in the late 1960s and through the 1970s. The 1990s saw a peak above 80% followed by a bumpy decline to the low 70s. The ratio of wages for female to male workers changed little through the 1970s. In both cases, a gap remains between the average wages of Black and White workers and between the average wages of female and male workers. Source: U.S. Department of Labor, Bureau of Labor Statistics.</figcaption></figure>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>平均工资之间存在差距本身并不足以证明劳动力市场发生了歧视。我们必须对涉及的各方（雇员）比较相同的生产率特征。劳动力市场中的性别歧视，是指雇主在劳动者拥有同等受教育程度、工作经验和专业能力的情况下，仍向某一特定性别支付更低薪酬（参见下文关于沃尔玛性别歧视案的「概念辨析」专栏）。同样，劳动力市场中的种族歧视，是指雇主在少数族裔雇员与多数族裔同事拥有同等受教育程度、工作经验和专业能力的情况下，仍向少数族裔雇员支付更低薪酬。要打赢性别歧视官司，雇员必须证明雇主向自己支付的薪酬低于从事相似工作、具有相近学历和相近专业能力的异性同事。同样，以种族歧视为由提起诉讼的原告，也必须证明雇主向自己支付的薪酬低于从事相似工作、具有相近学历和相近专业能力的其他种族同事。</p>
+</div><div class="col-en"><p>An earnings gap between average wages, in and of itself, does not prove that discrimination is occurring in the labor market. We need to apply the same productivity characteristics to all parties (employees) involved. Gender discrimination in the labor market occurs when employers pay people of a specific gender less despite those people having comparable levels of education, experience, and expertise. (Read the Clear It Up about the sex-discrimination suit brought against Walmart.) Similarly, racial discrimination in the labor market exists when employers pay racially diverse employees less than their coworkers of the majority race despite having comparable levels of education, experience, and expertise. To bring a successful gender discrimination lawsuit, an employee must prove the employer is paying them less than an employee of a different gender who holds a similar job, with similar educational attainment, and with similar expertise. Likewise, someone who wants to sue on the grounds of racial discrimination must prove that the employer pays them less than an employee of another race who holds a similar job, with similar educational attainment, and with similar expertise.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>FRED 数据库提供了<a href="https://openstax.org/l/33501">按年龄、性别与种族/族裔划分的收入数据</a>。</p>
+</div><div class="col-en"><p>The FRED database includes earnings data at <a href="https://openstax.org/l/33501">earnings by age, gender and race/ethnicity</a>.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>如前所述、下文也将进一步说明，并非每一例工资差距或就业不平等都源自个别雇主公然的歧视行为。教育资源不均或居住隔离等深层次的社会性问题，同样会导致收入差距并限制经济流动性；而这些更广泛的社会问题通常更多地影响到少数族裔群体和（或）历史上在权力岗位中代表性不足的群体。下文将详细介绍其研究的经济学家小威廉·A. 达里蒂（William A. Darity Jr.）指出，雇主个体的种族偏见依然存在，但如今多以“隐蔽而微妙的形式”表现出来。</p>
+
+</div><div class="col-en"><p>As stated previously and as we will see below, not every instance of a wage gap or employment inequity is a product of overt discrimination on the part of individual employers. Significant overall issues in societies, such as inequitable education or housing segregation, can lead to earning gaps and limitations on economic mobility. However, these wider issues usually affect people from minority populations and/or those who have been historically underrepresented in positions of power. Economist William A. Darity Jr., whose work is discussed in more detail below, indicates that individualized employer racism still exists, but it is largely practiced in "covert and subtle forms."</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-clear-it-up" data-callout="clear-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◈</span>概念辨析</span><span class="callout-title">针对沃尔玛的性别歧视案是怎么回事？</span></div><div class="callout-body">
+<p>在美国历史上规模最大的性别歧视集体诉讼之一中，120 万名沃尔玛（Walmart）女性员工起诉该公司在薪酬和晋升方面存在歧视。2011 年，美国最高法院驳回了该案，理由是原告群体过于庞大、差异过大，不宜作为单一集体诉讼审理。代表这些女性的律师随后调整策略，改为分拆成规模较小的群体提起诉讼。女性员工面临的部分困难在于，法院认为薪酬与晋升决定是由各地门店经理作出的，未必代表全公司统一政策。因此，得克萨斯州的沃尔玛女员工主张，她们的新诉讼针对的是“由区域经理和门店经理构成的特定管理层群体”，指控这些管理者在薪酬和晋升决策中存在偏见。然而，2013 年，一家联邦地区法院又驳回了加利福尼亚州一起针对该公司的较小规模集体诉讼。</p>
+<p>在另一桩劳资纠纷中，沃尔玛于 2013 年再度登上新闻头条：美国国家劳资关系委员会裁定沃尔玛非法处罚并解雇参与劳工抗议和罢工的员工。此外，沃尔玛还向肯塔基州因性别原因被拒聘的女性支付了 1,170 万美元的补发工资与赔偿金。2020 年，美国平等就业机会委员会（EEOC）又对沃尔玛提起基于性别的招聘歧视诉讼，指控沃尔玛在全国范围内的食品配送中心将一项体能测试（简称 PAT）作为应聘配货员的必要条件，而该测试不成比例地将女性应聘者排除在食品配货员岗位之外。2020 年 9 月，沃尔玛与 EEOC 达成和解协议，要求沃尔玛停止在招聘食品配送中心配货员时使用一切体能测试；协议同时要求沃尔玛向和解基金支付 2,000 万美元，以赔偿全美因该测试而失去食品配货员岗位的女性的工资损失。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-clear-it-up" data-callout="clear-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◈</span>Clear It Up</span><span class="callout-title">What was the sex-discrimination case against Walmart?</span></div><div class="callout-body">
+<p>In one of the largest class-action sex-discrimination cases in U.S. history, 1.2 million female employees of Walmart claimed that the company engaged in wage and promotion discrimination. In 2011, the Supreme Court threw out the case on the grounds that the group was too large and too diverse to consider the case a class action suit. Lawyers for the women regrouped and were subsequently suing in smaller groups. Part of the difficulty for the female employees is that the court said that local managers made pay and promotion decisions that were not necessarily the company's policies as a whole. Consequently, female Walmart employees in Texas argued that their new suit would challenge the management of a “discrete group of regional district and store managers.” They claimed that these managers made biased pay and promotion decisions. However, in 2013, a federal district court rejected a smaller California class action suit against the company.</p>
+<p>On other issues, Walmart made the news again in 2013 when the National Labor Relations Board found Walmart guilty of illegally penalizing and firing workers who took part in labor protests and strikes. Walmart paid $11.7 million in back wages and compensation damages to women in Kentucky who were denied jobs due to their sex. And in 2020, a sex-based hiring discrimination lawsuit was filed by the U.S. Equal Employ­ment Opportunity Commission (EEOC), in which the EEOC alleged that Walmart conducted a physical ability test (known as the PAT) as a requirement for applicants to be hired as order fillers at Walmart’s grocery distribution centers nationwide, and that the PAT disproportionately excluded female applicants from jobs as grocery order fillers. In September 2020, Walmart and the EEOC agreed to a consent decree, which requires Walmart to cease all physical ability testing that had been used for purposes of hiring grocery distribution center order fillers. The decree also required Walmart to pay $20 million into a settlement fund to pay lost wages to women across the country who were denied grocery order filler positions because of the testing.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idm80824176">探究男女收入差距</h2>
+</div><div class="col-en"><h2 id="fs-idm80824176">Investigating the Female/Male Earnings Gap</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>随着法律与社会文化的变迁，女性在 20 世纪中后期开始大举进入有偿劳动力市场。截至 2022 年 2 月，20 岁及以上女性中有 56.0% 处于就业状态，同期 20 岁及以上男性中这一比例为 67.6%。此外，在步入职场的同时，女性的受教育水平也节节攀升。1971 年，大学本科学位中有 44% 授予女性；而到 2018—2019 学年，女性获得了 57% 的学士学位。1970 年，女性仅获得法学院学位的 5.4% 和医学院学位的 8.4%；而到 2017 年，女性获得的法学学位占比已略超 50%，到 2019 年，女性获得的医学学位占比也达到 48%。如今，在法学院和医学院的在校生中，女性人数均已略多于男性。受教育程度和工作经验的持续提升，使男女工资差距随时间推移逐步缩小。不过，人们依然担忧女性在大型企业高层职位和美国国会中的占比仍然偏低。</p>
+</div><div class="col-en"><p>As a result of changes in law and culture, women began to enter the paid workforce in substantial numbers in the mid- to late-twentieth century. As of February 2022, 56.0% of women aged 20 and over held jobs, while 67.6% of men aged 20 and over did. Moreover, along with entering the workforce, women began to ratchet up their education levels. In 1971, 44% of undergraduate college degrees went to women. As of the 2018–19 academic year, women earned 57% of bachelor’s degrees. In 1970, women received 5.4% of the degrees from law schools and 8.4% of the degrees from medical schools. By 2017, women were receiving just over 50% of the law degrees, and by 2019, 48% of the medical degrees. There are now slightly more women than men in both law schools and medical schools. These gains in education and experience have reduced the female/male wage gap over time. However, concerns remain about the extent to which women have not yet assumed a substantial share of the positions at the top of the largest companies or in the U.S. Congress.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>某些因素会拉低女性的平均工资。女性往往承担着不成比例的家庭责任：与父亲相比，年幼孩子的母亲更有可能暂时退出劳动力市场数年，或者缩短工作时间。因此，30 多岁和 40 多岁的女性平均而言在工作经验上往往少于同龄男性。在美国，未生育女性在受教育程度和工作经验与男性相当时，薪酬水平通常与男性相近；然而，有家庭和子女的女性薪酬通常比受教育程度与工作经验相似的其他女性低 7%—14%。与此同时，已婚男性的收入却比受教育程度和工作经验相近的单身男性高出 10%—15%。这种现象或惯例常被称为“母职惩罚”（motherhood penalty）与“父职红利”（fatherhood bonus）。</p>
+</div><div class="col-en"><p>There are factors that can lower women’s average wages. Women are likely to bear a disproportionately large share of household responsibilities. A mother of young children is more likely to drop out of the labor force for several years or work on a reduced schedule than is the father. As a result, women in their 30s and 40s are likely, on average, to have less job experience than men. In the United States, childless women with the same education and experience levels as men are typically paid comparably. However, women with families and children are typically paid about 7% to 14% less than other women of similar education and work experience. Meanwhile, married men earn about 10% to 15% more than single men with comparable education and work experience. This circumstance or practice is often referred to as the "motherhood penalty" and the "fatherhood bonus."</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>性别薪酬差距的另一层面与无偿劳动有关，例如家务劳动、照料子女与其他家庭成员以及烹饪。研究发现，无论在全球范围内还是在美国国内，女性承担的无偿劳动都远多于男性；即便是全职工作和（或）贡献了家庭大部分收入的女性，其承担的家务等无偿劳动仍多于同一家庭中的男性。</p>
+</div><div class="col-en"><p>Another aspect of the gender pay gap relates to work that isn’t actually paid, such as household chores, caring for children and other family members, and cooking. Studies have found that globally and within the United States, women undertake far more of this work than do men; even women who work full time and/or bring in the majority of family income take on more of this unpaid work than the men in their households.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>经济学家从多个维度研究基于生理性别与社会性别的收入差距，往往揭示出令人意想不到的成因与后果。例如，经济学家杰西卡·潘（Jessica Pan）、乔纳森·古尔扬（Jonathan Guryan）和柯温·科菲·查尔斯分析了数十年的社会学与就业数据后发现，女性出生所在美国州的性别歧视程度，能够显著预测其一生的收入水平，即便她成年后搬离了出生地亦是如此——换言之，出生在性别歧视观念更浓厚州的女性，无论日后定居何处，其收入都更低。另一些经济学家则发现，1950—2000 年间，随着女性在职场中的占比上升，女性从业比例提高的职业相对于男性主导的职业出现了工资下滑，这一现象常被称为“职业贬值”（devaluation）。这些研究及相关探索的价值在于帮助我们更深入地理解收入差距的根源，从而促使劳动者、雇主与政府采取切实措施加以应对。</p>
+
+</div><div class="col-en"><p>Economists study many aspects of sex- and gender-based earnings gaps, often revealing unexpected causes and impacts. For example, economists Jessica Pan, Jonathan Guryan, and Kerwin Kofi Charles analyzed decades of sociological and employment data and uncovered that the amount of sexism in the U.S. state where a woman was born is an indicator of the woman's earnings throughout her life, even if she moves away from her home state. In other words, women born in states with more pronounced sexist attitudes earn less, no matter where they live later on. Other economists showed that from 1950–2000, as women's representation increased in the workforce, jobs that became occupied by women experienced wage reductions relative to jobs being done by men—an outcome often referred to as "devaluation." The value of this research and similar investigations comes from the deeper understanding of the origins of the earnings gap, so that workers, employers, and governments can take steps to address them.</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-link-it-up" data-callout="link-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">↗</span>延伸阅读</span></div><div class="callout-body">
+<p>访问此<a href="https://openstax.org/l/numberswomen">网站</a>，了解更多关于女性在企业高管职位和美国国会中人数长期偏低的现状。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-link-it-up" data-callout="link-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">↗</span>Link It Up</span></div><div class="callout-body">
+<p>Visit this <a href="https://openstax.org/l/numberswomen">website</a> to read more about the persistently low numbers of women in executive roles in business and in the U.S. Congress.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idm8422512">探究与种族和族裔相关的收入差距</h2>
+</div><div class="col-en"><h2 id="fs-idm8422512">Investigating the Earnings Gap Related to Race and Ethnicity</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>在 20 世纪的大部分时间里，黑人在劳动力市场上遭受了公然的歧视。直到<span class="term" data-en="civil rights act of 1964">《1964 年民权法案》（Civil Rights Act of 1964）</span>颁布之前，美国许多州拒绝雇佣黑人工人竟然都是合法的，无论该工人具备怎样的资历或经验。不仅如此，黑人还常常被剥夺受教育机会，这进而意味着他们在许多岗位上缺乏相应资质。至少有一项经济学研究表明，1964 年的这项法案在一定程度上促成了 20 世纪 60 年代末至 70 年代黑人与白人收入差距的收窄。例如，据美国劳工统计局统计，黑人男性工人与白人男性工人的总收入之比从 1964 年的 62% 上升至 2013 年的 75.3%。</p>
+</div><div class="col-en"><p>Black people experienced blatant labor market discrimination during much of the twentieth century. Until the passage of the <span class="term" data-en="civil rights act of 1964">Civil Rights Act of 1964</span>, it was legal in many states to refuse to hire a Black worker, regardless of the credentials or experience of that worker. Moreover, Black people were often denied access to educational opportunities, which in turn meant that they had lower levels of qualifications for many jobs. At least one economic study has shown that the 1964 law is partially responsible for the narrowing of the gap in Black–White earnings in the late 1960s and into the 1970s. For example, the ratio of total earnings of Black male workers to White male workers rose from 62% in 1964 to 75.3% in 2013, according to the Bureau of Labor Statistics.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>然而，过去半个世纪以来，黑人与白人之间收入差距的缩小幅度远不及男女收入差距。残存的种族差距似乎既与受教育水平的持续差异有关，也与歧视的存在密不可分。<a href="#Table_15_06">表 14.12</a> 显示，完成四年制大学本科学历的黑人比例仍然大幅低于白人。根据美国人口普查局的数据，白人与黑人的受教育程度均高于西班牙裔，而低于亚裔。黑人工人平均受教育程度较低无疑可以解释部分收入差距；事实上，受教育程度与工作经验相同的黑人女性与白人女性平均薪酬大体相当。一项研究指出，白人与黑人大学毕业生刚步入职场时起薪相同，但随着时间推移，种族工资差距逐渐拉大，这一结果提示可能存在持续性的歧视。另一些研究者开展了一项实地实验：他们使用通常与黑人/非裔美国人相关的姓名或通常与白人相关的姓名，分别投递虚构简历应聘招聘广告上的职位，结果发现带有白人常见姓名的简历收到的面试回电率高出 50%。这表明就业机会中存在歧视。此外，如下文的「概念辨析」专栏所解释，还有证据表明住房市场歧视与就业歧视彼此相连。</p>
+</div><div class="col-en"><p>However, the earnings gap between Black and White workers has not changed as much as the earnings gap between men and women has in the last half century. The remaining racial gap seems related both to continuing differences in education levels and to the presence of discrimination. <a href="#Table_15_06">Table 14.12</a> shows that the percentage of Black people who complete a four-year college degree remains substantially lower than the percentage of White people who complete college. According to the U.S. Census, both White and Black people have higher levels of educational attainment than Hispanic people and lower levels than Asian people. The lower average levels of education for Black workers surely explain part of the earnings gap. In fact, Black women who have the same levels of education and experience as White women receive, on average, about the same level of pay. One study shows that White and Black college graduates have identical salaries immediately after college; however, the racial wage gap widens over time, an outcome that suggests the possibility of continuing discrimination. Other researchers conducted a field experiment by responding to job advertisements with fictitious resumes using names that were either commonly associated with Black/African American people or names commonly associated with White people; they found that the White-associated names received 50 percent more callbacks for interviews. This is suggestive of discrimination in job opportunities. Further, as the following Clear It Up feature explains, there is evidence to support that discrimination in the housing market is connected to employment discrimination.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><div class="table-scroll"><table id="Table_15_06">
+<caption><strong>表 14.12</strong> 2019 年美国 18 岁及以上人口按种族与族裔划分的受教育程度（数据来源：https://www.census.gov/content/census/en/data/tables/2019/demo/educational-attainment/cps-detailed-tables.html）</caption>
+<thead>
+<tr><th></th><th>白人</th><th>西班牙裔</th><th>黑人</th><th>亚裔</th></tr>
+</thead>
+<tbody>
+<tr><td>完成四年制高中及以上学历</td><td>93.8%</td><td>73.0%</td><td>87.2%</td><td>91.0%</td></tr>
+<tr><td>完成四年制大学及以上学历</td><td>37.6%</td><td>16.8%</td><td>23.7%</td><td>54.7%</td></tr>
+</tbody>
+</table></div>
+
+</div><div class="col-en"><div class="table-scroll"><table id="Table_15_06">
+<caption><strong>Table 14.12 Educational Attainment by Race and Ethnicity for Individuals Aged 18 and Above in 2019</strong> (Source: https://www.census.gov/content/census/en/data/tables/2019/demo/educational-attainment/cps-detailed-tables.html)</caption>
+<thead>
+<tr><th></th><th>White</th><th>Hispanic</th><th>Black</th><th>Asian</th></tr>
+</thead>
+<tbody>
+<tr><td>Completed four years of high school or more</td><td>93.8%</td><td>73.0%</td><td>87.2%</td><td>91.0%</td></tr>
+<tr><td>Completed four years of college or more</td><td>37.6%</td><td>16.8%</td><td>23.7%</td><td>54.7%</td></tr>
+</tbody>
+</table></div>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-clear-it-up" data-callout="clear-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◈</span>概念辨析</span><span class="callout-title">住房市场歧视与就业歧视有何关联？</span></div><div class="callout-body">
+<p>美国住房与城市发展部（HUD）的一项研究发现，房产经纪人向黑人购房者展示的房源比向白人购房者少 18%，向亚裔购房者展示的房源少 19%。此外，西班牙裔群体在租房时遭受更多歧视，面临比白人租客更严格的信用审查。在美国住房与城市发展部与非营利机构城市研究所（Urban Institute）于 2012 年联合开展的一项研究中，就广告招租房源联系中介的西班牙裔测试者获得的可租房源信息比白人租客少 12%，实际获安排看房的房源少 7%。这项耗资 900 万美元、覆盖 28 个大都市区的研究得出结论：赤裸裸的“拒之门外”式歧视正在减少，但残存的歧视形式更加隐蔽、更难察觉，也因此更难矫正。据《芝加哥论坛报》报道，2009—2014 年担任住房与城市发展部部长的肖恩·多诺万（Shaun Donovan）向记者表示：“仅仅因为歧视采取了隐蔽形式，并不意味着它的危害有所减轻。你可能因此无法搬进拥有优质学校的社区。”</p>
+<p>这些做法被视为<span class="term" data-en="redlining">红线歧视（redlining）</span>的延续——即基于种族或其他因素，故意且带有歧视性地拒绝提供服务或产品。历史上，银行及其他贷款机构曾广泛实行红线歧视，拒绝向居住在被划定为投资“高风险”社区的少数族裔居民发放抵押贷款或其他贷款，即便这些贷款机构会向经济状况相似的白人放贷。红线歧视至今仍留有深远影响，表现为某些社区或城市内部在教育与金融机会上的显著鸿沟。</p>
+<p>黑人工人受教育水平较低本身也可能是歧视造成的后果——尽管这属于进入劳动力市场之前的“前劳动力市场歧视”，而非雇主在劳动力市场上的直接歧视。例如，如果红线歧视及其他住房市场歧视迫使黑人家庭聚居在特定社区，而这些区域的学校资源匮乏，那么当地儿童的受教育程度就会持续落后于白人同龄人，进而难以获得要求更高学历的高薪工作。另一个需要考虑的因素是，在过去黑人实际上被排斥在许多高薪职业之外的年代，接受更多教育在当时看来可能并不划算，因为学历无法带来应有的回报。尽管政府已在法律上废除了歧视性用工惯例，但长期形成的结构与制度惯性需要漫长时间才能彻底根除。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-clear-it-up" data-callout="clear-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◈</span>Clear It Up</span><span class="callout-title">How is discrimination in the housing market connected to employment discrimination?</span></div><div class="callout-body">
+<p>A recent study by the Housing and Urban Development (HUD) department found that realtors showed Black homebuyers 18 percent fewer homes compared to White homebuyers. Realtors showed Asian homebuyers 19 percent fewer properties. Additionally, Hispanic people experience more discrimination in renting apartments and undergo stiffer credit checks than White renters. In a 2012 study by the U.S. Department of Housing and Urban Development and the nonprofit Urban Institute, Hispanic testers who contacted agents about advertised rental units received information about 12 percent fewer units available and were shown seven percent fewer units than White renters. The $9 million study, based on research in 28 metropolitan areas, concluded that blatant “door slamming” forms of discrimination are on the decline but that the discrimination that does exist is harder to detect, and as a result, more difficult to remedy. According to the <em>Chicago Tribune</em>, HUD Secretary Shaun Donovan, who served in his role from 2009-2014, told reporters, “Just because it’s taken on a hidden form doesn’t make it any less harmful. You might not be able to move into that community with the good schools.”</p>
+<p>These practices are viewed as a continuation of <span class="term" data-en="redlining">redlining</span>, which is the intentional and discriminatory withholding of services or products based on race or other factors. Redlining was practiced extensively by banks and other lenders who refused to issue mortgages or other loans to people from racial or ethnic minorities living in neighborhoods that were deemed "hazardous" to investment, even though the same lenders would issue loans to White people with similar economic status. Redlining has lasting effects today, demonstrated by significant divides in educational and financial opportunity in certain neighborhoods or cities.</p>
+<p>The lower levels of education for Black workers can also be a result of discrimination—although it may be pre-labor market discrimination, rather than direct discrimination by employers in the labor market. For example, if redlining and other discrimination in housing markets causes Black families to live clustered together in certain neighborhoods and those areas have under-resourced schools, then those children will continue to have lower educational attainment then their White counterparts and, consequently, not be able to obtain the higher paying jobs that require higher levels of education. Another element to consider is that in the past, when Black people were effectively barred from many high-paying jobs, obtaining additional education could have seemed not to be worth the investment, because the educational degrees would not pay off. While the government has legally abolished discriminatory labor practices, structures and systems take a very long time to eradicate.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idp20752896">竞争市场与歧视</h2>
+</div><div class="col-en"><h2 id="fs-idp20752896">Competitive Markets and Discrimination</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>1992 年诺贝尔经济学奖得主<span class="term" data-en="gary becker">加里·贝克尔（Gary Becker）</span>（1930—2014）是最早运用经济学工具分析歧视问题的学者之一。贝克尔指出，尽管竞争市场可能容许某些雇主实施歧视，但它同时也会为追逐利润的企业提供不实施歧视的激励。面对这些激励，贝克尔进一步探讨了歧视为何依然长期存在。</p>
+</div><div class="col-en"><p><span class="term" data-en="gary becker">Gary Becker</span> (1930–2014), who won the Nobel Prize in economics in 1992, was one of the first to analyze discrimination in economic terms. Becker pointed out that while competitive markets can allow some employers to practice discrimination, it can also provide profit-seeking firms with incentives not to discriminate. Given these incentives, Becker explored the question of why discrimination persists.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>如果一家企业位于少数族裔人口众多的地区却拒绝向少数族裔出售商品，它就会损害自身利润。如果一些心怀偏见的雇主拒绝按生产率向女性和（或）少数族裔支付工资，其他追逐利润的雇主便可以趁机雇佣这些工人。在<span class="term" data-en="competitive market">竞争市场（competitive market）</span>中，只要企业主更在意钞票的颜色而非皮肤的颜色，他们就有动力严格依据经济因素作出采购、销售、雇佣与晋升决策。</p>
+</div><div class="col-en"><p>If a business is located in an area with a large minority population and refuses to sell to minorities, it will cut into its own profits. If some businesses run by bigoted employers refuse to pay women and/or minorities a wage based on their productivity, then other profit-seeking employers can hire these workers. In a <span class="term" data-en="competitive market">competitive market</span>, if the business owners care more about the color of money than about the color of skin, they will have an incentive to make buying, selling, hiring, and promotion decisions strictly based on economic factors.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>切莫低估市场为受压迫群体提供一定程度自由的力量。在许多国家，像犹太人和海外华人这样具有凝聚力的少数群体，尽管面临法律和社会层面的歧视，仍通过经济活动为自己开拓了生存与发展空间。包括赴美移民在内的众多移民，正是借助经济自由开创了新生活。然而，历史也告诉我们，单靠市场力量不太可能彻底消除歧视。毕竟，从 1865 年废除奴隶制的美国宪法第十三修正案获批，到《1964 年民权法案》颁布，这整整一个世纪里，以市场为导向的美国经济中针对非裔美国人的歧视依然顽固存在，此后也仍未绝迹。</p>
+</div><div class="col-en"><p>Do not underestimate the power of markets to offer at least a degree of freedom to oppressed groups. In many countries, cohesive minority population groups like Jewish people and emigrant Chinese people have managed to carve out a space for themselves through their economic activities, despite legal and social discrimination against them. Many immigrants, including those who come to the United States, have taken advantage of economic freedom to make new lives for themselves. However, history teaches that market forces alone are unlikely to eliminate discrimination. After all, discrimination against African Americans persisted in the market-oriented U.S. economy during the century between the ratification of the 13th Amendment, which abolished slavery in 1865, and the passage of the Civil Rights Act of 1964—and has continued since then, too.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>为什么歧视会在竞争市场中持续存在？加里·贝克尔试图解答这一问题。歧视冲动可能来自多个层面：管理者、雇员以及顾客。试想这样一位店主或经理：他本人并无偏见，但他的许多顾客却心怀偏见。如果这位经理一视同仁地对待所有群体，可能会赶走心怀偏见的顾客。在这种情况下，奉行反歧视政策反而可能减少企业利润。归根结底，企业身处社会之中，违背社会通行规范的企业往往要付出代价。</p>
+</div><div class="col-en"><p>Why does discrimination persist in competitive markets? Gary Becker sought to explain this persistence. Discriminatory impulses can emerge at a number of levels: among managers, among workers, and among customers. Consider the situation of a store owner or manager who is not personally prejudiced, but who has many customers who are prejudiced. If that manager treats all groups fairly, the manager may find it drives away prejudiced customers. In such a situation, a policy of nondiscrimination could reduce the firm’s profits. After all, a business firm is part of society, and a firm that does not follow the societal norms is likely to suffer.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>然而，正如经济学家小威廉·A. 达里蒂所指出的，面对大量无需与顾客直接接触的岗位，“偏见顾客”这一解释就站不住脚了。达里蒂考察了关于就业歧视持续存在的多种理论，包括基于群体归属的解释以及雇主对其他性别或种族求职者信息不足的解释。达里蒂还直接研究并解读了其他国家的歧视现象，例如印度锡克教男性与印度教男性之间的工资差异。达里蒂总结道，市场的竞争力量至今未能克服就业与工资歧视，单凭市场自身未来也不太可能终结此类歧视。</p>
+
+</div><div class="col-en"><p>As economist William A. Darity Jr. points out, however, the "prejudiced customer" rationale falls apart when considering the many jobs that have no customer contact. Darity examined several theories regarding the persistence of employment discrimination, including rationales regarding group membership and employers' lack of information about candidates of other genders or races. Darity also directly studies and interprets others' work on discrimination in other countries, such as wage disparities between Sikh and Hindu men in India. Darity concludes that the competitive forces of the market have not been enough to overcome employment and wage discrimination, and, on their own, are unlikely to end such discrimination in the future.</p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-link-it-up" data-callout="link-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">↗</span>延伸阅读</span></div><div class="callout-body">
+<p>阅读这篇<a href="https://openstax.org/l/censusincome">文章</a>，了解更多有关工资歧视的研究。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-link-it-up" data-callout="link-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">↗</span>Link It Up</span></div><div class="callout-body">
+<p>Read this <a href="https://openstax.org/l/censusincome">article</a> to learn more about wage discrimination.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idp1324592">减少歧视的公共政策</h2>
+</div><div class="col-en"><h2 id="fs-idp1324592">Public Policies to Reduce Discrimination</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>对抗劳动力市场歧视的公共政策第一步，是通过立法将其定为非法行为。例如，<span class="term" data-en="equal pay act of 1963">《1963 年同工同酬法案》（Equal Pay Act of 1963）</span>规定，雇主必须向从事同等工作的男女雇员支付同等薪酬；《1964 年民权法案》禁止基于种族、肤色、宗教、性别或原籍国的就业歧视；1967 年的<span class="term" data-en="age discrimination in employment act">《就业年龄歧视法》（Age Discrimination in Employment Act）</span>禁止在雇佣中基于年龄歧视 40 岁及以上的劳动者；<span class="term" data-en="civil rights act of 1991">《1991 年民权法案》（Civil Rights Act of 1991）</span>为故意就业歧视案件确立了金钱赔偿机制；1978 年的《反怀孕歧视法》旨在禁止在职场歧视计划怀孕、正在怀孕或产后复工的人员。不过，立法只是解决方案的一部分，因为相比个别心怀偏见的雇主所施加的歧视，更广泛的社会格局与制度结构所起的作用可能更为深远。</p>
+</div><div class="col-en"><p>A first public policy step against discrimination in the labor market is to make it illegal. For example, the <span class="term" data-en="equal pay act of 1963">Equal Pay Act of 1963</span> said that employers must pay men and women who do equal work the same. The Civil Rights Act of 1964 prohibits employment discrimination based on race, color, religion, sex, or national origin. The <span class="term" data-en="age discrimination in employment act">Age Discrimination in Employment Act</span> of 1967 prohibited discrimination on the basis of age against individuals who are 40 years of age or older. The <span class="term" data-en="civil rights act of 1991">Civil Rights Act of 1991</span> provides monetary damages in cases of intentional employment discrimination. The Pregnancy Discrimination Act of 1978 was aimed at prohibiting discrimination against people in the workplace who are planning pregnancy, are pregnant, or are returning after pregnancy. Passing a law, however, is only part of the answer, since discrimination by prejudiced employers may be less important than broader social patterns and systems.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>《1964 年民权法案》设立了一个重要的政府机构——平等就业机会委员会（EEOC），负责调查就业歧视并保护对雇主提出申诉的劳动者。此前曾在美国情报机构任职的经济学家菲利斯·安·华莱士（Phyllis Ann Wallace）被任命为该委员会技术研究主管。任职期间，她收集并整理了海量的公共和私营部门数据，并指导、带领经济学家及其他分析师开展调查研究。</p>
+</div><div class="col-en"><p>The 1964 Civil Rights Act created an important government organization, the Equal Employment Opportunity Commission, to investigate employment discrimination and protect workers who filed complaints against employers. Economist Phyllis Ann Wallace, who had previously worked for U.S. intelligence services, was appointed as the commission's chief of technical studies. In this role she collected and organized a massive amount of public and private sector data, as well as mentored and directed economists and other analysts in their investigations.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>这些反歧视法律确实缩小了性别工资差距。美国劳工部 2007 年的一项研究在对比受教育程度、工作经验和职业相近的男女薪酬后发现，性别工资差距已缩小至仅 5%。</p>
+</div><div class="col-en"><p>These laws against discrimination have reduced the gender wage gap. A 2007 Department of Labor study compared salaries of men and women who have similar educational achievement, work experience, and occupation and found that the gender wage gap is only 5%.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>至于黑人与白人之间（以及西班牙裔与白人之间）的收入差距，在美国当前历史阶段，缩小收入差距最有力的一项举措或许就是缩小受教育程度的差距。解决这一问题的部分途径在于设法提高学校教学质量——这本身便是一个极具争议的话题。此外，除非黑人与西班牙裔家庭及同辈群体进一步强化支持学业成就的文化氛围，否则教育差距恐怕也难以弥合。</p>
+</div><div class="col-en"><p>In the case of the earnings gap between Black people and White people (and also between Hispanic people and White people), probably the single largest step that could be taken at this point in U.S. history to close the earnings gap would be to reduce the gap in educational attainment. Part of the answer to this issue involves finding ways to improve the performance of schools, which is a highly controversial topic in itself. In addition, the education gap is unlikely to close unless Black and Hispanic families and peer groups strengthen their culture of support for educational attainment.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p><span class="term" data-en="affirmative action">平权行动（affirmative action）</span>是指政府或企业采取的主动举措，通过在招聘和晋升中给予少数群体特殊照顾，以弥补历史上存在的歧视。在较为温和、争议不大的形式下，平权行动意味着主动拓展渠道、面向更广泛的少数群体候选人开展招聘；而在更为激进、争议较大的形式下，平权行动则要求政府和企业必须雇佣特定数量或比例的少数群体员工。不过，美国最高法院已裁定多项州级平权行动法律违宪。如今，美国联邦政府仅对在歧视诉讼中败诉的联邦承包商实施平权行动政策，这类补救措施由联邦机构<span class="term" data-en="equal employment opportunity commission (eeoc)">美国平等就业机会委员会（EEOC）</span>负责执行。</p>
+</div><div class="col-en"><p><span class="term" data-en="affirmative action">Affirmative action</span> is the name given to active efforts by government or businesses that give special rights to minorities in hiring and promotion to make up for past discrimination. Affirmative action, in its limited and not especially controversial form, means making an effort to reach out to a broader range of minority candidates for jobs. In its more aggressive and controversial form, affirmative action required government and companies to hire a specific number or percentage of minority employees. However, the U.S. Supreme Court has ruled against state affirmative action laws. Today, the government applies affirmative action policies only to federal contractors who have lost a discrimination lawsuit. The federal <span class="term" data-en="equal employment opportunity commission (eeoc)">Equal Employment Opportunity Commission (EEOC)</span> enforces this type of redress.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idp107568160">日趋多元化的劳动力队伍</h2>
+</div><div class="col-en"><h2 id="fs-idp107568160">An Increasingly Diverse Workforce</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>美国人口与劳动力队伍的种族和族裔多样性正在不断增强。正如<a href="#CNX_Econ_C15_006">图 14.16</a> 所示，2012 年白人占美国总人口的 78%，而美国人口普查局预测，到 2060 年白人占美国总人口的比例将降至 69%；预测人士预计，西班牙裔美国公民的比例将大幅上升。此外，除了人口结构的预期变化外，20 世纪 70 年代和 80 年代进入职场的女性如今正沿着组织内部的晋升阶梯向上迈进，这也进一步提升了劳动力队伍的多元化程度。</p>
+</div><div class="col-en"><p>Racial and ethnic diversity is on the rise in the U.S. population and workforce. As <a href="#CNX_Econ_C15_006">Figure 14.16</a> shows, while the White Americans comprised 78% of the population in 2012, the U.S. Bureau of the Census projects that Whites will comprise 69% of the U.S. population by 2060. Forecasters predict that the proportion of U.S. citizens who are of Hispanic background to rise substantially. Moreover, in addition to expected changes in the population, workforce diversity is increasing as the women who entered the workforce in the 1970s and 1980s are now moving up the promotion ladders within their organizations.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><figure id="CNX_Econ_C15_006"><img src="media/CNX_Econ3e_C15_006.jpg" class="figure-img" loading="lazy" alt="该柱状图展示了 2020 年至 2060 年美国各族裔占总人口比例的预测变化。纵轴为占美国总人口的百分比，横轴列出各族裔：黑人（12.4% 升至 15.0%）、亚裔（6.0% 升至 9.1%）、夏威夷原住民及太平洋岛民 NHPI（0.2% 升至 0.3%）、美洲印第安人及阿拉斯加原住民 AIAN（1.1% 升至 1.4%）、两个及以上族裔（10.2% 降至 6.2%）、非西班牙裔白人（57.8% 降至 44.3%）以及西班牙裔（18.7% 升至 27.5%）。"><figcaption><strong>图 14.16 美国种族与族裔多样性的预测变化</strong> 本图展示了截至 2060 年美国人口族裔构成的预测变化。注：“NHPI”指夏威夷原住民及其他太平洋岛民；“AIAN”指美洲印第安人与阿拉斯加原住民。（数据来源：美国商务部）</figcaption><div class="figure-legend"><strong>图内标注对照：</strong>纵轴 Percent of Total U.S. Population（占美国总人口百分比，%）；横轴 Race（族裔），从左至右依次为 Black（黑人：12.4%→15.0%）、Asian（亚裔：6.0%→9.1%）、NHPI（夏威夷原住民及其他太平洋岛民：0.2%→0.3%）、AIAN（美洲印第安人与阿拉斯加原住民：1.1%→1.4%）、Two or more races（两个及以上族裔：10.2%→6.2%）、Non-Hispanic White（非西班牙裔白人：57.8%→44.3%）、Hispanic（西班牙裔：18.7%→27.5%）；图例蓝色柱为 2020 年、白色柱为 2060 年。[译注：正文引用的 78% 与 69% 系包含西班牙裔白人在内的 2012 年人口普查局预测口径，而本图展示的是 2020 年至 2060 年非西班牙裔白人（57.8% 至 44.3%）等细分口径预测。]</div></figure>
+</div><div class="col-en"><figure id="CNX_Econ_C15_006"><img src="media/CNX_Econ3e_C15_006.jpg" class="figure-img" loading="lazy" alt="This is a bar graph illustrating how the populations of various ethnicities are predicted to change from 2020 to 2060. The y-axis measures the percent of the total U.S. population, and the x-axis has bars representing the ethnic groups: Black, Asian, Native Hawaiian Pacific Islander (N H P I), American Indians and Alaskan Natives (A I A N), Two or More Races, Non-Hispanic Whites, and Hispanic. The percentage of Non-Hispanic Whites is expected to drop from 57.8% to 44.3%. The number of Black people is expected to increase from 12.4% to 15%. The number of Asian people is expected to rise from 6% to 9.1%. The number of N H P I people is expected to rise from 0.2% to 0.3%. The number of A I A N people is expected to rise from 1.1% to 1.4%. Additionally, the number of people who identify with two or more races is expected to decrease from 10.2% to 6.2%. The number of Hispanic people is expected to rise from 18.7% to 27.5%."><figcaption><strong>Figure 14.16 Projected Changes in America’s Racial and Ethnic Diversity</strong> This figure shows projected changes in the ethnic makeup of the U.S. population by 2060. Note that “NHPI” stands for Native Hawaiian and Other Pacific Islander. “AIAN” stands for American Indian and Alaska Native. Source: US Department of Commerce</figcaption></figure>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>展望未来，乐观者认为，少数群体劳动者占比的不断上升将打破残余的歧视壁垒；随着越来越多来自传统弱势群体的劳动者获得充分发挥自身潜力的机会，整个经济都将从中受益。悲观者则担忧，不同性别之间、不同族裔群体之间的社会紧张关系可能加剧，从而拉低劳动生产率。反歧视政策的理想目标，正是帮助社会朝着更为乐观的前景迈进。</p>
+</div><div class="col-en"><p>Regarding the future, optimists argue that the growing proportions of minority workers will break down remaining discriminatory barriers. The economy will benefit as an increasing proportion of workers from traditionally disadvantaged groups have a greater opportunity to fulfill their potential. Pessimists worry that the social tensions between different genders and between ethnic groups will rise and that workers will be less productive as a result. Anti-discrimination policy, at its best, seeks to help society move toward the more optimistic outcome.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>FRED 数据库收录了有关外国出生与本土出生平民<a href="https://openstax.org/l/104">人口</a>和<a href="https://openstax.org/l/32442">劳动力</a>的数据。</p>
+</div><div class="col-en"><p>The FRED database includes data on foreign and native born civilian <a href="https://openstax.org/l/104">population</a> and <a href="https://openstax.org/l/32442">labor force</a>.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="summary">
+<h2 id="fs-idm337399888">核心概念与小结</h2>
+<p>当雇主向具有相同经济特征（如受教育程度、工作经验和技能）的劳动者因种族、性别、宗教、年龄或残障状况而支付不同薪酬时，劳动力市场歧视便发生了。在美国，女性工人的平均收入低于男性工人，黑人工人的平均收入低于白人工人。关于受教育程度和工作经验等因素的差异究竟能在多大程度上解释这些收入差距、以及歧视本身占比几何，学界仍存争议。自由市场虽然可能容许歧视发生，但销售额流失或高生产率工人流失的威胁也会促使企业不实施歧视。一系列公共政策可用于缩小男女之间或白人与其他种族/族裔群体之间的收入差距，包括立法要求同工同酬以及推动教育结果更加均等。</p>
+</section>
+</div><div class="col-en"><section class="summary">
+<h2 id="fs-idm337399888">Key Concepts and Summary</h2>
+<p>Discrimination occurs in a labor market when employers pay workers with the same economic characteristics, such as education, experience, and skill, are paid different amounts because of race, gender, religion, age, or disability status. In the United States, female workers on average earn less than male workers, and Black workers on average earn less than White workers. There is controversy over to which discrimination differences in factors like education and job experience can explain these earnings gaps. Free markets can allow discrimination to occur, but the threat of a loss of sales or a loss of productive workers can also create incentives for a firm not to discriminate. A range of public policies can be used to reduce earnings gaps between men and women or between White and other racial/ethnic groups: requiring equal pay for equal work, and attaining more equal educational outcomes.</p>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="self-check-questions">
+<h2 id="eip-236">自测题</h2>
+<div class="exercise" id="eip-874" data-num="27">
+<p><strong>27.</strong> <a href="#eip-idm1281877968">表 14.13</a> 列出了某买方垄断企业面临的劳动供给曲线信息，即各就业水平下所需支付的工资率。</p>
+<div class="table-scroll"><table id="eip-idm1281877968">
+<caption><strong>表 14.13</strong></caption>
+<tbody>
+<tr><td>劳动</td><td>工资</td></tr>
+<tr><td>1</td><td>1</td></tr>
+<tr><td>2</td><td>3</td></tr>
+<tr><td>3</td><td>5</td></tr>
+<tr><td>4</td><td>7</td></tr>
+<tr><td>5</td><td>8</td></tr>
+<tr><td>6</td><td>10</td></tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>(a)</strong> 该买方垄断企业在各就业水平下的劳动边际成本分别是多少？</li>
+<li><strong>(b)</strong> 如果每单位劳动的边际收益产品均为 13 美元，那么该企业利润最大化的就业水平与工资分别是多少？</li>
+</ol>
+<details class="solution" id="eip-idm422944672">
+<summary>参考答案</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> 劳动的边际成本是企业多雇佣一名工人所增加的成本。求劳动的边际成本时，需要用工资变动额除以劳动变动量。[译注：英文原书此处表述有误，劳动的边际成本应为“劳动总成本（工资 × 劳动人数）的变动额除以劳动变动量”，而非工资变动额除以劳动变动量。按表 14.13 计算，劳动人数为 1 至 6 时的劳动总成本依次为 1、6、15、28、40、60 美元，故对应的劳动边际成本（MC<sub>L</sub>）依次为 1、5、9、13、12、20 美元。]</li>
+<li><strong>(b)</strong> 由于买方垄断企业是劳动力市场中的唯一雇主，它可以开出任何它想给的工资。但只要雇佣人数超过一人，劳动的边际成本就会大于工资，因为多雇佣工人需要向新工人以及此前雇佣的所有工人一并支付更高工资。买方垄断企业将雇佣工人直至其劳动需求等于额外劳动的边际成本。[译注：当每单位劳动的边际收益产品恒为 13 美元时，劳动人数为 4 处恰有 MC<sub>L</sub> = MRP<sub>L</sub> = 13 美元（工资为 7 美元）；但需注意，因表 14.13 中第 5 位工人的工资仅由 7 美元升至 8 美元，使得第 5 位工人的 MC<sub>L</sub> = 40 − 28 = 12 美元仍低于 13 美元，若雇佣 5 人（工资 8 美元），企业总利润为 5 × 13 − 40 = 25 美元，略高于雇佣 4 人时的 24 美元。]</li>
+</ol>
+</div>
+</details>
+</div>
+<div class="exercise" id="eip-258" data-num="28">
+<p><strong>28.</strong> 请分别说明在以下各种情形中，市场力量如何能够激励企业减少歧视行为。</p>
+<ol>
+<li><strong>(a)</strong> 一家原本蓄意只为白人顾客服务的本地鲜花配送店注意到，当地许多居民都是黑人。</li>
+<li><strong>(b)</strong> 一条传统上只雇佣男性的装配线发现，自己越来越难以招到足够合格的工人。</li>
+<li><strong>(c)</strong> 一位历来严格只为异性伴侣提供服务的婚姻情感咨询师注意到，搬入该镇的 LGBTQ 群体人数大幅增加。</li>
+</ol>
+<details class="solution" id="fs-idm106410912">
+<summary>参考答案</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> 企业出于利润激励，有动力向所有人出售商品，无论其种族、族裔、宗教或性别如何。</li>
+<li><strong>(b)</strong> 需要招工以扩大生产的企业可能会发现，如果只从惯常的劳动力池（例如白人男性）中招聘，便会面临人手不足、无法扩张的困境。这类企业就有动力雇佣更多女性和少数群体。</li>
+<li><strong>(c)</strong> 压低员工薪酬的歧视性企业可能会发现，这些员工会离职跳槽到提供更高薪酬的其他雇主那里。这种市场压力会迫使歧视性企业改善其做法。[译注：英文原书此处参考答案沿用了旧版关于压低受歧视员工薪酬的解析；就本题（c）而言，市场力量同样通过利润激励发挥作用——咨询师若消除歧视、向 LGBTQ 伴侣开放服务，便可扩大客源并增加收入。]</li>
+</ol>
+</div>
+</details>
+</div>
+<div class="exercise" id="eip-525" data-num="29">
+<p><strong>29.</strong> 女性平均工资与男性平均工资之间的收入差距，是否能够证明劳动力市场存在歧视？为什么？</p>
+<details class="solution" id="fs-idm1557376">
+<summary>参考答案</summary>
+<div class="solution-body">
+<p>不能。平均收入差距本身无法证明存在歧视，因为它没有比较在同一岗位上、具有相同受教育程度、工作经验和生产率的男性与女性的工资。</p>
+</div>
+</details>
+</div>
+</section>
+</div><div class="col-en"><section class="self-check-questions">
+<h2 id="eip-236">Self-Check Questions</h2>
+<div class="exercise" id="eip-874" data-num="27">
+<p><strong>27.</strong> <a href="#eip-idm1281877968">Table 14.13</a> shows information from the supply curve for labor for a monopsonist, that is, the wage rate required at each level of employment.</p>
+<div class="table-scroll"><table id="eip-idm1281877968">
+<caption><strong>Table 14.13</strong></caption>
+<tbody>
+<tr><td>Labor</td><td>Wage</td></tr>
+<tr><td>1</td><td>1</td></tr>
+<tr><td>2</td><td>3</td></tr>
+<tr><td>3</td><td>5</td></tr>
+<tr><td>4</td><td>7</td></tr>
+<tr><td>5</td><td>8</td></tr>
+<tr><td>6</td><td>10</td></tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>(a)</strong> What is the monopsonist’s marginal cost of labor at each level of employment?</li>
+<li><strong>(b)</strong> If each unit of labor’s marginal revenue product is $13, what is the firm’s profit maximizing level of employment and wage?</li>
+</ol>
+<details class="solution" id="eip-idm422944672">
+<summary>Solution</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> The marginal cost of labor is the cost to the firm of hiring one more worker. To find the marginal cost of labor, one must divide the change in wage by the change in labor.</li>
+<li><strong>(b)</strong> Because the monopsonist is the sole employer in the labor market, it can offer any wage that it wishes. However, the marginal cost of labor will be greater than the wage for any number of workers more than one because hiring more than one worker requires paying a higher wage rate for both the new worker and all previous hires. A monopsony will hire workers up to the point where its demand for labor equals the marginal cost of additional labor.</li>
+</ol>
+</div>
+</details>
+</div>
+<div class="exercise" id="eip-258" data-num="28">
+<p><strong>28.</strong> Explain in each of the following situations how market forces might give a business an incentive to act in a less discriminatory fashion.</p>
+<ol>
+<li><strong>(a)</strong> A local flower delivery business that had intentionally served only White customers notices that many of the local residents are Black.</li>
+<li><strong>(b)</strong> An assembly line has traditionally only hired men, but it is having a hard time hiring sufficiently qualified workers.</li>
+<li><strong>(c)</strong> A relationship counselor who had a strict policy of only serving straight couples notes the significant increase of LGBTQ people moving into the town.</li>
+</ol>
+<details class="solution" id="fs-idm106410912">
+<summary>Solution</summary>
+<div class="solution-body">
+<ol>
+<li><strong>(a)</strong> Firms have a profit incentive to sell to everyone, regardless of race, ethnicity, religion, or gender.</li>
+<li><strong>(b)</strong> A business that needs to hire workers to expand may also find that if it draws only from its accustomed pool of workers—say, White men—it lacks the workers it needs to expand production. Such a business would have an incentive to hire more women and minorities.</li>
+<li><strong>(c)</strong> A discriminatory business that is underpaying its workers may find those workers leaving for jobs with another employer who offers better pay. This market pressure could cause the discriminatory business to behave better.</li>
+</ol>
+</div>
+</details>
+</div>
+<div class="exercise" id="eip-525" data-num="29">
+<p><strong>29.</strong> Does the earnings gap between the average wages of females and the average wages of males prove labor market discrimination? Why or why not?</p>
+<details class="solution" id="fs-idm1557376">
+<summary>Solution</summary>
+<div class="solution-body">
+<p>No. The earnings gap does not prove discrimination because it does not compare the wages of men and women in the same job who have the same amounts of education, experience, and productivity.</p>
+</div>
+</details>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="review-questions">
+<h2 id="fs-idm328961168">复习题</h2>
+<div class="exercise" id="fs-idm174355648" data-num="30">
+<p><strong>30.</strong> 描述近几十年来男女收入差距的演变趋势。</p>
+</div>
+<div class="exercise" id="fs-idm152498656" data-num="31">
+<p><strong>31.</strong> 描述近几十年来黑人与白人之间收入差距的演变趋势。</p>
+</div>
+<div class="exercise" id="fs-idm171751824" data-num="32">
+<p><strong>32.</strong> 男女平均收入之间、或白人与黑人平均收入之间存在差距，是否就能证明雇主在劳动力市场上实施了歧视？请简要说明。</p>
+</div>
+<div class="exercise" id="fs-idm71694480" data-num="33">
+<p><strong>33.</strong> 自由市场倾向于助长还是抑制歧视？请简要说明。</p>
+</div>
+<div class="exercise" id="fs-idm226096224" data-num="34">
+<p><strong>34.</strong> 哪些政策与反歧视法律配合使用，可能有助于缩小男女之间或白人与黑人劳动者之间的收入差距？</p>
+</div>
+<div class="exercise" id="fs-idm123930560" data-num="35">
+<p><strong>35.</strong> 描述平权行动在劳动力市场中的实施情况。</p>
+</div>
+</section>
+</div><div class="col-en"><section class="review-questions">
+<h2 id="fs-idm328961168">Review Questions</h2>
+<div class="exercise" id="fs-idm174355648" data-num="30">
+<p><strong>30.</strong> Describe how the earnings gap between men and women has evolved in recent decades.</p>
+</div>
+<div class="exercise" id="fs-idm152498656" data-num="31">
+<p><strong>31.</strong> Describe how the earnings gap between Black and White people has evolved in recent decades.</p>
+</div>
+<div class="exercise" id="fs-idm171751824" data-num="32">
+<p><strong>32.</strong> Does a gap between the average earnings of men and women, or between White and Black people, prove that employers are discriminating in the labor market? Explain briefly.</p>
+</div>
+<div class="exercise" id="fs-idm71694480" data-num="33">
+<p><strong>33.</strong> Will a free market tend to encourage or discourage discrimination? Explain briefly.</p>
+</div>
+<div class="exercise" id="fs-idm226096224" data-num="34">
+<p><strong>34.</strong> What policies, when used together with antidiscrimination laws, might help to reduce the earnings gap between men and women or between White and Black workers?</p>
+</div>
+<div class="exercise" id="fs-idm123930560" data-num="35">
+<p><strong>35.</strong> Describe how affirmative action is applied in the labor market.</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="critical-thinking">
+<h2 id="eip-621">批判性思考题</h2>
+<div class="exercise" id="fs-idm159833664" data-num="36">
+<p><strong>36.</strong> 既然歧视无利可图，为什么歧视依然持续存在？</p>
+</div>
+<div class="exercise" id="fs-idm234154784" data-num="37">
+<p><strong>37.</strong> 如果一家公司在过去曾歧视少数群体，今天是否应当要求它在招聘中优先考虑少数群体申请人？为什么？</p>
+</div>
+</section>
+</div><div class="col-en"><section class="critical-thinking">
+<h2 id="eip-621">Critical Thinking Questions</h2>
+<div class="exercise" id="fs-idm159833664" data-num="36">
+<p><strong>36.</strong> If it is not profitable to discriminate, why does discrimination persist?</p>
+</div>
+<div class="exercise" id="fs-idm234154784" data-num="37">
+<p><strong>37.</strong> If a company has discriminated against minorities in the past, should it be required to give priority to minority applicants today? Why or why not?</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="glossary">核心术语表</h2>
+</div><div class="col-en"><h2 id="glossary">Glossary</h2>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><dl>
+<dt data-en="affirmative action">平权行动（affirmative action）</dt>
+<dd>政府或企业采取的主动举措，通过在招聘、晋升或教育机会中给予少数群体特殊照顾，以弥补历史上存在的歧视。</dd>
+<dt data-en="discrimination">歧视（discrimination）</dt>
+<dd>仅基于种族、性别或宗教等因素而认定某些群体成员在某种程度上低人一等并据此采取的行为。</dd>
+</dl></div><div class="col-en"><dl>
+<dt data-en="affirmative action">affirmative action</dt>
+<dd>active efforts by government or businesses that give special rights to minorities in hiring, promotion, or access to education to make up for past discrimination</dd>
+<dt data-en="discrimination">discrimination</dt>
+<dd>actions based on the belief that members of a certain group or groups are in some way inferior solely because of a factor such as race, gender, or religion</dd>
+</dl></div></div></div><nav class="pager" aria-label="章节导航"><a class="pager-card pager-prev" href="m63940.html"><span class="pager-dir">← 上一节</span><span class="pager-title">14.4 双边垄断</span></a><a class="pager-card pager-next" href="m64068.html"><span class="pager-dir">下一节 →</span><span class="pager-title">14.6 移民</span></a></nav></article>
+        <footer class="site-footer">
+          <div>
+            <strong>经济学原理（第三版）</strong>（原著：<em>Principles of Economics 3e</em>，OpenStax / Rice University）。
+            原著由 <a href="https://openstax.org/details/books/principles-economics-3e" target="_blank" rel="noopener">OpenStax</a> 依据 CC BY 4.0 协议公开发布；本简体中文译本及重绘矢量图表采用
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 协议发布。
+            <a href="about.html">查看完整版权与致谢声明</a>。
+          </div>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <div id="search-backdrop" class="search-backdrop" role="dialog" aria-modal="true" aria-label="全书搜索">
+    <div class="search-dialog">
+      <div class="search-input-wrap">
+        <span>🔍</span>
+        <input id="search-modal-input" class="search-modal-input" type="search" placeholder="搜索中英文正文、章节标题或核心术语…" autocomplete="off" />
+        <span class="kbd-hint">ESC</span>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="assets/glossary_data.js"></script>
+  <script src="assets/search_index.js"></script>
+  <script src="assets/web.js"></script>
+</body>
+</html>

@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>20.2 劳动生产率与经济增长 — 经济学原理（第三版）</title>
+  <link rel="stylesheet" href="assets/katex/katex.min.css" />
+  <link rel="stylesheet" href="assets/web.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button type="button" id="btn-sidebar" class="tool-btn tool-btn-icon" title="展开/收起目录" aria-label="切换目录">☰</button>
+      <a class="brand-link" href="index.html">
+        <span class="brand-mark">经</span>
+        <span>经济学原理（第三版）</span>
+      </a>
+      <span class="breadcrumb-sep">/</span>
+      <span class="topbar-crumb">第 20 章 经济增长 / 劳动生产率与经济增长</span>
+    </div>
+    <div class="topbar-right">
+      <button type="button" id="btn-bilingual" class="tool-btn" title="切换纯中文与中英双语对照视图">纯中文 / 对照</button>
+      <button type="button" id="btn-search" class="tool-btn" title="全文检索 (Ctrl+K 或 /)">🔍 搜索 <span class="kbd-hint">/</span></button>
+      <button type="button" id="btn-font-dec" class="tool-btn tool-btn-icon" title="缩小字号" aria-label="缩小字号">A-</button>
+      <button type="button" id="btn-font-inc" class="tool-btn tool-btn-icon" title="增大字号" aria-label="增大字号">A+</button>
+      <button type="button" id="btn-theme" class="tool-btn" title="切换深浅主题">☾ 深色</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="全书目录"><div class="sidebar-nav-links"><a class="sidebar-pill" href="index.html">首页</a><a class="sidebar-pill" href="glossary.html">术语表</a><a class="sidebar-pill" href="about.html">版权</a></div><div class="toc-part-label">前言与导读</div><details class="toc-chapter"><summary class="toc-chapter-summary">前言</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64268.html"><span>前言</span></a></li></ul></details><div class="toc-part-label">微观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 1 章 欢迎走进经济学！</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63579.html"><span class="toc-sec-num">1.0</span><span>导言</span></a></li><li><a class="toc-module-link" href="m63580.html"><span class="toc-sec-num">1.1</span><span>什么是经济学，它为何如此重要？</span></a></li><li><a class="toc-module-link" href="m63581.html"><span class="toc-sec-num">1.2</span><span>微观经济学与宏观经济学</span></a></li><li><a class="toc-module-link" href="m63582.html"><span class="toc-sec-num">1.3</span><span>经济学家如何运用理论与模型理解经济问题</span></a></li><li><a class="toc-module-link" href="m63584.html"><span class="toc-sec-num">1.4</span><span>如何组织经济体：经济体制概览</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 2 章 稀缺世界中的选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63593.html"><span class="toc-sec-num">2.0</span><span>稀缺世界中的选择简介</span></a></li><li><a class="toc-module-link" href="m63594.html"><span class="toc-sec-num">2.1</span><span>个人如何基于预算约束作出选择</span></a></li><li><a class="toc-module-link" href="m63610.html"><span class="toc-sec-num">2.2</span><span>生产可能性边界与社会选择</span></a></li><li><a class="toc-module-link" href="m63611.html"><span class="toc-sec-num">2.3</span><span>回应针对经济学思维方式的质疑</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 3 章 需求与供给</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63600.html"><span class="toc-sec-num">3.0</span><span>需求与供给简介</span></a></li><li><a class="toc-module-link" href="m63601.html"><span class="toc-sec-num">3.1</span><span>商品与服务市场中的需求、供给与均衡</span></a></li><li><a class="toc-module-link" href="m63602.html"><span class="toc-sec-num">3.2</span><span>商品与服务的需求移动与供给移动</span></a></li><li><a class="toc-module-link" href="m63603.html"><span class="toc-sec-num">3.3</span><span>均衡价格与均衡数量的变动：四步分析法</span></a></li><li><a class="toc-module-link" href="m63604.html"><span class="toc-sec-num">3.4</span><span>价格上限与价格下限</span></a></li><li><a class="toc-module-link" href="m63605.html"><span class="toc-sec-num">3.5</span><span>需求、供给与效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 4 章 劳动力市场与金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63595.html"><span class="toc-sec-num">4.0</span><span>劳动力市场与金融市场简介</span></a></li><li><a class="toc-module-link" href="m63596.html"><span class="toc-sec-num">4.1</span><span>劳动力市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63597.html"><span class="toc-sec-num">4.2</span><span>金融市场中的需求与供给</span></a></li><li><a class="toc-module-link" href="m63599.html"><span class="toc-sec-num">4.3</span><span>作为高效信息传递机制的市场体系</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 5 章 弹性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63915.html"><span class="toc-sec-num">5.0</span><span>弹性简介</span></a></li><li><a class="toc-module-link" href="m63916.html"><span class="toc-sec-num">5.1</span><span>需求价格弹性与供给价格弹性</span></a></li><li><a class="toc-module-link" href="m63917.html"><span class="toc-sec-num">5.2</span><span>弹性的极端情形与恒定弹性</span></a></li><li><a class="toc-module-link" href="m63925.html"><span class="toc-sec-num">5.3</span><span>弹性与定价</span></a></li><li><a class="toc-module-link" href="m63929.html"><span class="toc-sec-num">5.4</span><span>价格以外领域的弹性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 6 章 消费者选择</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63895.html"><span class="toc-sec-num">6.0</span><span>消费者选择简介</span></a></li><li><a class="toc-module-link" href="m63893.html"><span class="toc-sec-num">6.1</span><span>消费选择</span></a></li><li><a class="toc-module-link" href="m63894.html"><span class="toc-sec-num">6.2</span><span>收入与价格变动如何影响消费选择</span></a></li><li><a class="toc-module-link" href="m63892.html"><span class="toc-sec-num">6.3</span><span>行为经济学：消费者选择的另一种分析框架</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 7 章 生产、成本与行业结构</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63680.html"><span class="toc-sec-num">7.0</span><span>生产、成本与行业结构简介</span></a></li><li><a class="toc-module-link" href="m63677.html"><span class="toc-sec-num">7.1</span><span>显性成本与隐性成本、会计利润与经济利润</span></a></li><li><a class="toc-module-link" href="m63678.html"><span class="toc-sec-num">7.2</span><span>短期生产</span></a></li><li><a class="toc-module-link" href="m63679.html"><span class="toc-sec-num">7.3</span><span>短期成本</span></a></li><li><a class="toc-module-link" href="m63681.html"><span class="toc-sec-num">7.4</span><span>长期生产</span></a></li><li><a class="toc-module-link" href="m63682.html"><span class="toc-sec-num">7.5</span><span>长期成本</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 8 章 完全竞争</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63797.html"><span class="toc-sec-num">8.0</span><span>完全竞争简介</span></a></li><li><a class="toc-module-link" href="m63837.html"><span class="toc-sec-num">8.1</span><span>完全竞争及其重要意义</span></a></li><li><a class="toc-module-link" href="m63906.html"><span class="toc-sec-num">8.2</span><span>完全竞争企业如何做出产出决策</span></a></li><li><a class="toc-module-link" href="m63836.html"><span class="toc-sec-num">8.3</span><span>长期内的进入与退出决策</span></a></li><li><a class="toc-module-link" href="m63896.html"><span class="toc-sec-num">8.4</span><span>完全竞争市场的效率</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 9 章 垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63911.html"><span class="toc-sec-num">9.0</span><span>垄断简介</span></a></li><li><a class="toc-module-link" href="m63913.html"><span class="toc-sec-num">9.1</span><span>垄断是如何形成的：进入壁垒</span></a></li><li><a class="toc-module-link" href="m63942.html"><span class="toc-sec-num">9.2</span><span>利润最大化的垄断企业如何选择产量和价格</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 10 章 垄断竞争与寡头垄断</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63855.html"><span class="toc-sec-num">10.0</span><span>垄断竞争与寡头垄断简介</span></a></li><li><a class="toc-module-link" href="m63857.html"><span class="toc-sec-num">10.1</span><span>垄断竞争</span></a></li><li><a class="toc-module-link" href="m63856.html"><span class="toc-sec-num">10.2</span><span>寡头垄断</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 11 章 垄断与反垄断政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63886.html"><span class="toc-sec-num">11.0</span><span>垄断与反垄断政策简介</span></a></li><li><a class="toc-module-link" href="m63887.html"><span class="toc-sec-num">11.1</span><span>企业合并</span></a></li><li><a class="toc-module-link" href="m63888.html"><span class="toc-sec-num">11.2</span><span>管制反竞争行为</span></a></li><li><a class="toc-module-link" href="m63889.html"><span class="toc-sec-num">11.3</span><span>管制自然垄断</span></a></li><li><a class="toc-module-link" href="m63891.html"><span class="toc-sec-num">11.4</span><span>放松管制大实验</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 12 章 环境保护与负外部性</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63688.html"><span class="toc-sec-num">12.0</span><span>环境保护与负外部性简介</span></a></li><li><a class="toc-module-link" href="m63689.html"><span class="toc-sec-num">12.1</span><span>污染的经济学分析</span></a></li><li><a class="toc-module-link" href="m63690.html"><span class="toc-sec-num">12.2</span><span>命令控制型管制</span></a></li><li><a class="toc-module-link" href="m63691.html"><span class="toc-sec-num">12.3</span><span>市场导向型环境政策工具</span></a></li><li><a class="toc-module-link" href="m63693.html"><span class="toc-sec-num">12.4</span><span>美国环境法的收益与成本</span></a></li><li><a class="toc-module-link" href="m63695.html"><span class="toc-sec-num">12.5</span><span>国际环境问题</span></a></li><li><a class="toc-module-link" href="m63696.html"><span class="toc-sec-num">12.6</span><span>经济产出与环境保护之间的权衡</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 13 章 正外部性与公共物品</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63697.html"><span class="toc-sec-num">13.0</span><span>正外部性与公共物品简介</span></a></li><li><a class="toc-module-link" href="m63698.html"><span class="toc-sec-num">13.1</span><span>创新投资</span></a></li><li><a class="toc-module-link" href="m63699.html"><span class="toc-sec-num">13.2</span><span>政府如何鼓励创新</span></a></li><li><a class="toc-module-link" href="m63700.html"><span class="toc-sec-num">13.3</span><span>公共物品</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 14 章 劳动力市场与收入</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63935.html"><span class="toc-sec-num">14.0</span><span>劳动力市场与收入简介</span></a></li><li><a class="toc-module-link" href="m63937.html"><span class="toc-sec-num">14.1</span><span>劳动力市场理论</span></a></li><li><a class="toc-module-link" href="m63938.html"><span class="toc-sec-num">14.2</span><span>不完全竞争劳动力市场中的工资与就业</span></a></li><li><a class="toc-module-link" href="m63939.html"><span class="toc-sec-num">14.3</span><span>劳动力市场供给方的市场势力：工会</span></a></li><li><a class="toc-module-link" href="m63940.html"><span class="toc-sec-num">14.4</span><span>双边垄断</span></a></li><li><a class="toc-module-link" href="m64067.html"><span class="toc-sec-num">14.5</span><span>就业歧视</span></a></li><li><a class="toc-module-link" href="m64068.html"><span class="toc-sec-num">14.6</span><span>移民</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 15 章 贫困与经济不平等</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63897.html"><span class="toc-sec-num">15.0</span><span>贫困与经济不平等简介</span></a></li><li><a class="toc-module-link" href="m63907.html"><span class="toc-sec-num">15.1</span><span>划定贫困线</span></a></li><li><a class="toc-module-link" href="m63909.html"><span class="toc-sec-num">15.2</span><span>贫困陷阱</span></a></li><li><a class="toc-module-link" href="m63910.html"><span class="toc-sec-num">15.3</span><span>社会安全网</span></a></li><li><a class="toc-module-link" href="m63904.html"><span class="toc-sec-num">15.4</span><span>收入不平等：衡量方法与成因</span></a></li><li><a class="toc-module-link" href="m63908.html"><span class="toc-sec-num">15.5</span><span>政府减少收入不平等的政策</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 16 章 信息、风险与保险</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63683.html"><span class="toc-sec-num">16.0</span><span>信息、风险与保险导论</span></a></li><li><a class="toc-module-link" href="m63684.html"><span class="toc-sec-num">16.1</span><span>不完全信息与信息不对称问题</span></a></li><li><a class="toc-module-link" href="m63685.html"><span class="toc-sec-num">16.2</span><span>保险与不完全信息</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 17 章 金融市场</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63860.html"><span class="toc-sec-num">17.0</span><span>金融市场导论</span></a></li><li><a class="toc-module-link" href="m63861.html"><span class="toc-sec-num">17.1</span><span>企业如何筹集金融资本</span></a></li><li><a class="toc-module-link" href="m63862.html"><span class="toc-sec-num">17.2</span><span>家庭如何供给金融资本</span></a></li><li><a class="toc-module-link" href="m63863.html"><span class="toc-sec-num">17.3</span><span>如何积累个人财富</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 18 章 公共经济</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63901.html"><span class="toc-sec-num">18.0</span><span>公共经济导论</span></a></li><li><a class="toc-module-link" href="m63903.html"><span class="toc-sec-num">18.1</span><span>选民参与与选举成本</span></a></li><li><a class="toc-module-link" href="m63902.html"><span class="toc-sec-num">18.2</span><span>特殊利益政治</span></a></li><li><a class="toc-module-link" href="m63898.html"><span class="toc-sec-num">18.3</span><span>民主政体的缺陷</span></a></li></ul></details><div class="toc-part-label">宏观经济学</div><details class="toc-chapter"><summary class="toc-chapter-summary">第 19 章 宏观经济学视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63717.html"><span class="toc-sec-num">19.0</span><span>宏观经济学视角导言</span></a></li><li><a class="toc-module-link" href="m63719.html"><span class="toc-sec-num">19.1</span><span>衡量经济规模：国内生产总值</span></a></li><li><a class="toc-module-link" href="m63724.html"><span class="toc-sec-num">19.2</span><span>将名义价值调整为实际价值</span></a></li><li><a class="toc-module-link" href="m63727.html"><span class="toc-sec-num">19.3</span><span>跨时期追踪实际 GDP</span></a></li><li><a class="toc-module-link" href="m63733.html"><span class="toc-sec-num">19.4</span><span>国别间的 GDP 比较</span></a></li><li><a class="toc-module-link" href="m63734.html"><span class="toc-sec-num">19.5</span><span>GDP 能在多大程度上衡量社会福祉</span></a></li></ul></details><details class="toc-chapter" open="open"><summary class="toc-chapter-summary">第 20 章 经济增长</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64104.html"><span class="toc-sec-num">20.0</span><span>经济增长导言</span></a></li><li><a class="toc-module-link" href="m64111.html"><span class="toc-sec-num">20.1</span><span>经济增长是相对晚近的历史现象</span></a></li><li><a class="toc-module-link active" href="m64108.html"><span class="toc-sec-num">20.2</span><span>劳动生产率与经济增长</span></a></li><li><a class="toc-module-link" href="m64112.html"><span class="toc-sec-num">20.3</span><span>经济增长的构成要素</span></a></li><li><a class="toc-module-link" href="m64102.html"><span class="toc-sec-num">20.4</span><span>经济趋同</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 21 章 失业</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64096.html"><span class="toc-sec-num">21.0</span><span>失业导言</span></a></li><li><a class="toc-module-link" href="m64100.html"><span class="toc-sec-num">21.1</span><span>经济学家如何定义和计算失业率</span></a></li><li><a class="toc-module-link" href="m64092.html"><span class="toc-sec-num">21.2</span><span>失业的演变规律与分布特征</span></a></li><li><a class="toc-module-link" href="m64090.html"><span class="toc-sec-num">21.3</span><span>短期内引发失业变动的原因</span></a></li><li><a class="toc-module-link" href="m64098.html"><span class="toc-sec-num">21.4</span><span>长期内引发失业变动的原因</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 22 章 通货膨胀</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64150.html"><span class="toc-sec-num">22.0</span><span>通货膨胀简介</span></a></li><li><a class="toc-module-link" href="m64146.html"><span class="toc-sec-num">22.1</span><span>追踪通货膨胀</span></a></li><li><a class="toc-module-link" href="m64154.html"><span class="toc-sec-num">22.2</span><span>如何衡量生活成本的变化</span></a></li><li><a class="toc-module-link" href="m64156.html"><span class="toc-sec-num">22.3</span><span>美国及其他国家的通货膨胀经历</span></a></li><li><a class="toc-module-link" href="m64139.html"><span class="toc-sec-num">22.4</span><span>关于通货膨胀的困惑</span></a></li><li><a class="toc-module-link" href="m64138.html"><span class="toc-sec-num">22.5</span><span>指数化及其局限性</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 23 章 国际贸易与资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64021.html"><span class="toc-sec-num">23.0</span><span>国际贸易与资本流动简介</span></a></li><li><a class="toc-module-link" href="m64147.html"><span class="toc-sec-num">23.1</span><span>衡量贸易余额</span></a></li><li><a class="toc-module-link" href="m64152.html"><span class="toc-sec-num">23.2</span><span>历史与国际视角下的贸易余额</span></a></li><li><a class="toc-module-link" href="m64155.html"><span class="toc-sec-num">23.3</span><span>贸易余额与金融资本流动</span></a></li><li><a class="toc-module-link" href="m64157.html"><span class="toc-sec-num">23.4</span><span>国民储蓄与投资恒等式</span></a></li><li><a class="toc-module-link" href="m64158.html"><span class="toc-sec-num">23.5</span><span>贸易逆差与顺差的利与弊</span></a></li><li><a class="toc-module-link" href="m64159.html"><span class="toc-sec-num">23.6</span><span>贸易水平与贸易余额的区别</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 24 章 总需求—总供给模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63805.html"><span class="toc-sec-num">24.0</span><span>总供给—总需求模型导言</span></a></li><li><a class="toc-module-link" href="m63812.html"><span class="toc-sec-num">24.1</span><span>需求与供给的宏观经济学视角</span></a></li><li><a class="toc-module-link" href="m63807.html"><span class="toc-sec-num">24.2</span><span>构建总需求与总供给模型</span></a></li><li><a class="toc-module-link" href="m63808.html"><span class="toc-sec-num">24.3</span><span>总供给的移动</span></a></li><li><a class="toc-module-link" href="m63809.html"><span class="toc-sec-num">24.4</span><span>总需求的移动</span></a></li><li><a class="toc-module-link" href="m63810.html"><span class="toc-sec-num">24.5</span><span>AD/AS 模型如何纳入经济增长、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63811.html"><span class="toc-sec-num">24.6</span><span>AD/AS 模型中的凯恩斯定律与萨伊定律</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 25 章 凯恩斯主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63849.html"><span class="toc-sec-num">25.0</span><span>凯恩斯主义视角导言</span></a></li><li><a class="toc-module-link" href="m63850.html"><span class="toc-sec-num">25.1</span><span>凯恩斯主义分析中的总需求</span></a></li><li><a class="toc-module-link" href="m63851.html"><span class="toc-sec-num">25.2</span><span>凯恩斯主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63852.html"><span class="toc-sec-num">25.3</span><span>菲利普斯曲线</span></a></li><li><a class="toc-module-link" href="m63853.html"><span class="toc-sec-num">25.4</span><span>凯恩斯主义关于市场力量的观点</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 26 章 新古典主义视角</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63798.html"><span class="toc-sec-num">26.0</span><span>新古典主义视角导言</span></a></li><li><a class="toc-module-link" href="m63802.html"><span class="toc-sec-num">26.1</span><span>新古典主义分析的基石</span></a></li><li><a class="toc-module-link" href="m63803.html"><span class="toc-sec-num">26.2</span><span>新古典主义视角的政策含义</span></a></li><li><a class="toc-module-link" href="m63804.html"><span class="toc-sec-num">26.3</span><span>平衡凯恩斯主义模型与新古典主义模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 27 章 货币与银行</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63710.html"><span class="toc-sec-num">27.0</span><span>货币与银行导言</span></a></li><li><a class="toc-module-link" href="m63711.html"><span class="toc-sec-num">27.1</span><span>根据职能定义货币</span></a></li><li><a class="toc-module-link" href="m63712.html"><span class="toc-sec-num">27.2</span><span>货币的度量：通货、M1 与 M2</span></a></li><li><a class="toc-module-link" href="m63713.html"><span class="toc-sec-num">27.3</span><span>银行的作用</span></a></li><li><a class="toc-module-link" href="m63714.html"><span class="toc-sec-num">27.4</span><span>银行如何创造货币</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 28 章 货币政策与银行监管</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63716.html"><span class="toc-sec-num">28.0</span><span>货币政策与银行监管导言</span></a></li><li><a class="toc-module-link" href="m63726.html"><span class="toc-sec-num">28.1</span><span>联邦储备银行体系与中央银行</span></a></li><li><a class="toc-module-link" href="m63945.html"><span class="toc-sec-num">28.2</span><span>银行监管</span></a></li><li><a class="toc-module-link" href="m63944.html"><span class="toc-sec-num">28.3</span><span>中央银行如何执行货币政策</span></a></li><li><a class="toc-module-link" href="m63941.html"><span class="toc-sec-num">28.4</span><span>货币政策与经济结果</span></a></li><li><a class="toc-module-link" href="m63943.html"><span class="toc-sec-num">28.5</span><span>货币政策的陷阱</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 29 章 汇率与国际资本流动</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64190.html"><span class="toc-sec-num">29.0</span><span>汇率与国际资本流动导言</span></a></li><li><a class="toc-module-link" href="m64200.html"><span class="toc-sec-num">29.1</span><span>外汇市场的运作机制</span></a></li><li><a class="toc-module-link" href="m64192.html"><span class="toc-sec-num">29.2</span><span>外汇市场中的需求与供给变动</span></a></li><li><a class="toc-module-link" href="m64196.html"><span class="toc-sec-num">29.3</span><span>汇率的宏观经济效应</span></a></li><li><a class="toc-module-link" href="m64198.html"><span class="toc-sec-num">29.4</span><span>汇率政策</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 30 章 政府预算与财政政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63969.html"><span class="toc-sec-num">30.0</span><span>政府预算与财政政策导言</span></a></li><li><a class="toc-module-link" href="m63970.html"><span class="toc-sec-num">30.1</span><span>政府支出</span></a></li><li><a class="toc-module-link" href="m63971.html"><span class="toc-sec-num">30.2</span><span>税收</span></a></li><li><a class="toc-module-link" href="m63972.html"><span class="toc-sec-num">30.3</span><span>联邦赤字与国家债务</span></a></li><li><a class="toc-module-link" href="m63973.html"><span class="toc-sec-num">30.4</span><span>运用财政政策应对衰退、失业与通货膨胀</span></a></li><li><a class="toc-module-link" href="m63974.html"><span class="toc-sec-num">30.5</span><span>自动稳定器</span></a></li><li><a class="toc-module-link" href="m63975.html"><span class="toc-sec-num">30.6</span><span>相机抉择财政政策的现实难题</span></a></li><li><a class="toc-module-link" href="m63976.html"><span class="toc-sec-num">30.7</span><span>平衡预算之争</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 31 章 政府借贷的影响</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64113.html"><span class="toc-sec-num">31.0</span><span>政府借贷的影响导言</span></a></li><li><a class="toc-module-link" href="m64118.html"><span class="toc-sec-num">31.1</span><span>政府借贷如何影响投资与贸易余额</span></a></li><li><a class="toc-module-link" href="m64121.html"><span class="toc-sec-num">31.2</span><span>财政政策与贸易余额</span></a></li><li><a class="toc-module-link" href="m64114.html"><span class="toc-sec-num">31.3</span><span>政府借贷如何影响私人储蓄</span></a></li><li><a class="toc-module-link" href="m64137.html"><span class="toc-sec-num">31.4</span><span>财政政策、投资与经济增长</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 32 章 世界各国的宏观经济政策</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64022.html"><span class="toc-sec-num">32.0</span><span>世界各国的宏观经济政策导言</span></a></li><li><a class="toc-module-link" href="m64130.html"><span class="toc-sec-num">32.1</span><span>世界各国与经济体的多样性</span></a></li><li><a class="toc-module-link" href="m64133.html"><span class="toc-sec-num">32.2</span><span>提高各国的生活水平</span></a></li><li><a class="toc-module-link" href="m64135.html"><span class="toc-sec-num">32.3</span><span>世界各国失业的成因</span></a></li><li><a class="toc-module-link" href="m64124.html"><span class="toc-sec-num">32.4</span><span>不同国家和地区通货膨胀的成因</span></a></li><li><a class="toc-module-link" href="m64126.html"><span class="toc-sec-num">32.5</span><span>贸易余额问题</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 33 章 国际贸易</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63822.html"><span class="toc-sec-num">33.0</span><span>国际贸易简介</span></a></li><li><a class="toc-module-link" href="m63823.html"><span class="toc-sec-num">33.1</span><span>绝对优势与比较优势</span></a></li><li><a class="toc-module-link" href="m63824.html"><span class="toc-sec-num">33.2</span><span>当一国在所有商品上都拥有绝对优势时会发生什么</span></a></li><li><a class="toc-module-link" href="m63825.html"><span class="toc-sec-num">33.3</span><span>相似经济体之间的产业内贸易</span></a></li><li><a class="toc-module-link" href="m63826.html"><span class="toc-sec-num">33.4</span><span>削减国际贸易壁垒的益处</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">第 34 章 全球化与保护主义</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63827.html"><span class="toc-sec-num">34.0</span><span>全球化与保护主义简介</span></a></li><li><a class="toc-module-link" href="m63829.html"><span class="toc-sec-num">34.1</span><span>贸易保护主义：消费者对生产者的间接补贴</span></a></li><li><a class="toc-module-link" href="m63831.html"><span class="toc-sec-num">34.2</span><span>国际贸易对就业、工资和工作条件的影响</span></a></li><li><a class="toc-module-link" href="m63833.html"><span class="toc-sec-num">34.3</span><span>支持限制进口的论点</span></a></li><li><a class="toc-module-link" href="m63834.html"><span class="toc-sec-num">34.4</span><span>政府如何在全球、区域和国家层面制定贸易政策</span></a></li><li><a class="toc-module-link" href="m63835.html"><span class="toc-sec-num">34.5</span><span>贸易政策的权衡取舍</span></a></li></ul></details><div class="toc-part-label">附录</div><details class="toc-chapter"><summary class="toc-chapter-summary">附录 A：经济学原理中的数学应用</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63990.html"><span class="toc-sec-num">App A</span><span>经济学原理中的数学应用</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 B：无差异曲线</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63992.html"><span class="toc-sec-num">App B</span><span>无差异曲线</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 C：贴现现值</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m63993.html"><span class="toc-sec-num">App C</span><span>贴现现值</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 D：支出—产出模型</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m64270.html"><span class="toc-sec-num">App D</span><span>支出—产出模型</span></a></li></ul></details><details class="toc-chapter"><summary class="toc-chapter-summary">附录 E：有限准备金环境下公开市场操作如何影响资产负债表</summary><ul class="toc-module-list"><li><a class="toc-module-link" href="m00001.html"><span class="toc-sec-num">App E</span><span>有限准备金环境下公开市场操作如何影响资产负债表</span></a></li></ul></details></aside>
+    <main class="main-content">
+      <div class="article-container">
+        <article><header class="module-header"><div class="module-kicker"><span>宏观经济学 · 第 20 章 经济增长 · § 20.2</span> <span class="status-pill status-pill-zh">简体中文译本</span></div><h1 class="module-title">劳动生产率与经济增长</h1><p class="module-subtitle-en">Labor Productivity and Economic Growth</p></header><div class="bilingual-header-bar"><div>简体中文译文</div><div>OpenStax English Original</div></div><div class="article-body"><div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>学习目标</span></div><div class="callout-body">
+<p>学完本节后，你将能够：</p>
+<ul>
+<li>识别劳动生产率在推动经济增长中的作用</li>
+<li>运用总生产函数分析经济增长的源泉</li>
+<li>测度一国经济的生产率增长率</li>
+<li>评估持续增长的强大力量</li>
+</ul>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-learning-objectives" data-callout="learning-objectives"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◎</span>Learning Objectives</span></div><div class="callout-body">
+<p>By the end of this section, you will be able to:</p>
+<ul>
+<li>Identify the role of labor productivity in promoting economic growth</li>
+<li>Analyze the sources of economic growth using the aggregate production function</li>
+<li>Measure an economy’s rate of productivity growth</li>
+<li>Evaluate the power of sustained growth</li>
+</ul>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>持续的长期经济增长源于工人生产率的提升——本质上就是我们把事情做得多好。换言之，你的国家在利用时间和劳动力方面有多高效？<span class="term" data-en="labor productivity">劳动生产率（labor productivity）</span>是指每名就业人员每单位劳动投入所创造的产出价值。理解劳动生产率最简单的方式，是设想一名加拿大工人一小时能烤出 10 条面包，而一名美国工人同样一小时只能烤出 2 条面包。在这个假想的例子中，加拿大工人的生产率更高。更高的生产率本质上意味着你可以在相同时间内完成更多产出，从而腾出宝贵资源投入到其他领域。</p>
+</div><div class="col-en"><p>Sustained long-term economic growth comes from increases in worker productivity, which essentially means how well we do things. In other words, how efficient is your nation with its time and workers? <span class="term" data-en="labor productivity">Labor productivity</span> is the value that each employed person creates per unit of their input. The easiest way to comprehend labor productivity is to imagine a Canadian worker who can make 10 loaves of bread in an hour versus a U.S. worker who in the same hour can make only two loaves of bread. In this fictional example, the Canadians are more productive. More productivity essentially means you can do more in the same amount of time. This in turn frees up resources for workers to use elsewhere.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>是什么决定了工人的生产率水平？答案非常直观。劳动生产率的第一个决定因素是人力资本。<span class="term" data-en="human capital">人力资本（human capital）</span>是指一个经济体中普通劳动者通过教育和经验积累起来的知识、技能与专长。通常来说，一国平均受教育程度越高，所积累的人力资本就越丰厚，劳动生产率也就越高。</p>
+</div><div class="col-en"><p>What determines how productive workers are? The answer is pretty intuitive. The first determinant of labor productivity is human capital. <span class="term" data-en="human capital">Human capital</span> is the accumulated knowledge (from education and experience), skills, and expertise that the average worker in an economy possesses. Typically the higher the average level of education in an economy, the higher the accumulated human capital and the higher the labor productivity.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>决定劳动生产率的第二个因素是技术变革。<span class="term" data-en="technological change">技术变革（technological change）</span>是<span class="term" data-en="invention">发明（invention）</span>（即知识的新进展）与<span class="term" data-en="innovation">创新（innovation）</span>（即将这些知识进展转化为新产品或新服务并投入实际应用）的结合。例如，晶体管于 1947 年问世，它使我们得以缩小电子设备的体积，并比此前的电子管技术耗电更少。此后层出不穷的创新造就了更小、性能更优的晶体管，如今已遍布智能手机、电脑、自动扶梯等各式各样的产品之中。晶体管的发展让劳动者无论身在何处都能携带轻巧便携的设备，借助它们与其他同事沟通、检测产品质量或以更少时间完成各种任务，从而显著提升了劳动生产率。</p>
+</div><div class="col-en"><p>The second factor that determines labor productivity is technological change. <span class="term" data-en="technological change">Technological change</span> is a combination of <span class="term" data-en="invention">invention</span>—advances in knowledge—and <span class="term" data-en="innovation">innovation</span>, which is putting those advances to use in a new product or service. For example, the transistor was invented in 1947. It allowed us to miniaturize the footprint of electronic devices and use less power than the tube technology that came before it. Innovations since then have produced smaller and better transistors that are ubiquitous in products as varied as smart-phones, computers, and escalators. Developing the transistor has allowed workers to be anywhere with smaller devices. People can use these devices to communicate with other workers, measure product quality or do any other task in less time, improving worker productivity.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>决定劳动生产率的第三个因素是规模经济。回想一下，规模经济是指行业因生产规模扩大而获得的成本优势（更多关于规模经济的内容，请参见<a href="m63680.html">生产、成本与行业结构</a>）。再次回到前述假想的加拿大工人一小时烤出 10 条面包的例子：如果这种生产率差距仅仅源于规模经济，那很可能是因为加拿大工人使用的是大型工业烤炉，而美国工人使用的只是普通家用尺寸的烤箱。</p>
+</div><div class="col-en"><p>The third factor that determines labor productivity is economies of scale. Recall that economies of scale are the cost advantages that industries obtain due to size. (Read more about economies of scale in <a href="m63680.html">Production, Cost and Industry Structure</a>.) Consider again the case of the fictional Canadian worker who could produce 10 loaves of bread in an hour. If this difference in productivity was due only to economies of scale, it could be that the Canadian worker had access to a large industrial-size oven while the U.S. worker was using a standard residential size oven.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>探讨完劳动生产率的决定因素之后，下面让我们转向经济学家如何度量经济增长与生产率。</p>
+</div><div class="col-en"><p>Now that we have explored the determinants of worker productivity, let’s turn to how economists measure economic growth and productivity.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idp131994656">经济增长的源泉：总生产函数</h2>
+</div><div class="col-en"><h2 id="fs-idp131994656">Sources of Economic Growth: The Aggregate Production Function</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>为了分析经济增长的源泉，借助<span class="term" data-en="production function">生产函数（production function）</span>的概念大有裨益。生产函数是指将劳动、机器设备和原材料等经济投入转化为供消费者使用的商品和服务等产出的技术关系。微观经济学的生产函数刻画单个企业或行业的投入与产出关系；而在宏观经济学中，我们把整个经济体从投入到产出的联系称为<span class="term" data-en="aggregate production function">总生产函数（aggregate production function）</span>。</p>
+</div><div class="col-en"><p>To analyze the sources of economic growth, it is useful to think about a <span class="term" data-en="production function">production function</span>, which is the technical relationship by which economic inputs like labor, machinery, and raw materials are turned into outputs like goods and services that consumers use. A microeconomic production function describes a firm's or perhaps an industry's inputs and outputs. In macroeconomics, we call the connection from inputs to outputs for the entire economy an <span class="term" data-en="aggregate production function">aggregate production function</span>.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idp72654720">总生产函数的构成要素</h2>
+</div><div class="col-en"><h2 id="fs-idp72654720">Components of the Aggregate Production Function</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>经济学家会根据研究重点的不同构建不同的生产函数。<a href="#CNX_Econ_C20_003">图 20.2</a> 展示了两种总生产函数示例。在<a href="#CNX_Econ_C20_003">图 20.2</a>（a）所示的第一个生产函数中，产出是 GDP，投入则包括劳动力、人力资本、物质资本与技术。我们将在下一节“经济增长的构成要素”中进一步探讨这些投入。</p>
+</div><div class="col-en"><p>Economists construct different production functions depending on the focus of their studies. <a href="#CNX_Econ_C20_003">Figure 20.2</a> presents two examples of aggregate production functions. In the first production function in <a href="#CNX_Econ_C20_003">Figure 20.2</a> (a), the output is GDP. The inputs in this example are workforce, human capital, physical capital, and technology. We discuss these inputs further in the module, Components of Economic Growth.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><figure id="CNX_Econ_C20_003"><img src="media/CNX_Econ3e_C20_003.jpg" class="figure-img" loading="lazy" alt="第一幅示意图展示了劳动力、人力资本、物质资本和技术共同转化为国内生产总值（GDP）；第二幅示意图展示了人均人力资本、人均物质资本和人均技术共同转化为人均 GDP。"><figcaption><strong>图 20.2 总生产函数</strong> 总生产函数展示了生产整个经济体产出所需的各类投入。（a）该总生产函数以 GDP 为产出。（b）该总生产函数以人均 GDP 为产出。由于它是按人均口径计算的，劳动投入已隐含在其他要素的人均值中，因此无须单独列出。</figcaption><div class="figure-legend"><strong>图内标注对照：</strong>图 (a) Aggregate production function with GDP as its output（以 GDP 为产出的总生产函数）：Workforce（劳动力）、Human capital（人力资本）、Physical capital（物质资本）、Technology（技术）→ GDP（国内生产总值）；图 (b) Aggregate production function with GDP per capita as its output（以人均 GDP 为产出的总生产函数）：Human capital per person（人均人力资本）、Physical capital per person（人均物质资本）、Technology per person（人均技术）→ GDP per capita（人均 GDP）。</div></figure>
+</div><div class="col-en"><figure id="CNX_Econ_C20_003"><img src="media/CNX_Econ3e_C20_003.jpg" class="figure-img" loading="lazy" alt="The first illustration shows that workforce, human capital, physical capital, and technology produce GDP. The second illustration shows that human capital per person, physical capital per person, and technology per person produce GDP per capital."><figcaption><strong>Figure 20.2 Aggregate Production Functions</strong> An aggregate production function shows what goes into producing the output for an overall economy. (a) This aggregate production function has GDP as its output. (b) This aggregate production function has GDP per capita as its output. Because we calculate it on a per-person basis, we already figure the labor input into the other factors and we do not need to list it separately.</figcaption></figure>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idp2749200">度量生产率</h2>
+</div><div class="col-en"><h2 id="fs-idp2749200">Measuring Productivity</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>一国经济的生产率增长率与其人均 GDP 增长率密切相关，尽管两者并非完全等同。例如，如果一个经济体中就业人口占总人口的比重上升，人均 GDP 会随之增加，但单个工人的生产率未必发生变化。然而从长期来看，人均 GDP 持续增长的唯一途径，是平均每位劳动者的生产率不断提高，或伴随相应的互补性资本增加。</p>
+</div><div class="col-en"><p>An economy’s rate of productivity growth is closely linked to the growth rate of its GDP per capita, although the two are not identical. For example, if the percentage of the population who holds jobs in an economy increases, GDP per capita will increase but the productivity of individual workers may not be affected. Over the long term, the only way that GDP per capita can grow continually is if the productivity of the average worker rises or if there are complementary increases in capital.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>衡量美国单个劳动者生产率的一个常用指标，是劳动者每工作一小时为雇主产出所贡献的美元价值。该指标排除了政府雇员（因为其产出并不在市场上出售，难以量化其生产率），同时也排除了在美国经济中占比相对较小的农业部门。<a href="#CNX_Econ_C20_009">图 20.3</a> 展示了以 2012 年为基年（指数等于 100）的每工时产出指数。2020 年该指数达到 110.5；而在 1977 年，该指数仅约为 50，这表明自那时以来美国劳动者的生产率已提高了一倍以上。</p>
+</div><div class="col-en"><p>A common measure of U.S. productivity per worker is dollar value per hour the worker contributes to the employer’s output. This measure excludes government workers, because their output is not sold in the market and so their productivity is hard to measure. It also excludes farming, which accounts for only a relatively small share of the U.S. economy. <a href="#CNX_Econ_C20_009">Figure 20.3</a> shows an index of output per hour, with 2012 as the base year (when the index equals 100). The index equaled 110.5 in 2020. In 1977, the index equaled about 50, which shows that workers have more than doubled their productivity since then.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><figure id="CNX_Econ_C20_009"><img src="media/CNX_Econ3e_C20_009.jpg" class="figure-img" loading="lazy" alt="该折线图展示了 1947 年至 2020 年美国每工时产出指数的变化趋势。纵轴为每工时产出指数，范围从 0 至 120，以 2012 年等于 100 为基期；横轴为 1947 年至 2020 年。曲线从 1947 年的约 20 持续稳步上升至 2020 年的 110.5。"><figcaption><strong>图 20.3 美国经济每工时产出（1947—2020 年）</strong> 每工时产出是衡量工人生产率的指标。在美国经济中，20 世纪 60 年代和 90 年代中期的工人生产率增速快于 70 年代和 80 年代。不过，这些增长率差异每年仅有几个百分点，请仔细观察曲线斜率的变化。2020 年美国劳动者平均每小时的产出是 20 世纪 70 年代的两倍以上。（数据来源：美国劳工部，美国劳工统计局。）</figcaption><div class="figure-legend"><strong>图内标注对照：</strong>纵轴 Output per Hour (Index)（每工时产出指数，2012 年 = 100，区间 0 至 120）；横轴 Year（年份，1947—2020）。</div></figure>
+</div><div class="col-en"><figure id="CNX_Econ_C20_009"><img src="media/CNX_Econ3e_C20_009.jpg" class="figure-img" loading="lazy" alt="This graph illustrates the change in an index measuring output per hour over time. The y-axis measures an index measure of output per in increments of 20, from 0 to 120. The x-axis shows years, from 1965 to 2020. In 1939, output per hour is 39, and it rises steadily over time to around 115 in 2020."><figcaption><strong>Figure 20.3 Output per Hour Worked in the U.S. Economy, 1947–2020</strong> Output per hour worked is a measure of worker productivity. In the U.S. economy, worker productivity rose more quickly in the 1960s and the mid-1990s compared with the 1970s and 1980s. However, these growth-rate differences are only a few percentage points per year. Look carefully to see them in the changing slope of the line. The average U.S. worker produced over twice as much per hour in 2020 than they did in the 1970s. (Source: U.S. Department of Labor, Bureau of Labor Statistics.)</figcaption></figure>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><figure id="fs-idm256303474" class="interactive-embed"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=ETVM" width="660" height="371.4" title="该图横轴为 1955 年至 2020 年的年份，纵轴标注为年化变动百分比。曲线围绕零轴上下波动，反映各年同比变化；在 1970 年、1974 年、1981 年、1983 年、2008 年和 2020 年美国经历衰退期间，增长率处于低谷。" loading="lazy"></iframe><figcaption>该图横轴为 1955 年至 2020 年的年份，纵轴标注为年化变动百分比。曲线围绕零轴上下波动，反映各年同比变化；在 1970 年、1974 年、1981 年、1983 年、2008 年和 2020 年美国经历衰退期间，增长率处于低谷。（<a href="https://fred.stlouisfed.org/graph/graph-landing.php?g=ETVM">FRED 交互式图表</a>）</figcaption></figure>
+</div><div class="col-en"><figure id="fs-idm256303474" class="interactive-embed"><iframe src="https://fred.stlouisfed.org/graph/graph-landing.php?g=ETVM" width="660" height="371.4" title="A graph has an X-axis with years progressing from 1955 to 2020 and a Y axis labeled Percent Change at Annual Rate. The graphed data moves up and down across a zero line indicating change year over year. In 1970, 1974, 1981, 1983, 2008, and 2020, the rate was quite low, as the U.S. was undergoing recessions." loading="lazy"></iframe><figcaption>A graph has an X-axis with years progressing from 1955 to 2020 and a Y axis labeled Percent Change at Annual Rate. The graphed data moves up and down across a zero line indicating change year over year. In 1970, 1974, 1981, 1983, 2008, and 2020, the rate was quite low, as the U.S. was undergoing recessions. (<a href="https://fred.stlouisfed.org/graph/graph-landing.php?g=ETVM">FRED Interactive Graph</a>)</figcaption></figure>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>该图横轴为 1955 年至 2020 年的年份，纵轴标注为年化变动百分比。曲线围绕零轴上下波动，反映各年同比变化；在 1970 年、1974 年、1981 年、1983 年、2008 年和 2020 年美国经历衰退期间，增长率处于低谷。</p>
+</div><div class="col-en"><p>A graph has an X-axis with years progressing from 1955 to 2020 and a Y axis labeled Percent Change at Annual Rate. The graphed data moves up and down across a zero line indicating change year over year. In 1970, 1974, 1981, 1983, 2008, and 2020, the rate was quite low, as the U.S. was undergoing recessions.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>根据美国劳工部的数据，美国生产率增速在 20 世纪 50 年代相当强劲，但在 70 年代和 80 年代有所放缓，随后在 90 年代后半期与 2000 年代前半期再度回升。事实上，按每工时产出变动衡量的生产率年均增长率在 1947 至 1973 年间达到 2.8%；1973 至 1979 年间降至 1.2%；1979 至 1990 年间回升至 1.5%；1990 至 2000 年间进一步升至 2.2%；2000 至 2007 年间攀升至 2.7%；随后在 2007 至 2020 年间回落至 1.4%。<a href="#CNX_Econ_C20_007">图 20.4</a> 展示了自 1947 年以来不同时期的年均生产率增长率。</p>
+</div><div class="col-en"><p>According to the Department of Labor, U.S. productivity growth was fairly strong in the 1950s but then declined in the 1970s and 1980s before rising again in the second half of the 1990s and the first half of the 2000s. In fact, the rate of productivity measured by the change in output per hour worked averaged 2.8% per year from 1947 to 1973; dropped to 1.2% per year from 1973 to 1979; increased to 1.5% per year from 1979 to 1990; increased again to 2.2% from 1990 to 2000; increased even more to 2.7% from 2000 to 2007; and then decreased to 1.4% from 2007 to 2020 <a href="#CNX_Econ_C20_007">Figure 20.4</a> shows average annual rates of productivity growth averaged over time since 1947.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><figure id="CNX_Econ_C20_007"><img src="media/CNX_Econ3e_C20_007.jpg" class="figure-img" loading="lazy" alt="该柱状图展示了四个不同时期的年均生产率增长率百分比。纵轴以百分比衡量生产率增长率，从 0.0% 至 3.5%；横轴为四个时期：1950—1970 年为 3.2%，1971—1990 年为 1.9%，1991—2000 年为 2.3%，2001—2020 年为 1.9%。"><figcaption><strong>图 20.4 1947 年以来的生产率增长</strong> 1947 至 1973 年间美国工人生产率增长十分迅猛，随后在 20 世纪 70 年代末和 80 年代降至较低水平。90 年代末与 2000 年代初生产率迎来反弹，但在 2001 至 2020 年间又有所回落。有人认为 90 年代末至 2000 年代初的生产率反弹标志着建立在更高生产率增长基础上的“新经济”开端，但这仍有待更长时间的检验才能下定论。（数据来源：美国劳工部，美国劳工统计局。）</figcaption><div class="figure-legend"><strong>图内标注对照：</strong>纵轴 Productivity Growth (%)（生产率增长率，%，区间 0.0 至 3.5）；横轴 Time Period（时期）：1950–1970（3.2%）、1971–1990（1.9%）、1991–2000（2.3%）、2001–2020（1.9%）。</div></figure>
+</div><div class="col-en"><figure id="CNX_Econ_C20_007"><img src="media/CNX_Econ3e_C20_007.jpg" class="figure-img" loading="lazy" alt="This is a bar graph illustrating the percent change in productivity growth over four different time periods. The y-axis shows productivity growth measured as a percentage, from 0 to 3.5, in increments of 0.5 The x-axis shows four different time periods. The first time period is 1950 to 1970, and productivity growth was 3.2%. From 1971 to 1990 it was 1.9% and from 1991 to 2000 it was 2.3%. From 2001 to 2020 it was 1.9%."><figcaption><strong>Figure 20.4 Productivity Growth Since 1947</strong> U.S. growth in worker productivity was very high between 1947 and 1973. It then declined to lower levels in the later 1970s and the 1980s. The late 1990s and early 2000s saw productivity rebound, but then productivity sagged a bit between 2001 and 2020. Some think the productivity rebound of the late 1990s and early 2000s marks the start of a “new economy” built on higher productivity growth, but we cannot determine this until more time has passed. (Source: U.S. Department of Labor, Bureau of Labor Statistics.)</figcaption></figure>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idp124756960">“新经济”之争</h2>
+</div><div class="col-en"><h2 id="fs-idp124756960">The “New Economy” Controversy</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>近年来，经济学家围绕 20 世纪 90 年代下半叶美国生产率复苏展开了一场激烈争论。一派观点认为，得益于 90 年代通信与信息技术的非凡突破，美国已经进入了一种“新经济”时代；最乐观的支持者甚至主张，这将在未来数十年内持续带来更高的平均生产率增长。相反，悲观派则认为，即便持续五年或十年的强劲生产率增长，也并不足以证明高生产率趋势能够长期维持。在 2000 年代后期，人们很难对长期生产率趋势作出确切推断，因为 2008—2009 年剧烈的经济衰退导致产出与就业大幅下滑且步调并不完全同步，使趋势研判变得错综复杂。虽然 2009 和 2010 年的生产率增长较高（约为 3%），但在过去十年间已有所放缓。</p>
+</div><div class="col-en"><p>In recent years a controversy has been brewing among economists about the resurgence of U.S. productivity in the second half of the 1990s. One school of thought argues that the United States had developed a “new economy” based on the extraordinary advances in communications and information technology of the 1990s. The most optimistic proponents argue that it would generate higher average productivity growth for decades to come. The pessimists, alternatively, argue that even five or ten years of stronger productivity growth does not prove that higher productivity will last for the long term. It is hard to infer anything about long-term productivity trends during the later part of the 2000s, because the steep 2008-2009 recession, with its sharp but not completely synchronized declines in output and employment, complicates any interpretation. While productivity growth was high in 2009 and 2010 (around 3%), it has slowed down over the last decade.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p><span class="term" data-en="productivity growth">生产率增长（productivity growth）</span>还与平均工资水平息息相关。随着时间推移，企业愿意向劳动者支付的薪酬取决于劳动者所创造产出的价值。如果少数雇主试图向员工支付低于其产出价值的工资，这些员工很快就会收到其他逐利雇主开出的更高薪邀约；反之，如果少数雇主错误地向员工支付了高于其产出价值的工资，这些雇主很快就会陷入亏损。从长期来看，每工时生产率是决定任何经济体平均工资水平的最重要因素。若想了解如何在这方面比较不同经济体，请按下面「实战演练」专栏的步骤进行操作。</p>
+</div><div class="col-en"><p><span class="term" data-en="productivity growth">Productivity growth</span> is also closely linked to the average level of wages. Over time, the amount that firms are willing to pay workers will depend on the value of the output those workers produce. If a few employers tried to pay their workers less than what those workers produced, then those workers would receive offers of higher wages from other profit-seeking employers. If a few employers mistakenly paid their workers more than what those workers produced, those employers would soon end up with losses. In the long run, productivity per hour is the most important determinant of the average wage level in any economy. To learn how to compare economies in this regard, follow the steps in the following Work It Out feature.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p><span id="fs-idm14493936" class="anchor-target"></span></p>
+
+</div><div class="col-en"><p><span id="fs-idm14493936" class="anchor-target"></span></p>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-work-it-out" data-callout="work-it-out"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">▸</span>实战演练</span><span class="callout-title">比较两国的经济表现</span></div><div class="callout-body">
+<p>经济合作与发展组织（OECD）持续追踪按每工时计算的实际 GDP 年均增长率数据。你可以在 OECD 数据网页“人均 GDP、生产率与单位劳动成本增长”（Growth in GDP per capita, productivity and ULC）中查到这些数据，网址见<a href="http://stats.oecd.org/Index.aspx?DataSetCode=PDB_GR">此处</a>。</p>
+<p>第一步：访问上述 OECD 网站并选择两个国家进行对比。</p>
+<p>第二步：在“主题”（Subject）下拉菜单中选择“按不变价计算的人均 GDP”（GDP per capita, constant prices），在“指标”（Measure）下选择“年度增长/变动”（Annual growth/change），然后记录所选国家最近五年的数据。</p>
+<p>第三步：返回“主题”（Subject）下拉菜单，选择“按不变价计算的每工时 GDP”（GDP per hour worked, constant prices），在“指标”（Measure）下再次选择“年度增长/变动”（Annual growth/change），选取与前一步相同年份的数据。</p>
+<p>第四步：比较两国的实际 GDP 增长情况。<a href="#Table_20_02">表 20.2</a> 给出了澳大利亚与比利时的对比示例。</p>
+<div class="table-scroll"><table id="Table_20_02">
+<caption><strong>表 20.2</strong></caption>
+<tbody>
+<tr><td><strong>澳大利亚</strong></td><td><strong>2011</strong></td><td><strong>2012</strong></td><td><strong>2013</strong></td><td><strong>2014</strong></td><td><strong>2015</strong></td></tr>
+<tr><td>实际人均 GDP 增长率（%）</td><td>2.3%</td><td>1.5%</td><td>1.3%</td><td>1.4</td><td>0.1%</td></tr>
+<tr><td>每工时实际 GDP 增长率（%）</td><td>1.7%</td><td>−0.1%</td><td>1.4%</td><td>2.2%</td><td>−0.2%</td></tr>
+<tr><td><strong>比利时</strong></td><td><strong>2011</strong></td><td><strong>2012</strong></td><td><strong>2013</strong></td><td><strong>2014</strong></td><td><strong>2015</strong></td></tr>
+<tr><td>实际人均 GDP 增长率（%）</td><td>0.9</td><td>−0.6</td><td>−0.5</td><td>1.2</td><td>1.0</td></tr>
+<tr><td>每工时实际 GDP 增长率（%）</td><td>−0.5</td><td>−0.3</td><td>0.4</td><td>1.4</td><td>0.9</td></tr>
+</tbody>
+</table></div>
+<p>第五步：在前四年中，按这两项指标衡量，澳大利亚的增速均高于比利时；此外，两国数据均存在年度波动。许多因素都会影响经济增长，例如，推动澳大利亚实现更强劲增长的因素之一，可能是其更大规模的移民流入——移民通常能够为经济增长作出积极贡献。</p>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-work-it-out" data-callout="work-it-out"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">▸</span>Work It Out</span><span class="callout-title">Comparing the Economies of Two Countries</span></div><div class="callout-body">
+<p>The Organization for Economic Co-operation and Development (OECD) tracks data on the annual growth rate of real GDP per hour worked. You can find these data on the OECD data webpage “Growth in GDP per capita, productivity and ULC” at <a href="http://stats.oecd.org/Index.aspx?DataSetCode=PDB_GR">this</a> website.</p>
+<p>Step 1. Visit the OECD website given above and select two countries to compare.</p>
+<p>Step 2. On the drop-down menu “Subject,” select “ GDP per capita, constant prices,” and under “Measure,” select “Annual growth/change.” Then record the data for the countries you have chosen for the five most recent years.</p>
+<p>Step 3. Go back to the drop-down “Subject” menu and select “GDP per hour worked, constant prices,” and under “Measure” again select “Annual growth/change.” Select data for the same years for which you selected GDP per capita data.</p>
+<p>Step 4. Compare real GDP growth for both countries. <a href="#Table_20_02">Table 20.2</a> provides an example of a comparison between Australia and Belgium.</p>
+<div class="table-scroll"><table id="Table_20_02">
+<caption><strong>Table 20.2</strong></caption>
+<tbody>
+<tr><td><strong>Australia</strong></td><td><strong>2011</strong></td><td><strong>2012</strong></td><td><strong>2013</strong></td><td><strong>2014</strong></td><td><strong>2015</strong></td></tr>
+<tr><td>Real GDP/Capita Growth (%)</td><td>2.3%</td><td>1.5%</td><td>1.3%</td><td>1.4</td><td>0.1%</td></tr>
+<tr><td>Real GDP Growth/Hours Worked (%)</td><td>1.7%</td><td>−0.1%</td><td>1.4%</td><td>2.2%</td><td>−0.2%</td></tr>
+<tr><td><strong>Belgium</strong></td><td><strong>2011</strong></td><td><strong>2012</strong></td><td><strong>2013</strong></td><td><strong>2014</strong></td><td><strong>2015</strong></td></tr>
+<tr><td>Real GDP/Capita Growth (%)</td><td>0.9</td><td>−0.6</td><td>−0.5</td><td>1.2</td><td>1.0</td></tr>
+<tr><td>Real GDP Growth/Hours Worked (%)</td><td>−0.5</td><td>−0.3</td><td>0.4</td><td>1.4</td><td>0.9</td></tr>
+</tbody>
+</table></div>
+<p>Step 5. For both measures, growth in Australia is greater than growth in Belgium for the first four years. In addition, there are year-to-year fluctuations. Many factors can affect growth. For example, one factor that may have contributed to Australia's stronger growth may be its larger inflows of immigrants, who generally contribute to economic growth.</p>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="fs-idm165954064">持续经济增长的威力</h2>
+</div><div class="col-en"><h2 id="fs-idm165954064">The Power of Sustained Economic Growth</h2>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>对民众生活水平而言，没有什么比持续经济增长更重要。即便是增长率上的微小变化，只要在漫长时期内持续并以复利累积，就会给生活水平带来天壤之别。请看<a href="#Table_20_03">表 20.3</a>：表中各行代表不同的人均 GDP 年增长率，各列代表不同的时间跨度。为简化起见，假设一国经济起步时的人均 GDP 为 100。该表运用如下公式计算未来在给定增长率下的 GDP 水平：</p>
+</div><div class="col-en"><p>Nothing is more important for people’s standard of living than sustained economic growth. Even small changes in the rate of growth, when sustained and compounded over long periods of time, make an enormous difference in the standard of living. Consider <a href="#Table_20_03">Table 20.3</a>, in which the rows of the table show several different rates of growth in GDP per capita and the columns show different periods of time. Assume for simplicity that an economy starts with a GDP per capita of 100. The table then applies the following formula to calculate what GDP will be at the given growth rate in the future:</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p><span id="fs-idm69555584" class="anchor-target"></span></p>
+</div><div class="col-en"><p><span id="fs-idm69555584" class="anchor-target"></span></p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>初始期 GDP</mtext><mo>×</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mtext>GDP 增长率</mtext><msup><mo stretchy="false">)</mo><mtext>年数</mtext></msup><mo>=</mo><mtext>期末 GDP</mtext></mrow><annotation encoding="application/x-tex">\text{初始期 GDP} \times (1 + \text{GDP 增长率})^{\text{年数}} = \text{期末 GDP}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord text"><span class="mord cjk_fallback">初始期</span><span class="mord"> GDP</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.1413em;vertical-align:-0.25em;"></span><span class="mord text"><span class="mord">GDP </span><span class="mord cjk_fallback">增长率</span></span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8913em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord cjk_fallback mtight">年数</span></span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord cjk_fallback">期末</span><span class="mord"> GDP</span></span></span></span></span></span></div>
+</div><div class="col-en"><div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msup><mrow><mtext>GDP at starting date </mtext><mo>×</mo><mtext> (1 + growth rate of GDP)</mtext></mrow><mtext>years</mtext></msup><mtext>= GDP at end date</mtext></mrow><annotation encoding="application/x-tex">{\text{GDP at starting date } \times \text{ (1 + growth rate of GDP)}}^{\text{years}} \text{= GDP at end date}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0543em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord"><span class="mord text"><span class="mord">GDP at starting date </span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord"> (1 + growth rate of GDP)</span></span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8043em;"><span style="top:-3.2029em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">years</span></span></span></span></span></span></span></span></span></span><span class="mord text"><span class="mord">= GDP at end date</span></span></span></span></span></span></div>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>例如，一个初始 GDP 为 100、年增长率为 3% 的经济体，25 年后 GDP 将达到 209，即 100 × (1.03)<sup>25</sup> = 209。</p>
+</div><div class="col-en"><p>For example, an economy that starts with a GDP of 100 and grows at 3% per year will reach a GDP of 209 after 25 years; that is, 100 (1.03)<sup>25</sup> = 209.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p>表中最低的人均 GDP 年增长率仅为 1%，类似于美国在生产率增长最疲软时期所经历的增速；次高的 3% 年增长率，则接近美国经济在 20 世纪 90 年代末至 2000 年代强劲扩张时期的表现；而 5% 或 8% 等更高的人均年增长率，则代表了日本、韩国和中国等经济体高速增长时期的经历。</p>
+</div><div class="col-en"><p>The slowest rate of GDP per capita growth in the table, just 1% per year, is similar to what the United States experienced during its weakest years of productivity growth. The second highest rate, 3% per year, is close to what the U.S. economy experienced during the strong economy of the late 1990s and into the 2000s. Higher rates of per capita growth, such as 5% or 8% per year, represent the experience of rapid growth in economies like Japan, Korea, and China.</p>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><p><a href="#Table_20_03">表 20.3</a> 表明，经济增长率哪怕只相差几个百分点，只要长期持续并复利累积，就会产生极其深远的影响。例如，一个以 1% 的年率增长 50 年的经济体，其人均 GDP 总计上升 64%（本例中从 100 增至 164）；然而，一个以 5% 的年率增长的国家，只需短短 10 年就能实现几乎同等幅度的增长（从 100 增至 163）。高速经济增长能够带来翻天覆地的变化。（关于复合增长率与复利利率之间的关系，请参阅下文的「概念辨析」专栏。）如果年增长率达到 8%，一名 20 岁的年轻人在年满 30 岁时就会见证本国平均生活水平翻倍以上，而在年满 45 岁时更会见证生活水平增长至当初的六倍以上。</p>
+</div><div class="col-en"><p><a href="#Table_20_03">Table 20.3</a> shows that even a few percentage points of difference in economic growth rates will have a profound effect if sustained and compounded over time. For example, an economy growing at a 1% annual rate over 50 years will see its GDP per capita rise by a total of 64%, from 100 to 164 in this example. However, a country growing at a 5% annual rate will see (almost) the same amount of growth—from 100 to 163—over just 10 years. Rapid rates of economic growth can bring profound transformation. (See the following Clear It Up feature on the relationship between compound growth rates and compound interest rates.) If the rate of growth is 8%, young adults starting at age 20 will see the average standard of living in their country more than double by the time they reach age 30, and grow more than sixfold by the time they reach age 45.</p>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><div class="table-scroll"><table id="Table_20_03">
+<caption><strong>表 20.3 不同时间跨度下的 GDP 增长</strong></caption>
+<thead>
+<tr><th>增长率</th><th>初始值 100 在 10 年后的数值</th><th>初始值 100 在 25 年后的数值</th><th>初始值 100 在 50 年后的数值</th></tr>
+</thead>
+<tbody>
+<tr><td>1%</td><td>110</td><td>128</td><td>164</td></tr>
+<tr><td>3%</td><td>134</td><td>209</td><td>438</td></tr>
+<tr><td>5%</td><td>163</td><td>339</td><td>1,147</td></tr>
+<tr><td>8%</td><td>216</td><td>685</td><td>4,690</td></tr>
+</tbody>
+</table></div>
+
+</div><div class="col-en"><div class="table-scroll"><table id="Table_20_03">
+<caption><strong>Table 20.3 Growth of GDP over Different Time Horizons</strong></caption>
+<thead>
+<tr><th>Growth Rate</th><th>Value of an original 100 in 10 Years</th><th>Value of an original 100 in 25 Years</th><th>Value of an original 100 in 50 Years</th></tr>
+</thead>
+<tbody>
+<tr><td>1%</td><td>110</td><td>128</td><td>164</td></tr>
+<tr><td>3%</td><td>134</td><td>209</td><td>438</td></tr>
+<tr><td>5%</td><td>163</td><td>339</td><td>1,147</td></tr>
+<tr><td>8%</td><td>216</td><td>685</td><td>4,690</td></tr>
+</tbody>
+</table></div>
+
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><aside class="callout callout-clear-it-up" data-callout="clear-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◈</span>概念辨析</span><span class="callout-title">复合增长率与复利利率有何关联？</span></div><div class="callout-body">
+<p>正如<a href="#CNX_Econ_C20_009">图 20.3</a>[译注：此处原书链接误指向图 20.3，依文意实指前文表 20.3 所示不同时期的 GDP 增长公式。]所示，计算不同时间跨度下 GDP 增长的公式，与我们在<a href="m63593.html">稀缺世界中的选择</a>一章中介绍的金融储蓄按一定利率随时间复利增值的公式完全相同。两个公式包含完全相同的三个要素：</p>
+<ul>
+<li>初始本金/基数：在一个情形下是初始 GDP，在另一个情形下是初始金融储蓄额；</li>
+<li>随时间推移的增长百分比：在一个情形下是 GDP 增长率，在另一个情形下是利率；</li>
+<li>这一复利效应持续作用的时间长度。</li>
+</ul>
+<p>回想一下，复利是指在过往利息基础上继续赚取的利息，它使金融储蓄总额随时间推移大幅滚大。同样地，经济的复合增长速度——即<span class="term" data-en="compound growth rate">复合增长率（compound growth rate）</span>——意味着我们将增长率乘以一个已包含过往 GDP 增长的累积基数，从而在长期内产生惊人的累积效应。</p>
+<p>举例来说，2020 年美国中央情报局《世界概况》（<em>World Factbook</em>）报告韩国的 GDP 为 2.2 万亿美元。如果保持每年 2.8% 的增长率，五年后韩国的 GDP 将达到 2.5 万亿美元。如果我们在未来五年内将增长率逐年应用于上一年的期末 GDP，就会算出第一年末 GDP 约为 2.3 万亿美元；第二年以第一年末的 2.3 万亿美元为起点再增长 2.8%；第三年以第二年末的 GDP 为起点再增长 2.8%，依此类推，如<a href="#Table_20_04">表 20.4</a> 所示。</p>
+<div class="table-scroll"><table id="Table_20_04">
+<caption><strong>表 20.4</strong></caption>
+<thead>
+<tr><th>年份</th><th>期初 GDP</th><th>增长率 2.8%</th><th>期末金额</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2.2 万亿美元 ×</td><td>(1+0.028)</td><td>2.26 万亿美元</td></tr>
+<tr><td>2</td><td>2.3 万亿美元 ×</td><td>(1+0.028)</td><td>2.32 万亿美元</td></tr>
+<tr><td>3</td><td>2.3 万亿美元 ×</td><td>(1+0.028)</td><td>2.38 万亿美元</td></tr>
+<tr><td>4</td><td>2.4 万亿美元 ×</td><td>(1+0.028)</td><td>2.44 万亿美元</td></tr>
+<tr><td>5</td><td>2.5 万亿美元 ×</td><td>(1+0.028)</td><td>2.50 万亿美元</td></tr>
+</tbody>
+</table></div>
+<p>另一种计算未来 GDP 的方法是直接应用如下公式：</p>
+<p><span id="fs-idm98632928" class="anchor-target"></span></p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>终值</mtext><mo>=</mo><mtext>现值</mtext><mo>×</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>g</mi><msup><mo stretchy="false">)</mo><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">\text{终值} = \text{现值} \times (1 + g)^{n}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord cjk_fallback">终值</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7667em;vertical-align:-0.0833em;"></span><span class="mord text"><span class="mord cjk_fallback">现值</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.7144em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span></span></span></span></span></span></div>
+<p>其中，“终值”是指五年后的 GDP 数值，“现值”是初始 GDP 额 2.2 万亿美元，<span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi></mrow><annotation encoding="application/x-tex">g</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span></span></span></span></span> 为 2.8% 的增长率，<span class="math-inline"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span></span> 为计算增长的期数。</p>
+<p><span id="fs-idm120757200" class="anchor-target"></span></p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>终值</mtext><mo>=</mo><mn>2.2</mn><mo>×</mo><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mn>0.028</mn><msup><mo stretchy="false">)</mo><mn>5</mn></msup><mo>=</mo><mtext>2.52 万亿美元</mtext></mrow><annotation encoding="application/x-tex">\text{终值} = 2.2 \times (1 + 0.028)^{5} = \text{2.52 万亿美元}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord cjk_fallback">终值</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2.2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1.1141em;vertical-align:-0.25em;"></span><span class="mord">0.028</span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">5</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord text"><span class="mord">2.52 </span><span class="mord cjk_fallback">万亿美元</span></span></span></span></span></span></div>
+
+</div></aside>
+</div><div class="col-en"><aside class="callout callout-clear-it-up" data-callout="clear-it-up"><div class="callout-header"><span class="callout-badge"><span class="callout-icon">◈</span>Clear It Up</span><span class="callout-title">How are compound growth rates and compound interest rates related?</span></div><div class="callout-body">
+<p>The formula for GDP growth rates over different periods of time, as <a href="#CNX_Econ_C20_009">Figure 20.3</a> shows, is exactly the same as the formula for how a given amount of financial savings grows at a certain interest rate over time, as presented in <a href="m63593.html">Choice in a World of Scarcity</a>. Both formulas have the same ingredients:</p>
+<ul>
+<li>an original starting amount, in one case GDP and in the other case an amount of financial saving;</li>
+<li>a percentage increase over time, in one case the GDP growth rate and in the other case an interest rate;</li>
+<li>and an amount of time over which this effect happens.</li>
+</ul>
+<p>Recall that compound interest is interest that is earned on past interest. It causes the total amount of financial savings to grow dramatically over time. Similarly, compound rates of economic growth, or the <span class="term" data-en="compound growth rate">compound growth rate</span>, means that we multiply the rate of growth by a base that includes past GDP growth, with dramatic effects over time.</p>
+<p>For example, in 2020, the Central Intelligence Agency's World Fact Book reported that South Korea had a GDP of $2.2 trillion. With a growth rate of 2.8% per year, South Korea's GDP will be $2.5 trillion in five years. If we apply the growth rate to each year’s ending GDP for the next five years, we will calculate that at the end of year one, GDP is $2.3 trillion. In year two, we start with the end-of-year one value of $2.3 trillion and increase it by 2.8%. Year three starts with the end-of-year two GDP, and we increase it by 2.8% and so on, as <a href="#Table_20_04">Table 20.4</a> depicts.</p>
+<div class="table-scroll"><table id="Table_20_04">
+<caption><strong>Table 20.4</strong></caption>
+<thead>
+<tr><th>Year</th><th>Starting GDP</th><th>Growth Rate 2.8%</th><th>Year-End Amount</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>$2.2 Trillion ×</td><td>(1+0.028)</td><td>$2.26 Trillion</td></tr>
+<tr><td>2</td><td>$2.3 Trillion ×</td><td>(1+0.028)</td><td>$2.32 Trillion</td></tr>
+<tr><td>3</td><td>$2.3 Trillion ×</td><td>(1+0.028)</td><td>$2.38 Trillion</td></tr>
+<tr><td>4</td><td>$2.4 Trillion ×</td><td>(1+0.028)</td><td>$2.44 Trillion</td></tr>
+<tr><td>5</td><td>$2.5 Trillion ×</td><td>(1+0.028)</td><td>$2.50 Trillion</td></tr>
+</tbody>
+</table></div>
+<p>Another way to calculate the growth rate is to apply the following formula:</p>
+<p><span id="fs-idm98632928" class="anchor-target"></span></p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msup><mrow><mtext>Future Value = Present Value </mtext><mo>×</mo><mtext> (1 + g)</mtext></mrow><mtext>n</mtext></msup></mrow><annotation encoding="application/x-tex">{\text{Future Value = Present Value } \times \text{ (1 + g)}}^{\text{n}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0543em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord"><span class="mord text"><span class="mord">Future Value = Present Value </span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord"> (1 + g)</span></span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8043em;"><span style="top:-3.2029em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">n</span></span></span></span></span></span></span></span></span></span></span></span></span></span></div>
+<p>Where “future value” is the value of GDP five years hence, “present value” is the starting GDP amount of $2.2 trillion, “g” is the growth rate of 2.8%, and “n” is the number of periods for which we are calculating growth.</p>
+<p><span id="fs-idm120757200" class="anchor-target"></span></p>
+<div class="math-display"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msup><mrow><mtext>Future Value = 2.2 </mtext><mo>×</mo><mtext> (1+0.028)</mtext></mrow><mtext>5</mtext></msup><mtext>= $2.52 trillion</mtext></mrow><annotation encoding="application/x-tex">{\text{Future Value = 2.2 } \times \text{ (1+0.028)}}^{\text{5}} \text{= \$2.52 trillion}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.204em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord"><span class="mord text"><span class="mord">Future Value = 2.2 </span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord"> (1+0.028)</span></span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.954em;"><span style="top:-3.2029em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">5</span></span></span></span></span></span></span></span></span></span><span class="mord text"><span class="mord">= $2.52 trillion</span></span></span></span></span></span></div>
+
+</div></aside>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="summary">
+<h2 id="fs-idm24672272">核心概念与小结</h2>
+<p>生产率是每名劳动者或每工作一小时所创造的产出价值，我们可以用每名劳动者的 GDP（劳均 GDP）或每工时 GDP 来衡量。美国在 1973 至 1989 年间经历了生产率放缓；此后美国生产率总体上有所回升，但 2011 至 2016 年间非农商业部门的年生产率增幅均不足 1%，未来几年的生产率增速仍不明朗。生产率增长率是决定一国长期经济增长速度与更高工资水平的首要因素。历经数十年乃至数代人，年均经济增长率上看似微不足道的几个百分点之差，便会在人均 GDP 上造就天壤之别。总生产函数刻画了经济体中的特定投入（如人力资本、物质资本与技术）如何转化为以人均 GDP 衡量的产出。</p>
+<p>复利与复合增长率的作用机制与生产率增长相同：看似微小的百分点变化，经过时间累积会对收入产生巨大影响。</p>
+</section>
+</div><div class="col-en"><section class="summary">
+<h2 id="fs-idm24672272">Key Concepts and Summary</h2>
+<p>We can measure productivity, the value of what is produced per worker, or per hour worked, as the level of GDP per worker or GDP per hour. The United States experienced a productivity slowdown between 1973 and 1989. Since then, U.S. productivity has rebounded for the most part, but annual growth in productivity in the nonfarm business sector has been less than one percent each year between 2011 and 2016. It is not clear what productivity growth will be in the coming years. The rate of productivity growth is the primary determinant of an economy’s rate of long-term economic growth and higher wages. Over decades and generations, seemingly small differences of a few percentage points in the annual rate of economic growth make an enormous difference in GDP per capita. An aggregate production function specifies how certain inputs in the economy, like human capital, physical capital, and technology, lead to the output measured as GDP per capita.</p>
+<p>Compound interest and compound growth rates behave in the same way as productivity rates. Seemingly small changes in percentage points can have big impacts on income over time.</p>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="self-check-questions">
+<h2 id="fs-idm124574080">自测题</h2>
+<div class="exercise" id="fs-idm169473344" data-num="6">
+<p><strong>6.</strong> 除了每工作一小时的产出之外，还有其他衡量生产率的方法吗？</p>
+<details class="solution" id="fs-idm196950352">
+<summary>参考答案</summary>
+<div class="solution-body">
+<p>有。由于生产率是每单位投入对应的产出，我们还可以用每名劳动者（投入）创造的 GDP（产出）来衡量生产率。</p>
+</div>
+</details>
+</div>
+<div class="exercise" id="fs-idm1898256" data-num="7">
+<p><strong>7.</strong> 假设有两个国家：韩国和美国。韩国的年增长率为 4%，美国的年增长率为 1%。为简化起见，假设两国从相同的虚构收入水平——10,000 美元——起步。20 年后美国和韩国的收入将分别是多少？20 年内两国的收入各自增长为原来的多少倍？</p>
+<details class="solution" id="fs-idm149250544">
+<summary>参考答案</summary>
+<div class="solution-body">
+<p>20 年后，美国的收入将为 10,000 × (1 + 0.01)<sup>20</sup> = 12,201.90 美元，韩国的收入将为 10,000 × (1 + 0.04)<sup>20</sup> = 21,911.23 美元。韩国的收入增长为原来的 2.1 倍[译注：21,911.23 / 10,000 ≈ 2.19，按常规四舍五入约为 2.2 倍。]，美国则增长为原来的 1.2 倍。</p>
+</div>
+</details>
+</div>
+</section>
+</div><div class="col-en"><section class="self-check-questions">
+<h2 id="fs-idm124574080">Self-Check Questions</h2>
+<div class="exercise" id="fs-idm169473344" data-num="6">
+<p><strong>6.</strong> Are there other ways in which we can measure productivity besides the amount produced per hour of work?</p>
+<details class="solution" id="fs-idm196950352">
+<summary>Solution</summary>
+<div class="solution-body">
+<p>Yes. Since productivity is output per unit of input, we can measure productivity using GDP (output) per worker (input).</p>
+</div>
+</details>
+</div>
+<div class="exercise" id="fs-idm1898256" data-num="7">
+<p><strong>7.</strong> Assume there are two countries: South Korea and the United States. South Korea grows at 4% and the United States grows at 1%. For the sake of simplicity, assume they both start from the same fictional income level, $10,000. What will the incomes of the United States and South Korea be in 20 years? By how many multiples will each country’s income grow in 20 years?</p>
+<details class="solution" id="fs-idm149250544">
+<summary>Solution</summary>
+<div class="solution-body">
+<p>In 20 years the United States will have an income of 10,000 × (1 + 0.01)<sup>20</sup> = $12,201.90, and South Korea will have an income of 10,000 × (1 + 0.04)<sup>20</sup> = $21,911.23. South Korea has grown by a multiple of 2.1 and the United States by a multiple of 1.2.</p>
+</div>
+</details>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="review-questions">
+<h2 id="fs-idm69360224">复习题</h2>
+<div class="exercise" id="fs-idp3169792" data-num="8">
+<p><strong>8.</strong> 人均 GDP 的计算方法与劳动生产率有何不同？</p>
+</div>
+<div class="exercise" id="fs-idm11553072" data-num="9">
+<p><strong>9.</strong> 劳动生产率的提高如何带来人均 GDP 的增长？</p>
+</div>
+</section>
+</div><div class="col-en"><section class="review-questions">
+<h2 id="fs-idm69360224">Review Questions</h2>
+<div class="exercise" id="fs-idp3169792" data-num="8">
+<p><strong>8.</strong> How is GDP per capita calculated differently from labor productivity?</p>
+</div>
+<div class="exercise" id="fs-idm11553072" data-num="9">
+<p><strong>9.</strong> How do gains in labor productivity lead to gains in GDP per capita?</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="critical-thinking">
+<h2 id="fs-idp3070048">批判性思考题</h2>
+<div class="exercise" id="fs-idm87456384" data-num="10">
+<p><strong>10.</strong> <a href="#">劳动生产率与经济增长</a>一节阐述了生产率提高与工资上涨相伴而行的逻辑。请具体说明一种不符合这一规律的情形，并解释原因。</p>
+</div>
+<div class="exercise" id="fs-idp24017680" data-num="11">
+<p><strong>11.</strong> 劳动生产率的变化是国际上最受关注的经济增长统计指标之一。访问圣路易斯联邦储备银行网站并找到数据板块（http://research.stlouisfed.org），在 FRED 经济数据库中查找劳动生产率的国际对比数据（Growth Rate of Total Labor Productivity，总劳动生产率增长率），比较两个国家近年来的表现，并说明你认为导致两国劳动生产率差异的原因可能是什么。</p>
+</div>
+<div class="exercise" id="fs-idp58867296" data-num="12">
+<p><strong>12.</strong> 回到关于“比较两国的经济表现”的<a href="#fs-idm14493936">「实战演练」</a>专栏，审视你所选择的两个国家的数据。两国有哪些相似之处？又有哪些不同之处？</p>
+</div>
+</section>
+</div><div class="col-en"><section class="critical-thinking">
+<h2 id="fs-idp3070048">Critical Thinking Questions</h2>
+<div class="exercise" id="fs-idm87456384" data-num="10">
+<p><strong>10.</strong> <a href="#">Labor Productivity and Economic Growth</a> outlined the logic of how increased productivity is associated with increased wages. Detail a situation where this is not the case and explain why it is not.</p>
+</div>
+<div class="exercise" id="fs-idp24017680" data-num="11">
+<p><strong>11.</strong> Change in labor productivity is one of the most watched international statistics of growth. Visit the St. Louis Federal Reserve website and find the data section (http://research.stlouisfed.org). Find international comparisons of labor productivity, listed under the FRED Economic database (Growth Rate of Total Labor Productivity), and compare two countries in the recent past. State what you think the reasons for differences in labor productivity could be.</p>
+</div>
+<div class="exercise" id="fs-idp58867296" data-num="12">
+<p><strong>12.</strong> Refer back to the <a href="#fs-idm14493936">Work It Out</a> about Comparing the Economies of Two Countries and examine the data for the two countries you chose. How are they similar? How are they different?</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row"><div class="col-zh"><section class="problems">
+<h2 id="fs-idp54092960">计算与应用题</h2>
+<div class="exercise" id="fs-idm26651088" data-num="13">
+<p><strong>13.</strong> 一个经济体的初始人均 GDP 为 5,000 美元。如果按 2% 的年率增长 20 年，人均 GDP 将达到多少？按 2% 的年率增长 40 年呢？按 4% 的年率增长 40 年呢？按 6% 的年率增长 40 年呢？</p>
+</div>
+<div class="exercise" id="fs-idm64848064" data-num="14">
+<p><strong>14.</strong> 一个经济体的初始人均 GDP 为 12,000 欧元。如果按 3% 的年率增长 10 年，人均 GDP 将达到多少？按 3% 的年率增长 30 年呢？按 6% 的年率增长 30 年呢？</p>
+</div>
+<div class="exercise" id="fs-idm107717792" data-num="15">
+<p><strong>15.</strong> 假设加拿大普通劳动者的生产率水平为每小时 30 美元，而英国普通劳动者的生产率水平为每小时 25 美元（均以美元计价）。在未来五年内，假设加拿大劳动者生产率每年增长 1%，而英国劳动者生产率每年增长 3%。五年后，哪一国的生产率水平更高？高出多少？</p>
+</div>
+<div class="exercise" id="fs-idm73489472" data-num="16">
+<p><strong>16.</strong> 假设美国经济中普通劳动者的生产率是墨西哥普通劳动者的八倍。如果美国劳动者的生产率在 25 年内每年增长 2%，而墨西哥劳动者的生产率在 25 年内每年增长 6%，25 年后哪一国的劳动者生产率更高？</p>
+</div>
+</section>
+</div><div class="col-en"><section class="problems">
+<h2 id="fs-idp54092960">Problems</h2>
+<div class="exercise" id="fs-idm26651088" data-num="13">
+<p><strong>13.</strong> An economy starts off with a GDP per capita of $5,000. How large will the GDP per capita be if it grows at an annual rate of 2% for 20 years? 2% for 40 years? 4% for 40 years? 6% for 40 years?</p>
+</div>
+<div class="exercise" id="fs-idm64848064" data-num="14">
+<p><strong>14.</strong> An economy starts off with a GDP per capita of 12,000 euros. How large will the GDP per capita be if it grows at an annual rate of 3% for 10 years? 3% for 30 years? 6% for 30 years?</p>
+</div>
+<div class="exercise" id="fs-idm107717792" data-num="15">
+<p><strong>15.</strong> Say that the average worker in Canada has a productivity level of $30 per hour while the average worker in the United Kingdom has a productivity level of $25 per hour (both measured in U.S. dollars). Over the next five years, say that worker productivity in Canada grows at 1% per year while worker productivity in the UK grows 3% per year. After five years, who will have the higher productivity level, and by how much?</p>
+</div>
+<div class="exercise" id="fs-idm73489472" data-num="16">
+<p><strong>16.</strong> Say that the average worker in the U.S. economy is eight times as productive as an average worker in Mexico. If the productivity of U.S. workers grows at 2% for 25 years and the productivity of Mexico’s workers grows at 6% for 25 years, which country will have higher worker productivity at that point?</p>
+</div>
+</section>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><h2 id="glossary">核心术语表</h2>
+</div><div class="col-en"><h2 id="glossary">Glossary</h2>
+</div></div>
+<div class="bilingual-row bilingual-row-anchor"><div class="col-zh"><dl>
+<dt data-en="aggregate production function">总生产函数（aggregate production function）</dt>
+<dd>整个经济体将人力资本、物质资本和技术等经济投入转化为以人均 GDP 衡量的产出的过程。</dd>
+<dt data-en="compound growth rate">复合增长率（compound growth rate）</dt>
+<dd>基于包含过往 GDP 增长在内的累积基数计算得出的增长率。</dd>
+<dt data-en="human capital">人力资本（human capital）</dt>
+<dd>劳动者积累的技能与受教育水平。</dd>
+<dt data-en="innovation">创新（innovation）</dt>
+<dd>将知识进展实际应用于新产品或新服务的过程。</dd>
+<dt data-en="invention">发明（invention）</dt>
+<dd>知识领域的新进展。</dd>
+<dt data-en="labor productivity">劳动生产率（labor productivity）</dt>
+<dd>每名劳动者或每工作一小时所创造的产出价值（有时亦称工人生产率）。</dd>
+<dt data-en="production function">生产函数（production function）</dt>
+<dd>企业将劳动、机器设备和原材料等经济投入转化为供消费者使用的商品和服务等产出的过程。</dd>
+<dt data-en="technological change">技术变革（technological change）</dt>
+<dd>发明（知识的新进展）与创新的结合。</dd>
+</dl></div><div class="col-en"><dl>
+<dt data-en="aggregate production function">aggregate production function</dt>
+<dd>the process whereby an economy as a whole turns economic inputs such as human capital, physical capital, and technology into output measured as GDP per capita</dd>
+<dt data-en="compound growth rate">compound growth rate</dt>
+<dd>the rate of growth when multiplied by a base that includes past GDP growth</dd>
+<dt data-en="human capital">human capital</dt>
+<dd>the accumulated skills and education of workers</dd>
+<dt data-en="innovation">innovation</dt>
+<dd>putting advances in knowledge to use in a new product or service</dd>
+<dt data-en="invention">invention</dt>
+<dd>advances in knowledge</dd>
+<dt data-en="labor productivity">labor productivity</dt>
+<dd>the value of what is produced per worker, or per hour worked (sometimes called worker productivity)</dd>
+<dt data-en="production function">production function</dt>
+<dd>the process whereby a firm turns economic inputs like labor, machinery, and raw materials into outputs like goods and services that consumers use</dd>
+<dt data-en="technological change">technological change</dt>
+<dd>a combination of invention—advances in knowledge—and innovation</dd>
+</dl></div></div></div><nav class="pager" aria-label="章节导航"><a class="pager-card pager-prev" href="m64111.html"><span class="pager-dir">← 上一节</span><span class="pager-title">20.1 经济增长是相对晚近的历史现象</span></a><a class="pager-card pager-next" href="m64112.html"><span class="pager-dir">下一节 →</span><span class="pager-title">20.3 经济增长的构成要素</span></a></nav></article>
+        <footer class="site-footer">
+          <div>
+            <strong>经济学原理（第三版）</strong>（原著：<em>Principles of Economics 3e</em>，OpenStax / Rice University）。
+            原著由 <a href="https://openstax.org/details/books/principles-economics-3e" target="_blank" rel="noopener">OpenStax</a> 依据 CC BY 4.0 协议公开发布；本简体中文译本及重绘矢量图表采用
+            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 协议发布。
+            <a href="about.html">查看完整版权与致谢声明</a>。
+          </div>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <div id="search-backdrop" class="search-backdrop" role="dialog" aria-modal="true" aria-label="全书搜索">
+    <div class="search-dialog">
+      <div class="search-input-wrap">
+        <span>🔍</span>
+        <input id="search-modal-input" class="search-modal-input" type="search" placeholder="搜索中英文正文、章节标题或核心术语…" autocomplete="off" />
+        <span class="kbd-hint">ESC</span>
+      </div>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <script src="assets/glossary_data.js"></script>
+  <script src="assets/search_index.js"></script>
+  <script src="assets/web.js"></script>
+</body>
+</html>
