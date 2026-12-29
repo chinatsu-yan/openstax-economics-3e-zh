@@ -23,7 +23,7 @@
 - **📦 完整出版物一键下载（Release `v1.0.0`）**：<https://github.com/chinatsu-yan/openstax-economics-3e-zh/releases/tag/v1.0.0>
   - 全卷印刷级 PDF（`principles-of-economics-3e-zh.pdf`）、标准 EPUB 3（`principles-of-economics-3e-zh.epub`）、离线 Web 电子书包（`web_ebook.zip`）、全书合并 Markdown 及中英术语总表
   - 独立微观经济学分册套件（导言 + 第 1–18 章 + 附录，含 PDF / EPUB 3 / Web 离线包 / Markdown）
-  - 全书 36 个独立出版单元单章 PDF 合集（`chapters_pdf_all_36.zip`）
+  - 全书 36 个独立出版单元单章 PDF 分卷合集（`chapters_pdf_part1_ch00-12.zip`、`chapters_pdf_part2_ch13-24.zip`、`chapters_pdf_part3_ch25-34_appendices.zip`）
 - **✅ 第二轮全书深度精校终审报告**：[`progress/qa_reports/round2_full_proofread_report.md`](./progress/qa_reports/round2_full_proofread_report.md)
 - **📚 经济学翻译规范与权威术语库**：[`glossary/STYLE_GUIDE.md`](./glossary/STYLE_GUIDE.md) · [`glossary/canonical_glossary.json`](./glossary/canonical_glossary.json)
 
