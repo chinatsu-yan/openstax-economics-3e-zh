@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 515" width="900" height="515" role="img" aria-label="弹性与税收归宿">
+<style>
+  text { font-family: 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', 'Source Han Sans SC', 'Hiragino Sans GB', 'SimHei', sans-serif; user-select: none; }
+</style>
+<defs>
+<marker id="arrow-navy" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#1B365D"/></marker>
+<marker id="arrow-sm-navy" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#1B365D"/></marker>
+<marker id="arrow-lg-navy" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#1B365D"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#0072B2"/></marker>
+<marker id="arrow-sm-blue" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#0072B2"/></marker>
+<marker id="arrow-lg-blue" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#0072B2"/></marker>
+<marker id="arrow-blue-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#56A3D9"/></marker>
+<marker id="arrow-sm-blue-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#56A3D9"/></marker>
+<marker id="arrow-lg-blue-light" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#56A3D9"/></marker>
+<marker id="arrow-crimson" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#C0392B"/></marker>
+<marker id="arrow-sm-crimson" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#C0392B"/></marker>
+<marker id="arrow-lg-crimson" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#C0392B"/></marker>
+<marker id="arrow-crimson-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#E07A6E"/></marker>
+<marker id="arrow-sm-crimson-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#E07A6E"/></marker>
+<marker id="arrow-lg-crimson-light" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#E07A6E"/></marker>
+<marker id="arrow-amber" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#D97706"/></marker>
+<marker id="arrow-sm-amber" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#D97706"/></marker>
+<marker id="arrow-lg-amber" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#D97706"/></marker>
+<marker id="arrow-teal" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#0F766E"/></marker>
+<marker id="arrow-sm-teal" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#0F766E"/></marker>
+<marker id="arrow-lg-teal" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#0F766E"/></marker>
+<marker id="arrow-purple" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#6D28D9"/></marker>
+<marker id="arrow-sm-purple" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#6D28D9"/></marker>
+<marker id="arrow-lg-purple" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#6D28D9"/></marker>
+<marker id="arrow-dark" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#1E293B"/></marker>
+<marker id="arrow-sm-dark" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#1E293B"/></marker>
+<marker id="arrow-lg-dark" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#1E293B"/></marker>
+<marker id="arrow-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#475569"/></marker>
+<marker id="arrow-sm-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#475569"/></marker>
+<marker id="arrow-lg-muted" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#475569"/></marker>
+<pattern id="hatch-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#0072B2" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#0072B2" stroke-width="1.8" stroke-opacity="0.24"/></pattern>
+<pattern id="hatch-crimson" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="8" height="8" fill="#C0392B" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#C0392B" stroke-width="1.8" stroke-opacity="0.24"/></pattern>
+<pattern id="hatch-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#D97706" fill-opacity="0.13"/><line x1="0" y1="0" x2="0" y2="8" stroke="#D97706" stroke-width="1.8" stroke-opacity="0.28"/></pattern>
+<pattern id="hatch-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="8" height="8" fill="#0F766E" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#0F766E" stroke-width="1.8" stroke-opacity="0.24"/></pattern>
+<pattern id="hatch-navy" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#1B365D" fill-opacity="0.09"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1B365D" stroke-width="1.8" stroke-opacity="0.18"/></pattern>
+<filter id="soft-shadow" x="-10%" y="-10%" width="125%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="2.8" flood-color="#0F172A" flood-opacity="0.09"/></filter>
+<clipPath id="card-clip"><rect x="1" y="1" width="898" height="513" rx="10" ry="10"/></clipPath>
+<clipPath id="clip-plot-1"><rect x="116.0" y="116.0" width="315.0" height="293.0"/></clipPath>
+<clipPath id="clip-plot-2"><rect x="549.0" y="116.0" width="315.0" height="293.0"/></clipPath>
+</defs>
+<g id="layer-bg">
+<rect x="1" y="1" width="898" height="513" rx="10" ry="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="1" y="1" width="898" height="5" fill="#1B365D" opacity="0.92" clip-path="url(#card-clip)"/>
+<rect x="116.0" y="116.0" width="315.0" height="293.0" fill="#FAFBFD"/>
+<rect x="549.0" y="116.0" width="315.0" height="293.0" fill="#FAFBFD"/>
+</g>
+<g id="layer-fills">
+<path d="M 116.00,256.64 L 242.00,256.64 L 242.00,240.23 L 116.00,240.23 Z" fill="url(#hatch-blue)" fill-opacity="1.0" stroke="#0072B2" stroke-width="1.0" clip-path="url(#clip-plot-1)"/>
+<path d="M 116.00,333.99 L 242.00,333.99 L 242.00,256.64 L 116.00,256.64 Z" fill="url(#hatch-crimson)" fill-opacity="1.0" stroke="#C0392B" stroke-width="1.0" clip-path="url(#clip-plot-1)"/>
+<path d="M 549.00,256.64 L 675.00,256.64 L 675.00,179.29 L 549.00,179.29 Z" fill="url(#hatch-blue)" fill-opacity="1.0" stroke="#0072B2" stroke-width="1.0" clip-path="url(#clip-plot-2)"/>
+<path d="M 549.00,273.05 L 675.00,273.05 L 675.00,256.64 L 549.00,256.64 Z" fill="url(#hatch-crimson)" fill-opacity="1.0" stroke="#C0392B" stroke-width="1.0" clip-path="url(#clip-plot-2)"/>
+</g>
+<g id="layer-guides">
+<line x1="292.4" y1="256.6" x2="292.4" y2="409.0" stroke="#6D28D9" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="116.0" y1="256.6" x2="292.4" y2="256.6" stroke="#6D28D9" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="242.0" y1="334.0" x2="242.0" y2="409.0" stroke="#6D28D9" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="116.0" y1="240.2" x2="116.0" y2="240.2" stroke="#64748B" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="116.0" y1="334.0" x2="116.0" y2="334.0" stroke="#64748B" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="725.4" y1="256.6" x2="725.4" y2="409.0" stroke="#6D28D9" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="549.0" y1="256.6" x2="725.4" y2="256.6" stroke="#6D28D9" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="675.0" y1="273.0" x2="675.0" y2="409.0" stroke="#6D28D9" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="549.0" y1="179.3" x2="549.0" y2="179.3" stroke="#64748B" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="549.0" y1="273.0" x2="549.0" y2="273.0" stroke="#64748B" stroke-width="1.4" stroke-dasharray="5,4"/>
+</g>
+<g id="layer-curves">
+<rect x="116.0" y="240.2" width="126.0" height="93.8" fill="none" stroke="#1B365D" stroke-width="1.6"/>
+<path d="M 147.50,209.47 L 412.10,295.61" fill="none" stroke="#0072B2" stroke-width="2.8" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  clip-path="url(#clip-plot-1)"/>
+<path d="M 219.95,367.83 L 374.30,130.94" fill="none" stroke="#C0392B" stroke-width="2.8" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  clip-path="url(#clip-plot-1)"/>
+<rect x="549.0" y="179.3" width="126.0" height="93.8" fill="none" stroke="#1B365D" stroke-width="1.6"/>
+<path d="M 649.80,140.61 L 807.30,382.34" fill="none" stroke="#0072B2" stroke-width="2.8" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  clip-path="url(#clip-plot-2)"/>
+<path d="M 624.60,289.46 L 845.10,217.67" fill="none" stroke="#C0392B" stroke-width="2.8" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  clip-path="url(#clip-plot-2)"/>
+</g>
+<g id="layer-markers">
+<circle cx="292.4" cy="256.6" r="4.6" fill="#1B365D" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="242.0" cy="240.2" r="3.8" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="242.0" cy="334.0" r="3.8" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="725.4" cy="256.6" r="4.6" fill="#1B365D" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="675.0" cy="179.3" r="3.8" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="675.0" cy="273.0" r="3.8" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.8"/>
+</g>
+<g id="layer-annotations">
+<text x="179.0" y="299.3" font-size="11.5" font-weight="700" text-anchor="middle" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true">生产者税负</text>
+<text x="179.0" y="299.3" font-size="11.5" font-weight="700" text-anchor="middle" fill="#C0392B">生产者税负</text>
+<text x="418.1" y="302.3" font-size="13.5" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">D</tspan></text>
+<text x="418.1" y="302.3" font-size="13.5" font-weight="700" text-anchor="start" fill="#0072B2"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">D</tspan></text>
+<text x="380.3" y="131.7" font-size="13.5" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">S</tspan></text>
+<text x="380.3" y="131.7" font-size="13.5" font-weight="700" text-anchor="start" fill="#C0392B"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">S</tspan></text>
+<text x="302.4" y="255.0" font-size="12.5" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">E</tspan></text>
+<text x="302.4" y="255.0" font-size="12.5" font-weight="700" text-anchor="start" fill="#1B365D"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">E</tspan></text>
+<path d="M 84.0,240.2 Q 89.0,244.0 89.0,257.1 L 89.3,279.6 Q 89.5,286.2 95.0,287.1 Q 89.5,288.0 89.3,294.6 L 89.0,317.1 Q 89.0,330.2 84.0,334.0" fill="none" stroke="#D97706" stroke-width="2.0"/>
+<text x="68.0" y="275.5" font-size="12.0" font-weight="700" text-anchor="end" fill="#D97706"><tspan x="68.0" dy="0.0">消</tspan><tspan x="68.0" dy="15.8">费</tspan><tspan x="68.0" dy="15.8">税</tspan></text>
+<path d="M 201.5,180.1 L 185.3,248.4" fill="none" stroke="#0072B2" stroke-width="1.6" marker-end="url(#arrow-sm-blue)"/>
+<rect x="145.7" y="157.4" width="117.0" height="22.7" rx="6" ry="6" fill="#E8F4FA" stroke="#0072B2" stroke-width="1.3" filter="url(#soft-shadow)"/>
+<text x="204.2" y="172.6" font-size="11.0" font-weight="500" text-anchor="middle" fill="#0072B2">消费者税负（较小）</text>
+<path d="M 179.0,368.9 L 179.0,329.6" fill="none" stroke="#1B365D" stroke-width="1.6" marker-end="url(#arrow-sm-navy)"/>
+<rect x="142.9" y="368.9" width="72.1" height="21.7" rx="6" ry="6" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.3" filter="url(#soft-shadow)"/>
+<text x="179.0" y="383.6" font-size="11.0" font-weight="500" text-anchor="middle" fill="#1B365D">总税收收入</text>
+<text x="612.0" y="222.0" font-size="11.5" font-weight="700" text-anchor="middle" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round" aria-hidden="true">消费者税负</text>
+<text x="612.0" y="222.0" font-size="11.5" font-weight="700" text-anchor="middle" fill="#0072B2">消费者税负</text>
+<text x="813.3" y="391.1" font-size="13.5" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">D</tspan></text>
+<text x="813.3" y="391.1" font-size="13.5" font-weight="700" text-anchor="start" fill="#0072B2"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">D</tspan></text>
+<text x="851.1" y="218.4" font-size="13.5" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">S</tspan></text>
+<text x="851.1" y="218.4" font-size="13.5" font-weight="700" text-anchor="start" fill="#C0392B"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">S</tspan></text>
+<text x="735.4" y="269.0" font-size="12.5" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">E</tspan></text>
+<text x="735.4" y="269.0" font-size="12.5" font-weight="700" text-anchor="start" fill="#1B365D"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">E</tspan></text>
+<path d="M 517.0,179.3 Q 522.0,183.0 522.0,196.2 L 522.3,218.7 Q 522.5,225.2 528.0,226.2 Q 522.5,227.1 522.3,233.7 L 522.0,256.2 Q 522.0,269.3 517.0,273.0" fill="none" stroke="#D97706" stroke-width="2.0"/>
+<text x="501.0" y="214.5" font-size="12.0" font-weight="700" text-anchor="end" fill="#D97706"><tspan x="501.0" dy="0.0">消</tspan><tspan x="501.0" dy="15.8">费</tspan><tspan x="501.0" dy="15.8">税</tspan></text>
+<path d="M 663.8,324.4 L 621.5,264.8" fill="none" stroke="#C0392B" stroke-width="1.6" marker-end="url(#arrow-sm-crimson)"/>
+<rect x="613.4" y="324.4" width="117.0" height="22.7" rx="6" ry="6" fill="#FDEDEC" stroke="#C0392B" stroke-width="1.3" filter="url(#soft-shadow)"/>
+<text x="671.9" y="339.6" font-size="11.0" font-weight="500" text-anchor="middle" fill="#C0392B">生产者税负（较小）</text>
+<path d="M 591.8,365.9 L 580.5,274.5" fill="none" stroke="#1B365D" stroke-width="1.6" marker-end="url(#arrow-sm-navy)"/>
+<rect x="557.1" y="365.9" width="72.1" height="21.7" rx="6" ry="6" fill="#FFFFFF" stroke="#1B365D" stroke-width="1.3" filter="url(#soft-shadow)"/>
+<text x="593.1" y="380.6" font-size="11.0" font-weight="500" text-anchor="middle" fill="#1B365D">总税收收入</text>
+</g>
+<g id="layer-ui">
+<text x="450.0" y="35.0" font-size="17.0" font-weight="700" text-anchor="middle" fill="#1B365D">弹性与税收归宿</text>
+<text x="450.0" y="55.4" font-size="12.5" font-weight="400" text-anchor="middle" fill="#475569">消费税在消费者支付价（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan><tspan dy="3.0" font-size="9.0">c</tspan><tspan dy="-3.0" font-size="12.5">&#8203;</tspan>）与生产者实得价（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan><tspan dy="3.0" font-size="9.0">p</tspan><tspan dy="-3.0" font-size="12.5">&#8203;</tspan>）之间形成税收楔子，弹性较小的一方承担更大税负</text>
+<text x="273.5" y="98.9" font-size="14.0" font-weight="700" text-anchor="middle" fill="#1B365D">(a) 需求富有弹性且供给缺乏弹性</text>
+<text x="106.0" y="427.0" font-size="11.5" font-weight="500" text-anchor="end" fill="#475569">0</text>
+<line x1="116.0" y1="409.0" x2="116.0" y2="106.0" stroke="#1B365D" stroke-width="2.0" stroke-linecap="square" marker-end="url(#arrow-navy)"/>
+<line x1="116.0" y1="409.0" x2="441.0" y2="409.0" stroke="#1B365D" stroke-width="2.0" stroke-linecap="square" marker-end="url(#arrow-navy)"/>
+<text x="273.5" y="449.6" font-size="13.0" font-weight="700" text-anchor="middle" fill="#1B365D">数量（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">Q</tspan>）</text>
+<text x="116.0" y="97.5" font-size="13.0" font-weight="700" text-anchor="middle" fill="#1B365D">价格（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan>）</text>
+<text x="292.4" y="430.2" font-size="12.0" font-weight="700" text-anchor="middle" fill="#1B365D"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">Q</tspan><tspan dy="2.88" font-size="8.64">e</tspan><tspan dy="-2.88" font-size="12.0">&#8203;</tspan></text>
+<text x="106.0" y="264.8" font-size="12.0" font-weight="700" text-anchor="end" fill="#1B365D"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan><tspan dy="2.88" font-size="8.64">e</tspan><tspan dy="-2.88" font-size="12.0">&#8203;</tspan></text>
+<text x="242.0" y="430.2" font-size="12.0" font-weight="700" text-anchor="middle" fill="#1B365D"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">Q</tspan><tspan dy="2.88" font-size="8.64">t</tspan><tspan dy="-2.88" font-size="12.0">&#8203;</tspan></text>
+<text x="106.0" y="239.4" font-size="12.0" font-weight="700" text-anchor="end" fill="#0072B2"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan><tspan dy="2.88" font-size="8.64">c</tspan><tspan dy="-2.88" font-size="12.0">&#8203;</tspan></text>
+<text x="106.0" y="338.2" font-size="12.0" font-weight="700" text-anchor="end" fill="#C0392B"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan><tspan dy="2.88" font-size="8.64">p</tspan><tspan dy="-2.88" font-size="12.0">&#8203;</tspan></text>
+<text x="706.5" y="98.9" font-size="14.0" font-weight="700" text-anchor="middle" fill="#1B365D">(b) 供给富有弹性且需求缺乏弹性</text>
+<text x="539.0" y="427.0" font-size="11.5" font-weight="500" text-anchor="end" fill="#475569">0</text>
+<line x1="549.0" y1="409.0" x2="549.0" y2="106.0" stroke="#1B365D" stroke-width="2.0" stroke-linecap="square" marker-end="url(#arrow-navy)"/>
+<line x1="549.0" y1="409.0" x2="874.0" y2="409.0" stroke="#1B365D" stroke-width="2.0" stroke-linecap="square" marker-end="url(#arrow-navy)"/>
+<text x="706.5" y="449.6" font-size="13.0" font-weight="700" text-anchor="middle" fill="#1B365D">数量（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">Q</tspan>）</text>
+<text x="549.0" y="97.5" font-size="13.0" font-weight="700" text-anchor="middle" fill="#1B365D">价格（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan>）</text>
+<text x="725.4" y="430.2" font-size="12.0" font-weight="700" text-anchor="middle" fill="#1B365D"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">Q</tspan><tspan dy="2.88" font-size="8.64">e</tspan><tspan dy="-2.88" font-size="12.0">&#8203;</tspan></text>
+<text x="539.0" y="256.8" font-size="12.0" font-weight="700" text-anchor="end" fill="#1B365D"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan><tspan dy="2.88" font-size="8.64">e</tspan><tspan dy="-2.88" font-size="12.0">&#8203;</tspan></text>
+<text x="675.0" y="430.2" font-size="12.0" font-weight="700" text-anchor="middle" fill="#1B365D"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">Q</tspan><tspan dy="2.88" font-size="8.64">t</tspan><tspan dy="-2.88" font-size="12.0">&#8203;</tspan></text>
+<text x="539.0" y="183.5" font-size="12.0" font-weight="700" text-anchor="end" fill="#0072B2"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan><tspan dy="2.88" font-size="8.64">c</tspan><tspan dy="-2.88" font-size="12.0">&#8203;</tspan></text>
+<text x="539.0" y="282.2" font-size="12.0" font-weight="700" text-anchor="end" fill="#C0392B"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan><tspan dy="2.88" font-size="8.64">p</tspan><tspan dy="-2.88" font-size="12.0">&#8203;</tspan></text>
+<rect x="174.0" y="464.0" width="552.0" height="34.0" rx="6" ry="6" fill="#FFFFFF" fill-opacity="0.96" stroke="#CBD5E1" stroke-width="1.1"/>
+<rect x="188.0" y="474.7" width="18.0" height="13" rx="2" fill="url(#hatch-blue)" stroke="#0072B2" stroke-width="1.2"/>
+<text x="216.0" y="485.3" font-size="11.5" font-weight="500" text-anchor="start" fill="#1E293B">消费者税负（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan><tspan dy="2.76" font-size="8.28">c</tspan><tspan dy="-2.76" font-size="11.5">&#8203;</tspan> − <tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan><tspan dy="2.76" font-size="8.28">e</tspan><tspan dy="-2.76" font-size="11.5">&#8203;</tspan>）</text>
+<rect x="359.3" y="474.7" width="18.0" height="13" rx="2" fill="url(#hatch-crimson)" stroke="#C0392B" stroke-width="1.2"/>
+<text x="387.3" y="485.3" font-size="11.5" font-weight="500" text-anchor="start" fill="#1E293B">生产者税负（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan><tspan dy="2.76" font-size="8.28">e</tspan><tspan dy="-2.76" font-size="11.5">&#8203;</tspan> − <tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan><tspan dy="2.76" font-size="8.28">p</tspan><tspan dy="-2.76" font-size="11.5">&#8203;</tspan>）</text>
+<rect x="530.5" y="474.7" width="18.0" height="13" rx="2" fill="#1B365D" fill-opacity="0.10" stroke="#1B365D" stroke-width="1.2"/>
+<text x="558.5" y="485.3" font-size="11.5" font-weight="500" text-anchor="start" fill="#1E293B">总税收收入 = (<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan><tspan dy="2.76" font-size="8.28">c</tspan><tspan dy="-2.76" font-size="11.5">&#8203;</tspan> − <tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan><tspan dy="2.76" font-size="8.28">p</tspan><tspan dy="-2.76" font-size="11.5">&#8203;</tspan>) × <tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">Q</tspan><tspan dy="2.76" font-size="8.28">t</tspan><tspan dy="-2.76" font-size="11.5">&#8203;</tspan></text>
+</g>
+</svg>

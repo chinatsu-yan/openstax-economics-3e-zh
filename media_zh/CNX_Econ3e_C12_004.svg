@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 510" width="760" height="510" role="img" aria-label="经济产出与环境保护之间的权衡取舍">
+<style>
+  text { font-family: 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', 'Source Han Sans SC', 'Hiragino Sans GB', 'SimHei', sans-serif; user-select: none; }
+</style>
+<defs>
+<marker id="arrow-navy" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#1B365D"/></marker>
+<marker id="arrow-sm-navy" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#1B365D"/></marker>
+<marker id="arrow-lg-navy" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#1B365D"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#0072B2"/></marker>
+<marker id="arrow-sm-blue" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#0072B2"/></marker>
+<marker id="arrow-lg-blue" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#0072B2"/></marker>
+<marker id="arrow-blue-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#56A3D9"/></marker>
+<marker id="arrow-sm-blue-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#56A3D9"/></marker>
+<marker id="arrow-lg-blue-light" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#56A3D9"/></marker>
+<marker id="arrow-crimson" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#C0392B"/></marker>
+<marker id="arrow-sm-crimson" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#C0392B"/></marker>
+<marker id="arrow-lg-crimson" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#C0392B"/></marker>
+<marker id="arrow-crimson-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#E07A6E"/></marker>
+<marker id="arrow-sm-crimson-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#E07A6E"/></marker>
+<marker id="arrow-lg-crimson-light" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#E07A6E"/></marker>
+<marker id="arrow-amber" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#D97706"/></marker>
+<marker id="arrow-sm-amber" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#D97706"/></marker>
+<marker id="arrow-lg-amber" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#D97706"/></marker>
+<marker id="arrow-teal" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#0F766E"/></marker>
+<marker id="arrow-sm-teal" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#0F766E"/></marker>
+<marker id="arrow-lg-teal" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#0F766E"/></marker>
+<marker id="arrow-purple" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#6D28D9"/></marker>
+<marker id="arrow-sm-purple" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#6D28D9"/></marker>
+<marker id="arrow-lg-purple" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#6D28D9"/></marker>
+<marker id="arrow-dark" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#1E293B"/></marker>
+<marker id="arrow-sm-dark" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#1E293B"/></marker>
+<marker id="arrow-lg-dark" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#1E293B"/></marker>
+<marker id="arrow-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#475569"/></marker>
+<marker id="arrow-sm-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#475569"/></marker>
+<marker id="arrow-lg-muted" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#475569"/></marker>
+<pattern id="hatch-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#0072B2" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#0072B2" stroke-width="1.8" stroke-opacity="0.24"/></pattern>
+<pattern id="hatch-crimson" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="8" height="8" fill="#C0392B" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#C0392B" stroke-width="1.8" stroke-opacity="0.24"/></pattern>
+<pattern id="hatch-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#D97706" fill-opacity="0.13"/><line x1="0" y1="0" x2="0" y2="8" stroke="#D97706" stroke-width="1.8" stroke-opacity="0.28"/></pattern>
+<pattern id="hatch-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="8" height="8" fill="#0F766E" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#0F766E" stroke-width="1.8" stroke-opacity="0.24"/></pattern>
+<pattern id="hatch-navy" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#1B365D" fill-opacity="0.09"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1B365D" stroke-width="1.8" stroke-opacity="0.18"/></pattern>
+<filter id="soft-shadow" x="-10%" y="-10%" width="125%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="2.8" flood-color="#0F172A" flood-opacity="0.09"/></filter>
+<clipPath id="card-clip"><rect x="1" y="1" width="758" height="508" rx="10" ry="10"/></clipPath>
+<clipPath id="clip-plot-1"><rect x="92.0" y="86.0" width="610.0" height="354.0"/></clipPath>
+</defs>
+<g id="layer-bg">
+<rect x="1" y="1" width="758" height="508" rx="10" ry="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="1" y="1" width="758" height="5" fill="#1B365D" opacity="0.92" clip-path="url(#card-clip)"/>
+<rect x="92.0" y="86.0" width="610.0" height="354.0" fill="#FAFBFD"/>
+</g>
+<g id="layer-guides">
+<line x1="388.0" y1="190.3" x2="388.0" y2="440.0" stroke="#6D28D9" stroke-width="1.6" stroke-dasharray="5,4"/>
+<line x1="92.0" y1="316.8" x2="554.6" y2="316.8" stroke="#6D28D9" stroke-width="1.6" stroke-dasharray="5,4"/>
+</g>
+<g id="layer-curves">
+<path d="M 92.00,134.59 L 95.59,134.59 L 99.18,134.61 L 102.76,134.64 L 106.35,134.69 L 109.94,134.75 L 113.53,134.82 L 117.12,134.91 L 120.71,135.01 L 124.29,135.13 L 127.88,135.26 L 131.47,135.40 L 135.06,135.56 L 138.65,135.73 L 142.24,135.92 L 145.82,136.12 L 149.41,136.34 L 153.00,136.57 L 156.59,136.82 L 160.18,137.08 L 163.76,137.36 L 167.35,137.65 L 170.94,137.96 L 174.53,138.29 L 178.12,138.62 L 181.71,138.98 L 185.29,139.35 L 188.88,139.74 L 192.47,140.14 L 196.06,140.56 L 199.65,140.99 L 203.24,141.44 L 206.82,141.91 L 210.41,142.39 L 214.00,142.89 L 217.59,143.41 L 221.18,143.94 L 224.76,144.49 L 228.35,145.06 L 231.94,145.64 L 235.53,146.24 L 239.12,146.86 L 242.71,147.50 L 246.29,148.15 L 249.88,148.82 L 253.47,149.51 L 257.06,150.22 L 260.65,150.95 L 264.24,151.69 L 267.82,152.45 L 271.41,153.23 L 275.00,154.03 L 278.59,154.85 L 282.18,155.69 L 285.76,156.55 L 289.35,157.43 L 292.94,158.33 L 296.53,159.24 L 300.12,160.18 L 303.71,161.14 L 307.29,162.12 L 310.88,163.12 L 314.47,164.14 L 318.06,165.18 L 321.65,166.25 L 325.24,167.33 L 328.82,168.44 L 332.41,169.58 L 336.00,170.73 L 339.59,171.91 L 343.18,173.11 L 346.76,174.34 L 350.35,175.59 L 353.94,176.86 L 357.53,178.16 L 361.12,179.49 L 364.71,180.84 L 368.29,182.22 L 371.88,183.62 L 375.47,185.05 L 379.06,186.51 L 382.65,188.00 L 386.24,189.52 L 389.82,191.07 L 393.41,192.64 L 397.00,194.25 L 400.59,195.89 L 404.18,197.56 L 407.76,199.26 L 411.35,201.00 L 414.94,202.77 L 418.53,204.58 L 422.12,206.42 L 425.71,208.30 L 429.29,210.22 L 432.88,212.17 L 436.47,214.17 L 440.06,216.20 L 443.65,218.28 L 447.24,220.40 L 450.82,222.57 L 454.41,224.78 L 458.00,227.04 L 461.59,229.35 L 465.18,231.71 L 468.76,234.12 L 472.35,236.59 L 475.94,239.12 L 479.53,241.70 L 483.12,244.35 L 486.71,247.05 L 490.29,249.83 L 493.88,252.68 L 497.47,255.60 L 501.06,258.60 L 504.65,261.68 L 508.24,264.84 L 511.82,268.10 L 515.41,271.45 L 519.00,274.91 L 522.59,278.47 L 526.18,282.16 L 529.76,285.96 L 533.35,289.91 L 536.94,294.00 L 540.53,298.25 L 544.12,302.67 L 547.71,307.30 L 551.29,312.13 L 554.88,317.21 L 558.47,322.57 L 562.06,328.24 L 565.65,334.28 L 569.24,340.76 L 572.82,347.78 L 576.41,355.47 L 580.00,364.04 L 583.59,373.87 L 587.18,385.64 L 590.76,401.16 L 594.35,440.00" fill="none" stroke="#0072B2" stroke-width="3.0" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  clip-path="url(#clip-plot-1)"/>
+</g>
+<g id="layer-markers">
+<circle cx="226.6" cy="144.8" r="5.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="388.0" cy="190.3" r="5.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="462.8" cy="230.1" r="5.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="554.6" cy="316.8" r="5.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="576.4" cy="355.5" r="5.0" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="388.0" cy="316.8" r="5.4" fill="#D97706" stroke="#FFFFFF" stroke-width="1.8"/>
+</g>
+<g id="layer-annotations">
+<text x="609.3" y="401.7" font-size="11.5" font-weight="600" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true"><tspan x="609.3" dy="0.0">生产可能性边界</tspan><tspan x="609.3" dy="15.2">（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">PPF</tspan>）</tspan></text>
+<text x="609.3" y="401.7" font-size="11.5" font-weight="600" text-anchor="start" fill="#0072B2"><tspan x="609.3" dy="0.0">生产可能性边界</tspan><tspan x="609.3" dy="15.2">（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">PPF</tspan>）</tspan></text>
+<text x="226.6" y="133.7" font-size="14.0" font-weight="700" text-anchor="middle" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan></text>
+<text x="226.6" y="133.7" font-size="14.0" font-weight="700" text-anchor="middle" fill="#0072B2"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan></text>
+<text x="394.0" y="179.2" font-size="14.0" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">Q</tspan></text>
+<text x="394.0" y="179.2" font-size="14.0" font-weight="700" text-anchor="start" fill="#0072B2"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">Q</tspan></text>
+<text x="474.8" y="225.0" font-size="14.0" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">R</tspan></text>
+<text x="474.8" y="225.0" font-size="14.0" font-weight="700" text-anchor="start" fill="#0072B2"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">R</tspan></text>
+<text x="568.6" y="319.7" font-size="14.0" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">S</tspan></text>
+<text x="568.6" y="319.7" font-size="14.0" font-weight="700" text-anchor="start" fill="#0072B2"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">S</tspan></text>
+<text x="590.4" y="360.4" font-size="14.0" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">T</tspan></text>
+<text x="590.4" y="360.4" font-size="14.0" font-weight="700" text-anchor="start" fill="#0072B2"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">T</tspan></text>
+<text x="400.0" y="307.2" font-size="12.5" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">M</tspan>（缺乏生产效率）</text>
+<text x="400.0" y="307.2" font-size="12.5" font-weight="700" text-anchor="start" fill="#D97706"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">M</tspan>（缺乏生产效率）</text>
+</g>
+<g id="layer-ui">
+<text x="380.0" y="35.0" font-size="17.0" font-weight="700" text-anchor="middle" fill="#1B365D">经济产出与环境保护之间的权衡取舍</text>
+<text x="380.0" y="55.4" font-size="12.5" font-weight="400" text-anchor="middle" fill="#475569">生产可能性边界上的 <tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">P</tspan>、<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">Q</tspan>、<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">R</tspan>、<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">S</tspan>、<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">T</tspan> 均具生产效率；内部点 <tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">M</tspan> 缺乏效率，可同时提高产出与环保水平</text>
+<line x1="92.0" y1="440.0" x2="92.0" y2="76.0" stroke="#1B365D" stroke-width="2.0" stroke-linecap="square" marker-end="url(#arrow-navy)"/>
+<line x1="92.0" y1="440.0" x2="712.0" y2="440.0" stroke="#1B365D" stroke-width="2.0" stroke-linecap="square" marker-end="url(#arrow-navy)"/>
+<text x="397.0" y="482.6" font-size="13.0" font-weight="700" text-anchor="middle" fill="#1B365D">环境保护</text>
+<text x="48.0" y="267.6" font-size="13.0" font-weight="700" text-anchor="middle" transform="rotate(-90.0 48.0 263.0)" fill="#1B365D">经济产出</text>
+</g>
+</svg>

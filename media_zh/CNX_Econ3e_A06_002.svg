@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 575" width="760" height="575" role="img" aria-label="无差异曲线与预算约束">
+<style>
+  text { font-family: 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', 'Source Han Sans SC', 'Hiragino Sans GB', 'SimHei', sans-serif; user-select: none; }
+</style>
+<defs>
+<marker id="arrow-navy" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#1B365D"/></marker>
+<marker id="arrow-sm-navy" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#1B365D"/></marker>
+<marker id="arrow-lg-navy" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#1B365D"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#0072B2"/></marker>
+<marker id="arrow-sm-blue" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#0072B2"/></marker>
+<marker id="arrow-lg-blue" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#0072B2"/></marker>
+<marker id="arrow-blue-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#56A3D9"/></marker>
+<marker id="arrow-sm-blue-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#56A3D9"/></marker>
+<marker id="arrow-lg-blue-light" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#56A3D9"/></marker>
+<marker id="arrow-crimson" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#C0392B"/></marker>
+<marker id="arrow-sm-crimson" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#C0392B"/></marker>
+<marker id="arrow-lg-crimson" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#C0392B"/></marker>
+<marker id="arrow-crimson-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#E07A6E"/></marker>
+<marker id="arrow-sm-crimson-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#E07A6E"/></marker>
+<marker id="arrow-lg-crimson-light" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#E07A6E"/></marker>
+<marker id="arrow-amber" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#D97706"/></marker>
+<marker id="arrow-sm-amber" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#D97706"/></marker>
+<marker id="arrow-lg-amber" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#D97706"/></marker>
+<marker id="arrow-teal" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#0F766E"/></marker>
+<marker id="arrow-sm-teal" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#0F766E"/></marker>
+<marker id="arrow-lg-teal" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#0F766E"/></marker>
+<marker id="arrow-purple" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#6D28D9"/></marker>
+<marker id="arrow-sm-purple" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#6D28D9"/></marker>
+<marker id="arrow-lg-purple" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#6D28D9"/></marker>
+<marker id="arrow-dark" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#1E293B"/></marker>
+<marker id="arrow-sm-dark" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#1E293B"/></marker>
+<marker id="arrow-lg-dark" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#1E293B"/></marker>
+<marker id="arrow-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#475569"/></marker>
+<marker id="arrow-sm-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#475569"/></marker>
+<marker id="arrow-lg-muted" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#475569"/></marker>
+<pattern id="hatch-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#0072B2" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#0072B2" stroke-width="1.8" stroke-opacity="0.24"/></pattern>
+<pattern id="hatch-crimson" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="8" height="8" fill="#C0392B" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#C0392B" stroke-width="1.8" stroke-opacity="0.24"/></pattern>
+<pattern id="hatch-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#D97706" fill-opacity="0.13"/><line x1="0" y1="0" x2="0" y2="8" stroke="#D97706" stroke-width="1.8" stroke-opacity="0.28"/></pattern>
+<pattern id="hatch-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="8" height="8" fill="#0F766E" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#0F766E" stroke-width="1.8" stroke-opacity="0.24"/></pattern>
+<pattern id="hatch-navy" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#1B365D" fill-opacity="0.09"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1B365D" stroke-width="1.8" stroke-opacity="0.18"/></pattern>
+<filter id="soft-shadow" x="-10%" y="-10%" width="125%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="2.8" flood-color="#0F172A" flood-opacity="0.09"/></filter>
+<clipPath id="card-clip"><rect x="1" y="1" width="758" height="573" rx="10" ry="10"/></clipPath>
+<clipPath id="clip-plot-1"><rect x="96.0" y="86.0" width="586.0" height="408.0"/></clipPath>
+</defs>
+<g id="layer-bg">
+<rect x="1" y="1" width="758" height="573" rx="10" ry="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="1" y="1" width="758" height="5" fill="#1B365D" opacity="0.92" clip-path="url(#card-clip)"/>
+<rect x="96.0" y="86.0" width="586.0" height="408.0" fill="#FAFBFD"/>
+</g>
+<g id="layer-grid">
+<line x1="96.0" y1="494.0" x2="96.0" y2="499.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="182.2" y1="86.0" x2="182.2" y2="494.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="182.2" y1="494.0" x2="182.2" y2="499.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="268.4" y1="86.0" x2="268.4" y2="494.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="268.4" y1="494.0" x2="268.4" y2="499.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="354.5" y1="86.0" x2="354.5" y2="494.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="354.5" y1="494.0" x2="354.5" y2="499.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="440.7" y1="86.0" x2="440.7" y2="494.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="440.7" y1="494.0" x2="440.7" y2="499.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="526.9" y1="86.0" x2="526.9" y2="494.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="526.9" y1="494.0" x2="526.9" y2="499.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="613.1" y1="86.0" x2="613.1" y2="494.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="613.1" y1="494.0" x2="613.1" y2="499.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="91.0" y1="494.0" x2="96.0" y2="494.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="96.0" y1="434.9" x2="682.0" y2="434.9" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="91.0" y1="434.9" x2="96.0" y2="434.9" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="96.0" y1="375.7" x2="682.0" y2="375.7" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="91.0" y1="375.7" x2="96.0" y2="375.7" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="96.0" y1="316.6" x2="682.0" y2="316.6" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="91.0" y1="316.6" x2="96.0" y2="316.6" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="96.0" y1="257.5" x2="682.0" y2="257.5" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="91.0" y1="257.5" x2="96.0" y2="257.5" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="96.0" y1="198.3" x2="682.0" y2="198.3" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="91.0" y1="198.3" x2="96.0" y2="198.3" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="96.0" y1="139.2" x2="682.0" y2="139.2" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="91.0" y1="139.2" x2="96.0" y2="139.2" stroke="#1B365D" stroke-width="1.2"/>
+</g>
+<g id="layer-fills">
+<path d="M 96.00,494.00 L 96.00,139.22 L 526.88,494.00 Z" fill="#C0392B" fill-opacity="0.06" stroke="none" clip-path="url(#clip-plot-1)"/>
+</g>
+<g id="layer-curves">
+<path d="M 128.32,127.39 C 131.19,136.75 137.65,165.58 145.55,183.57 C 153.45,201.55 162.43,218.06 175.71,235.30 C 189.00,252.55 206.95,272.51 225.26,287.04 C 243.58,301.58 264.04,311.68 285.59,322.52 C 307.13,333.36 327.24,341.49 354.53,352.09 C 381.82,362.68 417.01,374.75 449.32,386.09 C 481.64,397.42 518.98,410.23 548.43,420.09 C 577.87,429.94 613.06,441.03 625.99,445.22" fill="none" stroke="#56A3D9" stroke-width="2.4" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  clip-path="url(#clip-plot-1)"/>
+<path d="M 175.71,97.83 C 176.79,104.72 178.23,121.72 182.18,139.22 C 186.13,156.71 192.23,185.04 199.41,202.78 C 206.59,220.52 215.21,234.66 225.26,245.65 C 235.32,256.64 243.94,260.09 259.74,268.71 C 275.53,277.34 293.49,286.70 320.06,297.39 C 346.63,308.08 388.28,322.67 419.16,332.87 C 450.04,343.07 480.20,351.45 505.34,358.59 C 530.47,365.74 552.02,370.42 569.97,375.74 C 587.92,381.06 600.13,386.28 613.06,390.52 C 625.99,394.76 641.78,399.39 647.53,401.17" fill="none" stroke="#0072B2" stroke-width="2.8" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  clip-path="url(#clip-plot-1)"/>
+<path d="M 274.82,109.65 C 277.69,118.03 285.95,145.13 292.05,159.91 C 298.16,174.70 301.03,183.81 311.44,198.35 C 321.85,212.88 337.29,232.35 354.53,247.13 C 371.76,261.91 391.87,275.71 414.85,287.04 C 437.83,298.38 466.56,307.99 492.41,315.13 C 518.26,322.28 548.43,326.46 569.97,329.91 C 591.51,333.36 613.06,334.84 621.68,335.83" fill="none" stroke="#0F766E" stroke-width="2.8" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  clip-path="url(#clip-plot-1)"/>
+<path d="M 96.00,139.22 L 526.88,494.00" fill="none" stroke="#C0392B" stroke-width="2.7" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  />
+</g>
+<g id="layer-markers">
+<circle cx="182.2" cy="139.2" r="4.8" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="225.3" cy="245.7" r="5.6" fill="#1B365D" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="311.4" cy="198.3" r="4.8" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="225.3" cy="287.0" r="4.8" fill="#56A3D9" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="354.5" cy="352.1" r="4.8" fill="#56A3D9" stroke="#FFFFFF" stroke-width="1.8"/>
+</g>
+<g id="layer-annotations">
+<text x="634.0" y="454.1" font-size="14.0" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">U</tspan><tspan dy="3.36" font-size="10.08">l</tspan><tspan dy="-3.36" font-size="14.0">&#8203;</tspan></text>
+<text x="634.0" y="454.1" font-size="14.0" font-weight="700" text-anchor="start" fill="#56A3D9"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">U</tspan><tspan dy="3.36" font-size="10.08">l</tspan><tspan dy="-3.36" font-size="14.0">&#8203;</tspan></text>
+<text x="655.5" y="410.1" font-size="14.0" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">U</tspan><tspan dy="3.36" font-size="10.08">m</tspan><tspan dy="-3.36" font-size="14.0">&#8203;</tspan></text>
+<text x="655.5" y="410.1" font-size="14.0" font-weight="700" text-anchor="start" fill="#0072B2"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">U</tspan><tspan dy="3.36" font-size="10.08">m</tspan><tspan dy="-3.36" font-size="14.0">&#8203;</tspan></text>
+<text x="629.7" y="342.7" font-size="14.0" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">U</tspan><tspan dy="3.36" font-size="10.08">h</tspan><tspan dy="-3.36" font-size="14.0">&#8203;</tspan></text>
+<text x="629.7" y="342.7" font-size="14.0" font-weight="700" text-anchor="start" fill="#0F766E"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">U</tspan><tspan dy="3.36" font-size="10.08">h</tspan><tspan dy="-3.36" font-size="14.0">&#8203;</tspan></text>
+<text x="467.5" y="470.8" font-size="12.5" font-weight="700" text-anchor="end" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true">预算线</text>
+<text x="467.5" y="470.8" font-size="12.5" font-weight="700" text-anchor="end" fill="#C0392B">预算线</text>
+<text x="192.2" y="141.6" font-size="12.5" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linejoin="round" aria-hidden="true">A (2, 120)</text>
+<text x="192.2" y="141.6" font-size="12.5" font-weight="700" text-anchor="start" fill="#0072B2">A (2, 120)</text>
+<text x="237.3" y="240.2" font-size="13.0" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linejoin="round" aria-hidden="true">B (3, 84)</text>
+<text x="237.3" y="240.2" font-size="13.0" font-weight="700" text-anchor="start" fill="#1B365D">B (3, 84)</text>
+<text x="322.4" y="199.7" font-size="12.5" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linejoin="round" aria-hidden="true">F (5, 100)</text>
+<text x="322.4" y="199.7" font-size="12.5" font-weight="700" text-anchor="start" fill="#0F766E">F (5, 100)</text>
+<text x="215.3" y="305.4" font-size="12.5" font-weight="700" text-anchor="end" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linejoin="round" aria-hidden="true">H (3, 70)</text>
+<text x="215.3" y="305.4" font-size="12.5" font-weight="700" text-anchor="end" fill="#1E293B">H (3, 70)</text>
+<text x="342.5" y="368.5" font-size="12.5" font-weight="700" text-anchor="end" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linejoin="round" aria-hidden="true">G (6, 48)</text>
+<text x="342.5" y="368.5" font-size="12.5" font-weight="700" text-anchor="end" fill="#1E293B">G (6, 48)</text>
+<rect x="515.4" y="99.3" width="152.6" height="57.4" rx="6" ry="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.3" filter="url(#soft-shadow)"/>
+<text x="591.7" y="116.5" font-size="11.5" font-weight="500" text-anchor="middle" fill="#1E293B"><tspan x="591.7" dy="0.0">B：效用最大化最优选择</tspan><tspan x="591.7" dy="15.5">F：效用更高但超出预算</tspan><tspan x="591.7" dy="15.5">G、H：可负担但效用更低</tspan></text>
+</g>
+<g id="layer-ui">
+<text x="380.0" y="35.0" font-size="17.0" font-weight="700" text-anchor="middle" fill="#1B365D">无差异曲线与预算约束</text>
+<text x="380.0" y="55.4" font-size="12.5" font-weight="400" text-anchor="middle" fill="#475569">收入 $60，书籍 $6/本，甜甜圈 $0.50/个；最优点 B (3, 84) 为预算线与 U<tspan dy="3.0" font-size="9.0">m</tspan><tspan dy="-3.0" font-size="12.5">&#8203;</tspan> 的切点</text>
+<text x="96.0" y="515.0" font-size="11.5" font-weight="500" text-anchor="middle" fill="#475569">0</text>
+<text x="182.2" y="515.0" font-size="11.5" font-weight="500" text-anchor="middle" fill="#475569">2</text>
+<text x="268.4" y="515.0" font-size="11.5" font-weight="500" text-anchor="middle" fill="#475569">4</text>
+<text x="354.5" y="515.0" font-size="11.5" font-weight="500" text-anchor="middle" fill="#475569">6</text>
+<text x="440.7" y="515.0" font-size="11.5" font-weight="500" text-anchor="middle" fill="#475569">8</text>
+<text x="526.9" y="515.0" font-size="11.5" font-weight="500" text-anchor="middle" fill="#475569">10</text>
+<text x="613.1" y="515.0" font-size="11.5" font-weight="500" text-anchor="middle" fill="#475569">12</text>
+<text x="86.0" y="498.0" font-size="11.5" font-weight="500" text-anchor="end" fill="#475569">0</text>
+<text x="86.0" y="438.9" font-size="11.5" font-weight="500" text-anchor="end" fill="#475569">20</text>
+<text x="86.0" y="379.8" font-size="11.5" font-weight="500" text-anchor="end" fill="#475569">40</text>
+<text x="86.0" y="320.6" font-size="11.5" font-weight="500" text-anchor="end" fill="#475569">60</text>
+<text x="86.0" y="261.5" font-size="11.5" font-weight="500" text-anchor="end" fill="#475569">80</text>
+<text x="86.0" y="202.4" font-size="11.5" font-weight="500" text-anchor="end" fill="#475569">100</text>
+<text x="86.0" y="143.2" font-size="11.5" font-weight="500" text-anchor="end" fill="#475569">120</text>
+<line x1="96.0" y1="494.0" x2="96.0" y2="76.0" stroke="#1B365D" stroke-width="2.0" stroke-linecap="square" marker-end="url(#arrow-navy)"/>
+<line x1="96.0" y1="494.0" x2="692.0" y2="494.0" stroke="#1B365D" stroke-width="2.0" stroke-linecap="square" marker-end="url(#arrow-navy)"/>
+<text x="389.0" y="536.5" font-size="13.0" font-weight="700" text-anchor="middle" fill="#1B365D">书籍（本）</text>
+<text x="46.0" y="294.6" font-size="13.0" font-weight="700" text-anchor="middle" transform="rotate(-90.0 46.0 290.0)" fill="#1B365D">甜甜圈（个）</text>
+</g>
+</svg>

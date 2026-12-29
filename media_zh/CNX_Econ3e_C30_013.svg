@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 550" width="820" height="550" role="img" aria-label="财政政策与利率（金融资本市场）">
+<style>
+  text { font-family: 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', 'Source Han Sans SC', 'Hiragino Sans GB', 'SimHei', sans-serif; user-select: none; }
+</style>
+<defs>
+<marker id="arrow-navy" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#1B365D"/></marker>
+<marker id="arrow-sm-navy" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#1B365D"/></marker>
+<marker id="arrow-lg-navy" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#1B365D"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#0072B2"/></marker>
+<marker id="arrow-sm-blue" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#0072B2"/></marker>
+<marker id="arrow-lg-blue" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#0072B2"/></marker>
+<marker id="arrow-blue-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#56A3D9"/></marker>
+<marker id="arrow-sm-blue-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#56A3D9"/></marker>
+<marker id="arrow-lg-blue-light" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#56A3D9"/></marker>
+<marker id="arrow-crimson" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#C0392B"/></marker>
+<marker id="arrow-sm-crimson" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#C0392B"/></marker>
+<marker id="arrow-lg-crimson" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#C0392B"/></marker>
+<marker id="arrow-crimson-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#E07A6E"/></marker>
+<marker id="arrow-sm-crimson-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#E07A6E"/></marker>
+<marker id="arrow-lg-crimson-light" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#E07A6E"/></marker>
+<marker id="arrow-amber" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#D97706"/></marker>
+<marker id="arrow-sm-amber" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#D97706"/></marker>
+<marker id="arrow-lg-amber" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#D97706"/></marker>
+<marker id="arrow-teal" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#0F766E"/></marker>
+<marker id="arrow-sm-teal" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#0F766E"/></marker>
+<marker id="arrow-lg-teal" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#0F766E"/></marker>
+<marker id="arrow-purple" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#6D28D9"/></marker>
+<marker id="arrow-sm-purple" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#6D28D9"/></marker>
+<marker id="arrow-lg-purple" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#6D28D9"/></marker>
+<marker id="arrow-dark" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#1E293B"/></marker>
+<marker id="arrow-sm-dark" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#1E293B"/></marker>
+<marker id="arrow-lg-dark" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#1E293B"/></marker>
+<marker id="arrow-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#475569"/></marker>
+<marker id="arrow-sm-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#475569"/></marker>
+<marker id="arrow-lg-muted" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#475569"/></marker>
+<pattern id="hatch-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#0072B2" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#0072B2" stroke-width="1.8" stroke-opacity="0.24"/></pattern>
+<pattern id="hatch-crimson" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="8" height="8" fill="#C0392B" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#C0392B" stroke-width="1.8" stroke-opacity="0.24"/></pattern>
+<pattern id="hatch-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#D97706" fill-opacity="0.13"/><line x1="0" y1="0" x2="0" y2="8" stroke="#D97706" stroke-width="1.8" stroke-opacity="0.28"/></pattern>
+<pattern id="hatch-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="8" height="8" fill="#0F766E" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#0F766E" stroke-width="1.8" stroke-opacity="0.24"/></pattern>
+<pattern id="hatch-navy" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#1B365D" fill-opacity="0.09"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1B365D" stroke-width="1.8" stroke-opacity="0.18"/></pattern>
+<filter id="soft-shadow" x="-10%" y="-10%" width="125%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="2.8" flood-color="#0F172A" flood-opacity="0.09"/></filter>
+<clipPath id="card-clip"><rect x="1" y="1" width="818" height="548" rx="10" ry="10"/></clipPath>
+<clipPath id="clip-plot-1"><rect x="96.0" y="94.0" width="668.0" height="366.0"/></clipPath>
+</defs>
+<g id="layer-bg">
+<rect x="1" y="1" width="818" height="548" rx="10" ry="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="1" y="1" width="818" height="5" fill="#1B365D" opacity="0.92" clip-path="url(#card-clip)"/>
+<rect x="96.0" y="94.0" width="668.0" height="366.0" fill="#FAFBFD"/>
+</g>
+<g id="layer-grid">
+<line x1="96.0" y1="460.0" x2="96.0" y2="465.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="142.4" y1="94.0" x2="142.4" y2="460.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="142.4" y1="460.0" x2="142.4" y2="465.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="188.8" y1="94.0" x2="188.8" y2="460.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="188.8" y1="460.0" x2="188.8" y2="465.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="235.2" y1="94.0" x2="235.2" y2="460.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="235.2" y1="460.0" x2="235.2" y2="465.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="281.6" y1="94.0" x2="281.6" y2="460.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="281.6" y1="460.0" x2="281.6" y2="465.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="327.9" y1="94.0" x2="327.9" y2="460.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="327.9" y1="460.0" x2="327.9" y2="465.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="374.3" y1="94.0" x2="374.3" y2="460.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="374.3" y1="460.0" x2="374.3" y2="465.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="420.7" y1="94.0" x2="420.7" y2="460.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="420.7" y1="460.0" x2="420.7" y2="465.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="467.1" y1="94.0" x2="467.1" y2="460.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="467.1" y1="460.0" x2="467.1" y2="465.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="513.5" y1="94.0" x2="513.5" y2="460.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="513.5" y1="460.0" x2="513.5" y2="465.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="559.9" y1="94.0" x2="559.9" y2="460.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="559.9" y1="460.0" x2="559.9" y2="465.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="96.0" y1="427.3" x2="764.0" y2="427.3" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="91.0" y1="427.3" x2="96.0" y2="427.3" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="96.0" y1="394.6" x2="764.0" y2="394.6" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="91.0" y1="394.6" x2="96.0" y2="394.6" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="96.0" y1="362.0" x2="764.0" y2="362.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="91.0" y1="362.0" x2="96.0" y2="362.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="96.0" y1="329.3" x2="764.0" y2="329.3" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="91.0" y1="329.3" x2="96.0" y2="329.3" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="96.0" y1="296.6" x2="764.0" y2="296.6" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="91.0" y1="296.6" x2="96.0" y2="296.6" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="96.0" y1="263.9" x2="764.0" y2="263.9" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="91.0" y1="263.9" x2="96.0" y2="263.9" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="96.0" y1="231.2" x2="764.0" y2="231.2" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="91.0" y1="231.2" x2="96.0" y2="231.2" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="96.0" y1="198.6" x2="764.0" y2="198.6" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="91.0" y1="198.6" x2="96.0" y2="198.6" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="96.0" y1="165.9" x2="764.0" y2="165.9" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="91.0" y1="165.9" x2="96.0" y2="165.9" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="96.0" y1="133.2" x2="764.0" y2="133.2" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="91.0" y1="133.2" x2="96.0" y2="133.2" stroke="#1B365D" stroke-width="1.2"/>
+</g>
+<g id="layer-guides">
+<line x1="467.1" y1="263.9" x2="467.1" y2="460.0" stroke="#6D28D9" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="96.0" y1="263.9" x2="467.1" y2="263.9" stroke="#6D28D9" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="513.5" y1="231.2" x2="513.5" y2="460.0" stroke="#6D28D9" stroke-width="1.5" stroke-dasharray="5,4"/>
+<line x1="96.0" y1="231.2" x2="513.5" y2="231.2" stroke="#6D28D9" stroke-width="1.5" stroke-dasharray="5,4"/>
+</g>
+<g id="layer-curves">
+<path d="M 207.33,375.69 L 211.07,374.69 L 214.80,373.67 L 218.54,372.64 L 222.27,371.60 L 226.00,370.55 L 229.74,369.48 L 233.47,368.40 L 237.21,367.30 L 240.94,366.19 L 244.68,365.07 L 248.41,363.93 L 252.15,362.77 L 255.88,361.60 L 259.61,360.42 L 263.35,359.22 L 267.08,358.01 L 270.82,356.78 L 274.55,355.53 L 278.29,354.27 L 282.02,352.99 L 285.75,351.69 L 289.49,350.38 L 293.22,349.05 L 296.96,347.71 L 300.69,346.35 L 304.43,344.97 L 308.16,343.57 L 311.89,342.15 L 315.63,340.72 L 319.36,339.26 L 323.10,337.79 L 326.83,336.30 L 330.57,334.79 L 334.30,333.26 L 338.03,331.71 L 341.77,330.14 L 345.50,328.55 L 349.24,326.95 L 352.97,325.31 L 356.71,323.66 L 360.44,321.99 L 364.17,320.30 L 367.91,318.58 L 371.64,316.84 L 375.38,315.08 L 379.11,313.30 L 382.85,311.49 L 386.58,309.66 L 390.31,307.81 L 394.05,305.93 L 397.78,304.03 L 401.52,302.10 L 405.25,300.15 L 408.99,298.18 L 412.72,296.18 L 416.45,294.15 L 420.19,292.10 L 423.92,290.02 L 427.66,287.91 L 431.39,285.78 L 435.13,283.62 L 438.86,281.43 L 442.59,279.21 L 446.33,276.97 L 450.06,274.69 L 453.80,272.39 L 457.53,270.05 L 461.27,267.69 L 465.00,265.30 L 468.73,262.87 L 472.47,260.41 L 476.20,257.93 L 479.94,255.41 L 483.67,252.85 L 487.41,250.27 L 491.14,247.65 L 494.87,245.00 L 498.61,242.31 L 502.34,239.59 L 506.08,236.83 L 509.81,234.04 L 513.55,231.21 L 517.28,228.35 L 521.01,225.45 L 524.75,222.51 L 528.48,219.53 L 532.22,216.52 L 535.95,213.47 L 539.69,210.37 L 543.42,207.24 L 547.16,204.07 L 550.89,200.85 L 554.62,197.60 L 558.36,194.30 L 562.09,190.96 L 565.83,187.58 L 569.56,184.15 L 573.30,180.68 L 577.03,177.17 L 580.76,173.61" fill="none" stroke="#C0392B" stroke-width="2.9" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  clip-path="url(#clip-plot-1)"/>
+<path d="M 276.92,136.35 L 281.05,139.61 L 285.17,142.85 L 289.30,146.06 L 293.43,149.26 L 297.56,152.43 L 301.69,155.58 L 305.82,158.71 L 309.95,161.82 L 314.07,164.90 L 318.20,167.97 L 322.33,171.01 L 326.46,174.03 L 330.59,177.03 L 334.72,180.00 L 338.85,182.96 L 342.97,185.89 L 347.10,188.80 L 351.23,191.69 L 355.36,194.56 L 359.49,197.41 L 363.62,200.23 L 367.75,203.03 L 371.87,205.81 L 376.00,208.57 L 380.13,211.31 L 384.26,214.03 L 388.39,216.72 L 392.52,219.39 L 396.65,222.04 L 400.77,224.67 L 404.90,227.28 L 409.03,229.86 L 413.16,232.43 L 417.29,234.97 L 421.42,237.49 L 425.55,239.99 L 429.68,242.46 L 433.80,244.92 L 437.93,247.35 L 442.06,249.76 L 446.19,252.15 L 450.32,254.52 L 454.45,256.87 L 458.58,259.19 L 462.70,261.49 L 466.83,263.78 L 470.96,266.03 L 475.09,268.27 L 479.22,270.49 L 483.35,272.68 L 487.48,274.85 L 491.60,277.00 L 495.73,279.13 L 499.86,281.24 L 503.99,283.33 L 508.12,285.39 L 512.25,287.43 L 516.38,289.45 L 520.50,291.45 L 524.63,293.42 L 528.76,295.38 L 532.89,297.31 L 537.02,299.22 L 541.15,301.11 L 545.28,302.98 L 549.40,304.83 L 553.53,306.65 L 557.66,308.45 L 561.79,310.23 L 565.92,311.99 L 570.05,313.73 L 574.18,315.45 L 578.31,317.14 L 582.43,318.81 L 586.56,320.46 L 590.69,322.09 L 594.82,323.70 L 598.95,325.28 L 603.08,326.85 L 607.21,328.39 L 611.33,329.91 L 615.46,331.41 L 619.59,332.88 L 623.72,334.34 L 627.85,335.77 L 631.98,337.18 L 636.11,338.57 L 640.23,339.94 L 644.36,341.28 L 648.49,342.61 L 652.62,343.91 L 656.75,345.19 L 660.88,346.45 L 665.01,347.69 L 669.13,348.90 L 673.26,350.10 L 677.39,351.27 L 681.52,352.42 L 685.65,353.55 L 689.78,354.65" fill="none" stroke="#56A3D9" stroke-width="2.6" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  clip-path="url(#clip-plot-1)"/>
+<path d="M 339.54,103.94 L 343.62,107.36 L 347.71,110.77 L 351.79,114.16 L 355.87,117.53 L 359.95,120.87 L 364.04,124.19 L 368.12,127.49 L 372.20,130.77 L 376.28,134.03 L 380.36,137.27 L 384.45,140.49 L 388.53,143.68 L 392.61,146.86 L 396.69,150.01 L 400.77,153.14 L 404.86,156.25 L 408.94,159.34 L 413.02,162.41 L 417.10,165.46 L 421.19,168.48 L 425.27,171.49 L 429.35,174.47 L 433.43,177.43 L 437.51,180.37 L 441.60,183.29 L 445.68,186.19 L 449.76,189.07 L 453.84,191.92 L 457.93,194.76 L 462.01,197.57 L 466.09,200.36 L 470.17,203.13 L 474.25,205.88 L 478.34,208.61 L 482.42,211.31 L 486.50,214.00 L 490.58,216.66 L 494.67,219.31 L 498.75,221.93 L 502.83,224.53 L 506.91,227.11 L 511.00,229.66 L 515.08,232.20 L 519.16,234.72 L 523.24,237.21 L 527.32,239.68 L 531.41,242.14 L 535.49,244.57 L 539.57,246.97 L 543.65,249.36 L 547.74,251.73 L 551.82,254.07 L 555.90,256.40 L 559.98,258.70 L 564.06,260.98 L 568.15,263.24 L 572.23,265.48 L 576.31,267.70 L 580.39,269.89 L 584.47,272.07 L 588.56,274.22 L 592.64,276.36 L 596.72,278.47 L 600.80,280.56 L 604.89,282.63 L 608.97,284.67 L 613.05,286.70 L 617.13,288.71 L 621.21,290.69 L 625.30,292.65 L 629.38,294.59 L 633.46,296.51 L 637.54,298.41 L 641.63,300.29 L 645.71,302.15 L 649.79,303.98 L 653.87,305.80 L 657.96,307.59 L 662.04,309.36 L 666.12,311.11 L 670.20,312.84 L 674.28,314.55 L 678.37,316.23 L 682.45,317.90 L 686.53,319.54 L 690.61,321.16 L 694.70,322.76 L 698.78,324.34 L 702.86,325.90 L 706.94,327.44 L 711.02,328.96 L 715.11,330.45 L 719.19,331.92 L 723.27,333.38 L 727.35,334.81 L 731.43,336.22 L 735.52,337.61 L 739.60,338.97 L 743.68,340.32 L 747.76,341.65" fill="none" stroke="#0072B2" stroke-width="3.0" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  clip-path="url(#clip-plot-1)"/>
+</g>
+<g id="layer-markers">
+<circle cx="467.1" cy="263.9" r="5.2" fill="#1B365D" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="513.5" cy="231.2" r="5.4" fill="#0072B2" stroke="#FFFFFF" stroke-width="1.8"/>
+</g>
+<g id="layer-annotations">
+<text x="586.8" y="168.5" font-size="14.0" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">S</tspan></text>
+<text x="586.8" y="168.5" font-size="14.0" font-weight="700" text-anchor="start" fill="#C0392B"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">S</tspan></text>
+<text x="689.8" y="373.6" font-size="14.0" font-weight="700" text-anchor="middle" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">D</tspan><tspan dy="3.36" font-size="10.08">0</tspan><tspan dy="-3.36" font-size="14.0">&#8203;</tspan></text>
+<text x="689.8" y="373.6" font-size="14.0" font-weight="700" text-anchor="middle" fill="#0072B2"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">D</tspan><tspan dy="3.36" font-size="10.08">0</tspan><tspan dy="-3.36" font-size="14.0">&#8203;</tspan></text>
+<text x="743.8" y="332.5" font-size="14.0" font-weight="700" text-anchor="middle" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">D</tspan><tspan dy="3.36" font-size="10.08">1</tspan><tspan dy="-3.36" font-size="14.0">&#8203;</tspan></text>
+<text x="743.8" y="332.5" font-size="14.0" font-weight="700" text-anchor="middle" fill="#0072B2"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">D</tspan><tspan dy="3.36" font-size="10.08">1</tspan><tspan dy="-3.36" font-size="14.0">&#8203;</tspan></text>
+<line x1="585.4" y1="316.2" x2="661.0" y2="316.2" stroke="#D97706" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow-amber)"/>
+<text x="453.1" y="280.7" font-size="13.5" font-weight="700" text-anchor="end" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">E</tspan><tspan dy="3.24" font-size="9.72">0</tspan><tspan dy="-3.24" font-size="13.5">&#8203;</tspan></text>
+<text x="453.1" y="280.7" font-size="13.5" font-weight="700" text-anchor="end" fill="#1B365D"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">E</tspan><tspan dy="3.24" font-size="9.72">0</tspan><tspan dy="-3.24" font-size="13.5">&#8203;</tspan></text>
+<text x="527.5" y="238.0" font-size="13.5" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linejoin="round" aria-hidden="true"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">E</tspan><tspan dy="3.24" font-size="9.72">1</tspan><tspan dy="-3.24" font-size="13.5">&#8203;</tspan></text>
+<text x="527.5" y="238.0" font-size="13.5" font-weight="700" text-anchor="start" fill="#0072B2"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">E</tspan><tspan dy="3.24" font-size="9.72">1</tspan><tspan dy="-3.24" font-size="13.5">&#8203;</tspan></text>
+</g>
+<g id="layer-ui">
+<text x="410.0" y="35.0" font-size="17.0" font-weight="700" text-anchor="middle" fill="#1B365D">财政政策与利率（金融资本市场）</text>
+<text x="410.0" y="55.4" font-size="12.5" font-weight="400" text-anchor="middle" fill="#475569">政府在金融资本市场借债使资金需求右移（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">D</tspan><tspan dy="3.0" font-size="9.0">0</tspan><tspan dy="-3.0" font-size="12.5">&#8203;</tspan> → <tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">D</tspan><tspan dy="3.0" font-size="9.0">1</tspan><tspan dy="-3.0" font-size="12.5">&#8203;</tspan>），均衡利率由 6% 升至 7%（挤出效应）</text>
+<text x="96.0" y="480.9" font-size="11.0" font-weight="500" text-anchor="middle" fill="#475569">0</text>
+<text x="142.4" y="480.9" font-size="11.0" font-weight="500" text-anchor="middle" fill="#475569">100</text>
+<text x="188.8" y="480.9" font-size="11.0" font-weight="500" text-anchor="middle" fill="#475569">200</text>
+<text x="235.2" y="480.9" font-size="11.0" font-weight="500" text-anchor="middle" fill="#475569">300</text>
+<text x="281.6" y="480.9" font-size="11.0" font-weight="500" text-anchor="middle" fill="#475569">400</text>
+<text x="327.9" y="480.9" font-size="11.0" font-weight="500" text-anchor="middle" fill="#475569">500</text>
+<text x="374.3" y="480.9" font-size="11.0" font-weight="500" text-anchor="middle" fill="#475569">600</text>
+<text x="420.7" y="480.9" font-size="11.0" font-weight="500" text-anchor="middle" fill="#475569">700</text>
+<text x="467.1" y="480.9" font-size="11.0" font-weight="500" text-anchor="middle" fill="#475569">800</text>
+<text x="513.5" y="480.9" font-size="11.0" font-weight="500" text-anchor="middle" fill="#475569">900</text>
+<text x="559.9" y="480.9" font-size="11.0" font-weight="500" text-anchor="middle" fill="#475569">1,000</text>
+<text x="86.0" y="431.2" font-size="11.0" font-weight="500" text-anchor="end" fill="#475569">1</text>
+<text x="86.0" y="398.5" font-size="11.0" font-weight="500" text-anchor="end" fill="#475569">2</text>
+<text x="86.0" y="365.8" font-size="11.0" font-weight="500" text-anchor="end" fill="#475569">3</text>
+<text x="86.0" y="333.1" font-size="11.0" font-weight="500" text-anchor="end" fill="#475569">4</text>
+<text x="86.0" y="300.5" font-size="11.0" font-weight="500" text-anchor="end" fill="#475569">5</text>
+<text x="86.0" y="267.8" font-size="11.0" font-weight="500" text-anchor="end" fill="#475569">6</text>
+<text x="86.0" y="235.1" font-size="11.0" font-weight="500" text-anchor="end" fill="#475569">7</text>
+<text x="86.0" y="202.4" font-size="11.0" font-weight="500" text-anchor="end" fill="#475569">8</text>
+<text x="86.0" y="169.7" font-size="11.0" font-weight="500" text-anchor="end" fill="#475569">9</text>
+<text x="86.0" y="137.1" font-size="11.0" font-weight="500" text-anchor="end" fill="#475569">10</text>
+<line x1="96.0" y1="460.0" x2="96.0" y2="84.0" stroke="#1B365D" stroke-width="2.0" stroke-linecap="square" marker-end="url(#arrow-navy)"/>
+<line x1="96.0" y1="460.0" x2="774.0" y2="460.0" stroke="#1B365D" stroke-width="2.0" stroke-linecap="square" marker-end="url(#arrow-navy)"/>
+<text x="430.0" y="508.6" font-size="13.0" font-weight="700" text-anchor="middle" fill="#1B365D">金融资本数量（十亿美元）</text>
+<text x="44.0" y="281.6" font-size="13.0" font-weight="700" text-anchor="middle" transform="rotate(-90.0 44.0 277.0)" fill="#1B365D">利率（%）</text>
+<rect x="110.0" y="106.0" width="153.9" height="78.0" rx="6" ry="6" fill="#FFFFFF" fill-opacity="0.96" stroke="#CBD5E1" stroke-width="1.1"/>
+<line x1="122.0" y1="123.2" x2="144.0" y2="123.2" stroke="#C0392B" stroke-width="2.8" stroke-linecap="round"/>
+<text x="152.0" y="127.1" font-size="11.0" font-weight="500" text-anchor="start" fill="#1E293B"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">S</tspan>：金融资本供给</text>
+<line x1="122.0" y1="145.2" x2="144.0" y2="145.2" stroke="#56A3D9" stroke-width="2.8" stroke-linecap="round"/>
+<text x="152.0" y="149.1" font-size="11.0" font-weight="500" text-anchor="start" fill="#1E293B"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">D</tspan><tspan dy="2.64" font-size="7.92">0</tspan><tspan dy="-2.64" font-size="11.0">&#8203;</tspan>：初始资金需求</text>
+<line x1="122.0" y1="167.2" x2="144.0" y2="167.2" stroke="#0072B2" stroke-width="2.8" stroke-linecap="round"/>
+<text x="152.0" y="171.1" font-size="11.0" font-weight="500" text-anchor="start" fill="#1E293B"><tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">D</tspan><tspan dy="2.64" font-size="7.92">1</tspan><tspan dy="-2.64" font-size="11.0">&#8203;</tspan>：政府借债后需求</text>
+</g>
+</svg>

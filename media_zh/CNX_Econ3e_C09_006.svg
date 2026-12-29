@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 510" width="820" height="510" role="img" aria-label="HealthPill 垄断企业的利润图示">
+<style>
+  text { font-family: 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', 'Source Han Sans SC', 'Hiragino Sans GB', 'SimHei', sans-serif; user-select: none; }
+</style>
+<defs>
+<marker id="arrow-navy" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#1B365D"/></marker>
+<marker id="arrow-sm-navy" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#1B365D"/></marker>
+<marker id="arrow-lg-navy" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#1B365D"/></marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#0072B2"/></marker>
+<marker id="arrow-sm-blue" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#0072B2"/></marker>
+<marker id="arrow-lg-blue" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#0072B2"/></marker>
+<marker id="arrow-blue-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#56A3D9"/></marker>
+<marker id="arrow-sm-blue-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#56A3D9"/></marker>
+<marker id="arrow-lg-blue-light" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#56A3D9"/></marker>
+<marker id="arrow-crimson" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#C0392B"/></marker>
+<marker id="arrow-sm-crimson" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#C0392B"/></marker>
+<marker id="arrow-lg-crimson" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#C0392B"/></marker>
+<marker id="arrow-crimson-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#E07A6E"/></marker>
+<marker id="arrow-sm-crimson-light" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#E07A6E"/></marker>
+<marker id="arrow-lg-crimson-light" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#E07A6E"/></marker>
+<marker id="arrow-amber" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#D97706"/></marker>
+<marker id="arrow-sm-amber" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#D97706"/></marker>
+<marker id="arrow-lg-amber" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#D97706"/></marker>
+<marker id="arrow-teal" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#0F766E"/></marker>
+<marker id="arrow-sm-teal" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#0F766E"/></marker>
+<marker id="arrow-lg-teal" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#0F766E"/></marker>
+<marker id="arrow-purple" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#6D28D9"/></marker>
+<marker id="arrow-sm-purple" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#6D28D9"/></marker>
+<marker id="arrow-lg-purple" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#6D28D9"/></marker>
+<marker id="arrow-dark" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#1E293B"/></marker>
+<marker id="arrow-sm-dark" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#1E293B"/></marker>
+<marker id="arrow-lg-dark" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#1E293B"/></marker>
+<marker id="arrow-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0.8 1.4 L 9.2 5 L 0.8 8.6 L 2.5 5 Z" fill="#475569"/></marker>
+<marker id="arrow-sm-muted" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0.8 1.5 L 9.0 5 L 0.8 8.5 L 2.5 5 Z" fill="#475569"/></marker>
+<marker id="arrow-lg-muted" viewBox="0 0 12 12" refX="9.8" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M 1.0 1.6 L 10.8 6 L 1.0 10.4 L 3.2 6 Z" fill="#475569"/></marker>
+<pattern id="hatch-blue" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#0072B2" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#0072B2" stroke-width="1.8" stroke-opacity="0.24"/></pattern>
+<pattern id="hatch-crimson" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="8" height="8" fill="#C0392B" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#C0392B" stroke-width="1.8" stroke-opacity="0.24"/></pattern>
+<pattern id="hatch-amber" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#D97706" fill-opacity="0.13"/><line x1="0" y1="0" x2="0" y2="8" stroke="#D97706" stroke-width="1.8" stroke-opacity="0.28"/></pattern>
+<pattern id="hatch-teal" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="8" height="8" fill="#0F766E" fill-opacity="0.12"/><line x1="0" y1="0" x2="0" y2="8" stroke="#0F766E" stroke-width="1.8" stroke-opacity="0.24"/></pattern>
+<pattern id="hatch-navy" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#1B365D" fill-opacity="0.09"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1B365D" stroke-width="1.8" stroke-opacity="0.18"/></pattern>
+<filter id="soft-shadow" x="-10%" y="-10%" width="125%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="2.8" flood-color="#0F172A" flood-opacity="0.09"/></filter>
+<clipPath id="card-clip"><rect x="1" y="1" width="818" height="508" rx="10" ry="10"/></clipPath>
+<clipPath id="clip-plot-1"><rect x="98.0" y="86.0" width="622.0" height="346.0"/></clipPath>
+</defs>
+<g id="layer-bg">
+<rect x="1" y="1" width="818" height="508" rx="10" ry="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="1" y="1" width="818" height="5" fill="#1B365D" opacity="0.92" clip-path="url(#card-clip)"/>
+<rect x="98.0" y="86.0" width="622.0" height="346.0" fill="#FAFBFD"/>
+</g>
+<g id="layer-grid">
+<line x1="162.8" y1="86.0" x2="162.8" y2="432.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="162.8" y1="432.0" x2="162.8" y2="437.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="227.6" y1="86.0" x2="227.6" y2="432.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="227.6" y1="432.0" x2="227.6" y2="437.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="292.4" y1="86.0" x2="292.4" y2="432.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="292.4" y1="432.0" x2="292.4" y2="437.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="357.2" y1="86.0" x2="357.2" y2="432.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="357.2" y1="432.0" x2="357.2" y2="437.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="422.0" y1="86.0" x2="422.0" y2="432.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="422.0" y1="432.0" x2="422.0" y2="437.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="486.8" y1="86.0" x2="486.8" y2="432.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="486.8" y1="432.0" x2="486.8" y2="437.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="551.5" y1="86.0" x2="551.5" y2="432.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="551.5" y1="432.0" x2="551.5" y2="437.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="616.3" y1="86.0" x2="616.3" y2="432.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="616.3" y1="432.0" x2="616.3" y2="437.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="681.1" y1="86.0" x2="681.1" y2="432.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="681.1" y1="432.0" x2="681.1" y2="437.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="93.0" y1="432.0" x2="98.0" y2="432.0" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="98.0" y1="383.3" x2="720.0" y2="383.3" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="93.0" y1="383.3" x2="98.0" y2="383.3" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="98.0" y1="334.5" x2="720.0" y2="334.5" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="93.0" y1="334.5" x2="98.0" y2="334.5" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="98.0" y1="285.8" x2="720.0" y2="285.8" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="93.0" y1="285.8" x2="98.0" y2="285.8" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="98.0" y1="237.1" x2="720.0" y2="237.1" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="93.0" y1="237.1" x2="98.0" y2="237.1" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="98.0" y1="188.3" x2="720.0" y2="188.3" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="93.0" y1="188.3" x2="98.0" y2="188.3" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="98.0" y1="139.6" x2="720.0" y2="139.6" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="93.0" y1="139.6" x2="98.0" y2="139.6" stroke="#1B365D" stroke-width="1.2"/>
+<line x1="98.0" y1="90.9" x2="720.0" y2="90.9" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="93.0" y1="90.9" x2="98.0" y2="90.9" stroke="#1B365D" stroke-width="1.2"/>
+</g>
+<g id="layer-fills">
+<path d="M 98.00,383.27 L 421.96,383.27 L 421.96,351.10 L 98.00,351.10 Z" fill="#C0392B" fill-opacity="0.14" stroke="none" clip-path="url(#clip-plot-1)"/>
+<path d="M 98.00,351.10 L 421.96,351.10 L 421.96,305.30 L 98.00,305.30 Z" fill="#0072B2" fill-opacity="0.22" stroke="none" clip-path="url(#clip-plot-1)"/>
+</g>
+<g id="layer-guides">
+<line x1="422.0" y1="305.3" x2="422.0" y2="432.0" stroke="#6D28D9" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="98.0" y1="305.3" x2="422.0" y2="305.3" stroke="#6D28D9" stroke-width="1.4" stroke-dasharray="5,4"/>
+</g>
+<g id="layer-curves">
+<path d="M 98.00,383.27 L 720.00,383.27" fill="none" stroke="#1B365D" stroke-width="1.4" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  clip-path="url(#clip-plot-1)"/>
+<path d="M 162.79,266.31 L 227.58,276.06 L 292.38,285.80 L 357.17,295.55 L 421.96,305.30 L 486.75,315.04 L 551.54,324.79 L 616.33,334.54" fill="none" stroke="#0072B2" stroke-width="2.7" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  clip-path="url(#clip-plot-1)"/>
+<path d="M 162.79,266.31 L 227.58,285.80 L 292.38,305.30 L 357.17,324.79 L 421.96,344.28 L 486.75,363.77 L 551.54,383.27 L 616.33,402.76" fill="none" stroke="#56A3D9" stroke-width="2.4" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  clip-path="url(#clip-plot-1)"/>
+<path d="M 162.79,334.54 C 173.59,338.19 205.99,352.00 227.58,356.46 C 249.18,360.93 270.78,360.93 292.38,361.34 C 313.97,361.74 335.57,361.74 357.17,358.90 C 378.76,356.06 400.36,354.03 421.96,344.28 C 443.56,334.54 465.15,318.29 486.75,300.42 C 508.35,282.55 529.94,262.25 551.54,237.07 C 573.14,211.89 605.53,163.97 616.33,149.35" fill="none" stroke="#0F766E" stroke-width="2.7" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  clip-path="url(#clip-plot-1)"/>
+<path d="M 162.79,334.54 C 173.59,336.35 205.99,342.74 227.58,345.45 C 249.18,348.16 270.78,349.59 292.38,350.81 C 313.97,352.03 335.57,352.71 357.17,352.76 C 378.76,352.81 400.36,352.79 421.96,351.10 C 443.56,349.41 465.15,346.54 486.75,342.62 C 508.35,338.71 529.94,333.84 551.54,327.62 C 573.14,321.39 605.53,309.02 616.33,305.30" fill="none" stroke="#C0392B" stroke-width="2.6" stroke-opacity="1.00" stroke-linecap="round" stroke-linejoin="round"  clip-path="url(#clip-plot-1)"/>
+</g>
+<g id="layer-markers">
+<circle cx="422.0" cy="305.3" r="5.4" fill="#1B365D" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="422.0" cy="344.3" r="4.6" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.8"/>
+<circle cx="422.0" cy="351.1" r="4.6" fill="#C0392B" stroke="#FFFFFF" stroke-width="1.8"/>
+</g>
+<g id="layer-annotations">
+<text x="624.3" y="342.9" font-size="12.5" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true">需求（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">D</tspan>）</text>
+<text x="624.3" y="342.9" font-size="12.5" font-weight="700" text-anchor="start" fill="#0072B2">需求（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">D</tspan>）</text>
+<text x="622.3" y="419.0" font-size="12.0" font-weight="700" text-anchor="middle" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true">边际收益（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">MR</tspan>）</text>
+<text x="622.3" y="419.0" font-size="12.0" font-weight="700" text-anchor="middle" fill="#56A3D9">边际收益（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">MR</tspan>）</text>
+<text x="608.3" y="137.7" font-size="12.5" font-weight="700" text-anchor="middle" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true">边际成本（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">MC</tspan>）</text>
+<text x="608.3" y="137.7" font-size="12.5" font-weight="700" text-anchor="middle" fill="#0F766E">边际成本（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">MC</tspan>）</text>
+<text x="624.3" y="303.7" font-size="12.5" font-weight="700" text-anchor="start" fill="none" stroke="#FFFFFF" stroke-width="4.0" stroke-linejoin="round" aria-hidden="true">平均成本（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">AC</tspan>）</text>
+<text x="624.3" y="303.7" font-size="12.5" font-weight="700" text-anchor="start" fill="#C0392B">平均成本（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">AC</tspan>）</text>
+<path d="M 448.4,223.9 L 412.2,309.2" fill="none" stroke="#0072B2" stroke-width="1.6" marker-end="url(#arrow-sm-blue)"/>
+<rect x="342.5" y="195.6" width="223.8" height="28.3" rx="6" ry="6" fill="#E8F4FA" stroke="#0072B2" stroke-width="1.3" filter="url(#soft-shadow)"/>
+<text x="454.4" y="213.8" font-size="11.5" font-weight="500" text-anchor="middle" fill="#1E293B">总利润 = ($800 − $330) × 5 = $2,350</text>
+</g>
+<g id="layer-ui">
+<text x="410.0" y="35.0" font-size="17.0" font-weight="700" text-anchor="middle" fill="#1B365D">HealthPill 垄断企业的利润图示</text>
+<text x="410.0" y="55.4" font-size="12.5" font-weight="400" text-anchor="middle" fill="#475569">由 MR = MC 确定产量 Q = 5，按需求曲线定价 P = $800；总收益矩形减去总成本矩形即为总利润（$2,350）</text>
+<text x="162.8" y="453.0" font-size="11.5" font-weight="500" text-anchor="middle" fill="#475569">1</text>
+<text x="227.6" y="453.0" font-size="11.5" font-weight="500" text-anchor="middle" fill="#475569">2</text>
+<text x="292.4" y="453.0" font-size="11.5" font-weight="500" text-anchor="middle" fill="#475569">3</text>
+<text x="357.2" y="453.0" font-size="11.5" font-weight="500" text-anchor="middle" fill="#475569">4</text>
+<text x="422.0" y="453.0" font-size="11.5" font-weight="500" text-anchor="middle" fill="#475569">5</text>
+<text x="486.8" y="453.0" font-size="11.5" font-weight="500" text-anchor="middle" fill="#475569">6</text>
+<text x="551.5" y="453.0" font-size="11.5" font-weight="500" text-anchor="middle" fill="#475569">7</text>
+<text x="616.3" y="453.0" font-size="11.5" font-weight="500" text-anchor="middle" fill="#475569">8</text>
+<text x="681.1" y="453.0" font-size="11.5" font-weight="500" text-anchor="middle" fill="#475569">9</text>
+<text x="88.0" y="436.0" font-size="11.5" font-weight="500" text-anchor="end" fill="#475569">−$500</text>
+<text x="88.0" y="387.3" font-size="11.5" font-weight="500" text-anchor="end" fill="#475569">$0</text>
+<text x="88.0" y="338.6" font-size="11.5" font-weight="500" text-anchor="end" fill="#475569">$500</text>
+<text x="88.0" y="289.8" font-size="11.5" font-weight="500" text-anchor="end" fill="#475569">$1,000</text>
+<text x="88.0" y="241.1" font-size="11.5" font-weight="500" text-anchor="end" fill="#475569">$1,500</text>
+<text x="88.0" y="192.4" font-size="11.5" font-weight="500" text-anchor="end" fill="#475569">$2,000</text>
+<text x="88.0" y="143.6" font-size="11.5" font-weight="500" text-anchor="end" fill="#475569">$2,500</text>
+<text x="88.0" y="94.9" font-size="11.5" font-weight="500" text-anchor="end" fill="#475569">$3,000</text>
+<line x1="98.0" y1="432.0" x2="98.0" y2="76.0" stroke="#1B365D" stroke-width="2.0" stroke-linecap="square" marker-end="url(#arrow-navy)"/>
+<line x1="98.0" y1="432.0" x2="730.0" y2="432.0" stroke="#1B365D" stroke-width="2.0" stroke-linecap="square" marker-end="url(#arrow-navy)"/>
+<text x="409.0" y="476.6" font-size="13.0" font-weight="700" text-anchor="middle" fill="#1B365D">数量（<tspan font-family="'Cambria Math', 'STIX Two Text', 'Times New Roman', Georgia, serif" font-style="italic">Q</tspan>）</text>
+<text x="36.0" y="263.6" font-size="13.0" font-weight="700" text-anchor="middle" transform="rotate(-90.0 36.0 259.0)" fill="#1B365D">边际成本 / 边际收益 / 价格（美元）</text>
+<rect x="118.0" y="104.0" width="149.9" height="56.0" rx="6" ry="6" fill="#FFFFFF" fill-opacity="0.96" stroke="#CBD5E1" stroke-width="1.1"/>
+<rect x="132.0" y="114.7" width="18.0" height="13" rx="2" fill="#0072B2" fill-opacity="0.28" stroke="#0072B2" stroke-width="1.2"/>
+<text x="160.0" y="125.3" font-size="11.5" font-weight="500" text-anchor="start" fill="#1E293B">总利润（$2,350）</text>
+<rect x="132.0" y="136.7" width="18.0" height="13" rx="2" fill="#C0392B" fill-opacity="0.20" stroke="#C0392B" stroke-width="1.2"/>
+<text x="160.0" y="147.3" font-size="11.5" font-weight="500" text-anchor="start" fill="#1E293B">总成本（$1,650）</text>
+</g>
+</svg>
